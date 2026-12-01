@@ -2,7 +2,7 @@
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" 
     xmlns:owl="http://www.w3.org/2002/07/owl#"
-    xmlns:alvin="https://www.alvin-portal.org/vocabulary/"
+    xmlns:alvin="https://www.alvin-portal.org/alvin/onthology/"
     xmlns:skos="http://www.w3.org/2004/02/skos/core#" 
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
     xmlns:dcterms="http://purl.org/dc/terms/">
@@ -16,7 +16,7 @@
             xmlns:skos="http://www.w3.org/2004/02/skos/core#"
             xmlns:dcterms="http://purl.org/dc/terms/" xmlns:cc="http://creativecommons.org/ns#"
             xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-            xml:base="http://127.0.0.1:8000/onthology/">
+            xml:base="https://www.alvin-portal.org/alvin/onthology/">
             <xsl:apply-templates select="rdf:RDF"/>
         </rdf:RDF>
     </xsl:template>

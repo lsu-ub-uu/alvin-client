@@ -191,6 +191,10 @@ def alvinvocabulary(request):
 def alvinrdf(request):
   return render (request, 'xml_formats/alvin-rdf.xml', content_type='application/rdf+xml')
 
+#The onthology namespace based on the above transformation.
+def onthology(request):
+  return render (request, 'xml_formats/alvin-rdf.xml', content_type='application/rdf+xml')
+
 #Shows the individual classes and properties of the onthology above in RDF.
 def onthologyrdf(request, id):
   id = id
@@ -330,7 +334,7 @@ def linked_art_ksamsok_json(request, raa_code):
 
   # 2. Add or modify headers using the .headers dictionary
     response.headers['Content-Type'] = 'application/ld+json'  # Standard server response type
-    response.headers['Accept'] = 'application/ld+json;profile="https://linked.art/ns/v1/linked-art.json"' # Any custom tracking header
+    response.headers['Accept'] = 'application/ld+json;profile="https://kulturarvsdata.se/resurser/linkedart/v1/profile"' # Any custom tracking header
     
   # 3. Return the modified response object
     return response

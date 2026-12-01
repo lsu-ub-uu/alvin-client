@@ -1,5 +1,6 @@
 {
     "@context": [
+        "https://kulturarvsdata.se/resurser/linkedart/v1/raa.json",
         "https://linked.art/ns/v1/linked-art.json",
         "https://www.w3.org/ns/activitystreams"
     ],

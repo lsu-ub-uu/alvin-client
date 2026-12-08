@@ -5,6 +5,7 @@ person = {
         "numeration": "./name/namePart[@type='numeration']",
         "terms_of_address": "./name/namePart[@type='termsOfAddress']",
         "orientation_code": "./name/orientationCode",
+        "is_family_name": "./name/familyName",
     },
     "VARIANT": {
         "family_name": "./name/namePart[@type='family']",

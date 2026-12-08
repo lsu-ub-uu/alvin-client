@@ -5,6 +5,7 @@ from typing import ClassVar, Dict, List, Optional, Union
 from collections.abc import Collection
 
 from django.core.cache import cache
+from django.utils.translation import gettext_lazy as _
 from django.utils.translation import get_language
 from django.urls import reverse
 
@@ -230,12 +231,15 @@ class NameEntry:
             keys = ["corporate_name", "subordinate_name"]
             joiner = ": "
 
+
         n = joiner.join(filter(None, (self.parts.get(key) for key in keys)))
         
+        family_name = f"({self.family_label})" if self.is_family_name else None
         terms = self.parts.get("terms_of_address")
+        if family_name:
+            n = f"{n} {family_name}" if n else family_name
         if terms:
             n = f"{n}, {terms}" if n else terms
-            
         return n
 
     @property
@@ -244,6 +248,14 @@ class NameEntry:
         if n and self.variant_type:
             return f"{n} ({self.variant_type})"
         return n
+
+    @property
+    def is_family_name(self) -> bool:
+        return self.parts.get("is_family_name") == "yes"
+
+    @property
+    def family_label(self):
+        return _("Släkt") if self.is_family_name else None
 
 
 @dataclass(slots=True)

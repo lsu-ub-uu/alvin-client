@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from typing import ClassVar, Dict, List, Optional, Union
+from collections.abc import Collection
 
 from django.core.cache import cache
 from django.utils.translation import get_language
@@ -545,22 +546,27 @@ def decorated_texts(node: etree._Element | None, xp: str | None = None) -> Decor
     return dts
 
 
-def decorated_texts_with_type(node: etree.Element, xp: str, tag: str, typeCollection: str, textType: str | None = None) -> DecoratedTextsWithType | None:
-    target = _get_target(node, xp)
-    if target is None:
-        return None
-    
-    dtwt = DecoratedTextsWithType(
-        label = _get_label(target),
-        texts = [DecoratedTextWithType(
-            type = _get_attribute_item(typeCollection, attr(e, textType)),
-            text = text(e, "."),
-            ) for e in elements(node, f"{xp}/{tag}")]
+def decorated_texts_with_type(
+    node,
+    xp: str,
+    tag: str,
+    typeCollection: str,
+    textType: str,
+    *,
+    exclude_types: Collection[str] = (),
+) -> DecoratedTextsWithType:
+    target = element(node, xp)
+    return DecoratedTextsWithType(
+        label=_get_label(target),
+        texts=[
+            DecoratedTextWithType(
+                type=_get_attribute_item(typeCollection, t),
+                text=text(e, "."),
+            )
+            for e in elements(node, f"{xp}/{tag}")
+            if (t := attr(e, textType)) not in exclude_types
+        ],
     )
-
-    if dtwt.is_empty():
-        return None
-    return dtwt
 
 
 def decorated_list(node: etree._Element, xp: str) -> DecoratedList | None:

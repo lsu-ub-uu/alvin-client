@@ -11,81 +11,15 @@
   {% if query %}: {{ query }}{% endif %}
 {% endblock %}
 
+{% block jshead %}
+  <script src="{% static 'js/alvin-search-scroll-behaviour.js' %}" defer></script>
+{% endblock %}
+
 {% block content %}
 <div class="w-full flex flex-col lg:flex-row gap-2 pt-4 pb-2 px-2 md:px-4 overflow-hidden duration-200 ease-out"
      data-xbind:class="controlsHidden ? '-mt-16 h-dvh' : 'mt-0 h-[calc(100dvh-4rem)]'"
-     data-xdata="{
-      view: '{{ view|default:'list' }}',
-      showFilters: false,
-      controlsHidden: false,
-      lastScrollTop: 0,
-      accumulatedDelta: 0,
-      lastDirection: 0,
-      cooldownUntil: 0,
-      emitState(showTopNav) {
-        window.dispatchEvent(new CustomEvent('alvin:search-state', {
-          detail: {
-            controlsHidden: this.controlsHidden,
-            showTopNav
-          }
-        }));
-      },
-      onListScroll(el) {
-        const now = performance.now();
-        const currentTop = Math.max(el.scrollTop, 0);
-        const rawDelta = currentTop - this.lastScrollTop;
-        this.lastScrollTop = currentTop;
-
-        const atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 16;
-
-        if (currentTop <= 16) {
-          this.accumulatedDelta = 0;
-          this.lastDirection = 0;
-          if (this.controlsHidden) {
-            this.controlsHidden = false;
-            this.cooldownUntil = now + 280;
-          }
-          this.emitState(true);
-          return;
-        }
-
-        if (atBottom || atBottom) {
-          this.accumulatedDelta = 0;
-          this.lastDirection = 1;
-          if (this.controlsHidden) {
-            this.controlsHidden = false;
-            this.cooldownUntil = now + 300;
-          }
-          this.emitState(true);
-          return;
-        }
-
-        if (now < this.cooldownUntil || Math.abs(rawDelta) < 2) return;
-
-        const dir = rawDelta > 0 ? 1 : -1;
-        if (dir !== this.lastDirection) {
-          this.accumulatedDelta = rawDelta;
-          this.lastDirection = dir;
-        } else {
-          this.accumulatedDelta += rawDelta;
-        }
-
-        const threshold = 36;
-        if (this.accumulatedDelta >= threshold) {
-          this.accumulatedDelta = 0;
-          this.cooldownUntil = now + 280;
-          this.controlsHidden = true;
-          this.emitState(false);
-        } else if (this.accumulatedDelta <= -threshold) {
-          // Scroll uppåt: visa kontroller och topnav
-          this.accumulatedDelta = 0;
-          this.cooldownUntil = now + 280;
-          this.controlsHidden = false;
-          this.emitState(true);
-        }
-      }
-    }"
-    data-xon.keydown.escape.window="showFilters = false">
+     data-xdata="searchResults({ initialView: '{{ view|default:'list' }}' })"
+     data-xon.keydown.escape.window="showFilters = false">
   <span id="main-content-marker" class="sr-only"></span>
 
   <main class="w-full h-full min-h-0 lg:w-3/4 flex flex-col">
@@ -211,7 +145,7 @@
     <!-- Search Result Wrapper -->
     <div class="flex-1 min-h-0 hitlist overflow-y-auto overscroll-none pr-2 scrollbar-alvin"
         data-xon.scroll.passive="onListScroll($el)"
-        data-xbind:class="view === 'grid' ? 'grid grid-cols-2 md:grid-cols-4 gap-4 content-start' : 'flex flex-col gap-y-3'">
+        data-xbind:class="view === 'grid' ? 'grid grid-cols-2 md:grid-cols-4 gap-4 content-start' : 'grid grid-cols-1 lg:grid-cols-2 gap-3 content-start'">
       {% for record in records %}
         {% if searchType == 'person' %}
           {% include "./_partials/_alvin_person_search.html" %}
@@ -224,8 +158,8 @@
         {% elif searchType == 'alvinRecord' %}
           {% include "./_partials/_alvin_record_search.html" %}
         {% endif %}
-        {% empty %}
-        <div class="py-2">
+      {% empty %}
+        <div class="col-span-full py-2">
           <h2 class="text-3xl md:text-4xl font-bold py-4">{% translate 'Din sökning gav inget resultat' %}</h2>
           <p class="py-2 font-bold">{% translate 'Några söktips:' %}</p>
           <ul class="list-disc pl-5">
@@ -239,27 +173,31 @@
     <!-- Pagination -->
     {% if completeListSize > 0 %}
     <nav aria-label="{% translate 'Sidnavigering' %}"
-      class="shrink-0 flex justify-between items-center transition-all duration-200 ease-out overflow-hidden lg:!max-h-none lg:!opacity-100 lg:!pt-2 lg:!mt-2 lg:!border-t"
-      data-xbind:class="controlsHidden ? 'max-h-0 opacity-0 pt-0 mt-0 border-t-0 pointer-events-none' : 'max-h-20 opacity-100 pt-2 mt-2 border-t border-[#D1D9D5] dark:border-white/10'">
+      class="shrink-0 flex justify-center items-center gap-6 transition-all duration-200 ease-out overflow-hidden lg:!max-h-none lg:!min-h-12 lg:!opacity-100 lg:!pt-2 lg:!mt-2 lg:!border-t"
+      data-xbind:class="controlsHidden ? 'max-h-0 min-h-0 opacity-0 pt-0 mt-0 border-t-0 pointer-events-none' : 'max-h-20 min-h-12 opacity-100 pt-2 mt-2 border-t border-[#D1D9D5] dark:border-white/10'">
       
       <!-- Previous -->
       {% if startnum > rowsnum and startnum <= completeListSize %}
-        <a class="p-2 hover:bg-dark-alvin hover:text-white active:bg-dark-alvin active:text-white rounded-full transition duration-150 text-gray-700 dark:text-gray-300 cursor-pointer border border-[#D1D9D5] dark:border-white/15"
-           data-xbind:href="'{{ view_url|safe }}&start={{ prevstartnum }}&view=' + view"
-           title="{% translate 'Föregående' %}">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" stroke-width="2" fill="none" stroke="currentColor">
+        <a class="inline-flex items-center justify-center p-2 hover:bg-dark-alvin hover:text-white active:bg-dark-alvin active:text-white rounded-full transition duration-150 text-gray-700 dark:text-gray-300 cursor-pointer border border-[#D1D9D5] dark:border-white/15"
+          data-xbind:href="'{{ view_url|safe }}&start={{ prevstartnum }}&view=' + view"
+          title="{% translate 'Föregående' %}"
+          aria-label="{% translate 'Föregående' %}">
+          <svg class="size-5" viewBox="0 0 24 24" stroke-width="2" fill="none" stroke="currentColor" aria-hidden="true">
               <path d="M21 12L3 12M3 12L11.5 3.5M3 12L11.5 20.5" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
         </a>
       {% else %}
-
-        <!-- Empty Placeholder for Spacing -->
-        <div class="w-12"></div>
-        
+        <span class="inline-flex items-center justify-center p-2 rounded-full text-gray-400 dark:text-gray-600 border border-[#D1D9D5]/60 dark:border-white/10 opacity-50 cursor-not-allowed select-none"
+              aria-disabled="true"
+              title="{% translate 'Föregående' %}">
+          <svg class="size-5" viewBox="0 0 24 24" stroke-width="2" fill="none" stroke="currentColor" aria-hidden="true">
+              <path d="M21 12L3 12M3 12L11.5 3.5M3 12L11.5 20.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </span>
       {% endif %}
 
       <!-- Centered Text -->
-      <span class="flex flex-row items-center gap-x-1 h-full text-sm font-medium dark:text-gray-300">
+      <span class="inline-flex items-center justify-center gap-x-1 text-sm font-medium text-gray-700 dark:text-gray-300 tabular-nums">
         {% if startnum > completeListSize %}
           {% translate 'Fel startnummer' %}
         {% else %}
@@ -269,15 +207,22 @@
 
       <!-- Next -->
       {% if nextstartnum <= completeListSize %}
-        <a class="p-2 hover:bg-dark-alvin hover:text-white active:bg-dark-alvin active:text-white rounded-full transition duration-150 text-gray-700 dark:text-gray-300 cursor-pointer border border-[#D1D9D5] dark:border-white/15"
-           data-xbind:href="'{{ view_url|safe }}&start={{ nextstartnum }}&view=' + view"
-           title="{% translate 'Nästa' %}">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" stroke-width="2" fill="none" stroke="currentColor">
+        <a class="inline-flex items-center justify-center p-2 hover:bg-dark-alvin hover:text-white active:bg-dark-alvin active:text-white rounded-full transition duration-150 text-gray-700 dark:text-gray-300 cursor-pointer border border-[#D1D9D5] dark:border-white/15"
+          data-xbind:href="'{{ view_url|safe }}&start={{ nextstartnum }}&view=' + view"
+          title="{% translate 'Nästa' %}"
+          aria-label="{% translate 'Nästa' %}">
+          <svg class="size-5" viewBox="0 0 24 24" stroke-width="2" fill="none" stroke="currentColor" aria-hidden="true">
               <path d="M3 12L21 12M21 12L12.5 3.5M21 12L12.5 20.5" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
         </a>
       {% else %}
-        <div class="w-12"></div>
+        <span class="inline-flex items-center justify-center p-2 rounded-full text-gray-400 dark:text-gray-600 border border-[#D1D9D5]/60 dark:border-white/10 opacity-50 cursor-not-allowed select-none"
+              aria-disabled="true"
+              title="{% translate 'Nästa' %}">
+          <svg class="size-5" viewBox="0 0 24 24" stroke-width="2" fill="none" stroke="currentColor" aria-hidden="true">
+              <path d="M3 12L21 12M21 12L12.5 3.5M21 12L12.5 20.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </span>
       {% endif %}
 
     </nav>

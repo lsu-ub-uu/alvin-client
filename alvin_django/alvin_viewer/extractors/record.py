@@ -73,7 +73,7 @@ def extract(root: etree._Element) -> AlvinRecord:
         transcription = decorated_text(root, _xp(rt, "transcription")),
         table_of_contents = decorated_text(root, _xp(rt, "tableOfContents")),
         literature = decorated_text(root, _xp(rt, "listBibl")),
-        notes = decorated_texts_with_type(root, _xp(rt, "note"), ".", "noteTypeCollection", "./@noteType"),
+        notes = decorated_texts_with_type(root, _xp(rt, "note"), ".", "noteTypeCollection", "./@noteType", exclude_types={"internal"}),
         access_policy = decorated_text(root, _xp(rt, "accessPolicy")),
         related_records = related_records(root, _xp(rt, "relatedTo")),
         electronic_locators = electronic_locators(root, _xp(rt, "electronicLocator")),

@@ -26,9 +26,11 @@
     <link rel="alternate" href="{{ request.build_absolute_uri|cut:"en/" |cut:"no/" |cut:"sv/" }}" hreflang="x-default">
     
     <!-- Scripts -->
-
-      <!-- FOUC Fix -->
-     <script>
+    {% block jshead %}
+    {% endblock %}
+    
+    <!-- FOUC Fix -->
+    <script>
       document.documentElement.style.visibility = 'hidden';
       
       // Show When Ready
@@ -52,8 +54,6 @@
     {% block head %}
     {% endblock %}
 
-    {% block jshead %}
-    {% endblock %}
 
   </head>
   <body class="bg-gray-50 dark:bg-gray-900 text-[#333333] dark:text-off-white min-h-dvh flex flex-col"

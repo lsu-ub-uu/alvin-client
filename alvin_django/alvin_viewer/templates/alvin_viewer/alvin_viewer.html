@@ -20,14 +20,14 @@
 
     <!-- Saved search -->
     {% if value != None %}
-    <div>
-      <a class="flex w-fit pb-2 " href="{{ value }}">
-        <svg fill="currentColor" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+    <div class="w-fit mb-2 p-2 border rounded-full">
+      <a class="flex w-fit" href="{{ value }}">
+        <svg viewBox="0 0 24 24" fill="None" stroke="currentColor"
         class="size-6">
           <title>{% translate 'Tillbaka till sökresultatet' %}</title>
-          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
+          {% include '_icons/return.svg'%}
         </svg>
-        <span class="pl-2 uppercase pointer-events-none">{% translate 'Tillbaka till sökresultatet' %}</span>
+        <span class="px-2 uppercase pointer-events-none">{% translate 'Tillbaka till sökresultatet' %}</span>
       </a>
     </div>
     {% endif %}
@@ -55,10 +55,10 @@
                 class="flex flex-row gap-x-1 items-center h-10 dark:text-gray-200 bg-gray-100 dark:bg-white/10 border border-[#D1D9D5] rounded-md cursor-pointer p-2 text-center hover:bg-gray-300 hover:dark:bg-white/15 active:bg-gray-300 active:dark:bg-white/15 active:scale-[0.98] shadow-sm transition ease-in-out duration-150" 
           >
           <svg class="size-5" stroke-width="2" viewBox="0 0 24 24" fill="none" color="currentColor">
-              <title>{% translate 'Ladda ned' %}</title>
+              <title>{% translate 'Ladda ner' %}</title>
               {% include '_icons/download.svg' %}
           </svg>
-          <span>{% translate 'Ladda ned' %}</span>
+          <span>{% translate 'Ladda ner' %}</span>
         </button>
         <button class="flex flex-row gap-x-1 items-center h-10 dark:text-gray-200 bg-gray-100 dark:bg-white/10 border border-[#D1D9D5] rounded-md cursor-pointer p-2 text-center hover:bg-gray-300 hover:dark:bg-white/15 active:bg-gray-300 active:dark:bg-white/15 active:scale-[0.98] shadow-sm transition ease-in-out duration-150" data-xon.click="share = !share">
           <svg class="size-5" stroke-width="2" viewBox="0 0 24 24" fill="none" color="currentColor">
@@ -80,8 +80,7 @@
           <button type="submit" class="flex flex-row gap-x-1 h-10 dark:text-gray-200 cursor-pointer p-2 text-center hover:text-orange-600 active:text-orange-600 active:scale-[0.98]" data-xon.click="">
             <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke="currentColor">
               <title>{% translate 'Sök länkade poster' %}</title>
-              <path stroke-linecap="round" stroke-linejoin="round"
-                  d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+              {% include '_icons/search.svg' %}
             </svg>
             <span class="max-lg:hidden">{% translate 'Länkade poster' %}</span>
           </button>

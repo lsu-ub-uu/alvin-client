@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 16:58+0100\n"
+"POT-Creation-Date: 2026-12-08 16:05+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,62 +18,104 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#: .\alvin_django\context_processors.py:6
+#: .\templates\_partials\_userguidenavbar.html:107
+#: .\templates\_partials\_userguidenavbar.html:215
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:2
+#: .\vocabulary\templates\vocabulary\record.html:4
+#: .\vocabulary\templates\vocabulary\record.html:10
+msgid "Post"
+msgstr ""
+
+#: .\alvin_django\context_processors.py:7
+#: .\alvin_search\templates\alvin_search\_partials\_alvin_person_search.html:6
+#: .\alvin_search\templates\alvin_search\alvin_search.html:6
+#: .\alvin_search\templates\alvin_search\alvin_search.html:43
+#: .\alvin_search\views.py:52 .\templates\_partials\_userguidenavbar.html:110
+#: .\templates\_partials\_userguidenavbar.html:218
+#: .\vocabulary\templates\vocabulary\partials\_person_sidebar.html:2
+#: .\vocabulary\templates\vocabulary\person.html:4
+#: .\vocabulary\templates\vocabulary\person.html:10
+#: .\vocabulary\templates\vocabulary\record.html:77
+#: .\vocabulary\templates\vocabulary\record.html:78
+#: .\vocabulary\templates\vocabulary\work.html:39
+#: .\vocabulary\templates\vocabulary\work.html:40
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:5
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:86
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:228
+msgid "Person"
+msgstr ""
+
+#: .\alvin_django\context_processors.py:8
+#: .\alvin_search\templates\alvin_search\_partials\_alvin_organisation_search.html:6
+#: .\alvin_search\templates\alvin_search\alvin_search.html:7
+#: .\alvin_search\templates\alvin_search\alvin_search.html:48
+#: .\alvin_search\views.py:53 .\templates\_partials\_userguidenavbar.html:113
+#: .\templates\_partials\_userguidenavbar.html:221
+#: .\vocabulary\templates\vocabulary\organisation.html:4
+#: .\vocabulary\templates\vocabulary\organisation.html:10
+#: .\vocabulary\templates\vocabulary\partials\_organisation_sidebar.html:2
+#: .\vocabulary\templates\vocabulary\record.html:81
+#: .\vocabulary\templates\vocabulary\record.html:82
+#: .\vocabulary\templates\vocabulary\work.html:43
+#: .\vocabulary\templates\vocabulary\work.html:44
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:8
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:89
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:232
+msgid "Organisation"
+msgstr ""
+
+#: .\alvin_django\context_processors.py:9
+#: .\alvin_search\templates\alvin_search\alvin_search.html:8
+#: .\alvin_search\templates\alvin_search\alvin_search.html:53
+#: .\alvin_search\views.py:54 .\templates\_partials\_userguidenavbar.html:116
+#: .\templates\_partials\_userguidenavbar.html:224
+#: .\vocabulary\templates\vocabulary\manual.html:91
+#: .\vocabulary\templates\vocabulary\manual.html:112
+#: .\vocabulary\templates\vocabulary\organisation.html:148
+#: .\vocabulary\templates\vocabulary\partials\_place_sidebar.html:2
+#: .\vocabulary\templates\vocabulary\place.html:4
+#: .\vocabulary\templates\vocabulary\place.html:10
+#: .\vocabulary\templates\vocabulary\place.html:39
+#: .\vocabulary\templates\vocabulary\place.html:56
+#: .\vocabulary\templates\vocabulary\record.html:96
+#: .\vocabulary\templates\vocabulary\work.html:58
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:11
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:92
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:236
+msgid "Plats"
+msgstr ""
+
+#: .\alvin_django\context_processors.py:10
+#: .\alvin_search\templates\alvin_search\alvin_search.html:9
+#: .\alvin_search\templates\alvin_search\alvin_search.html:58
+#: .\alvin_search\views.py:55 .\templates\_partials\_userguidenavbar.html:119
+#: .\templates\_partials\_userguidenavbar.html:227
+#: .\vocabulary\templates\vocabulary\partials\_work_sidebar.html:2
+#: .\vocabulary\templates\vocabulary\work.html:4
+#: .\vocabulary\templates\vocabulary\work.html:10
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:14
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:95
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:240
+msgid "Verk"
+msgstr ""
+
 #: .\alvin_info\templates\alvin_info\about.html:5
-#: .\alvin_info\templates\alvin_info\about.html:48
+#: .\alvin_info\templates\alvin_info\about.html:13
 #: .\templates\_partials\_navbar.html:25 .\templates\_partials\_navbar.html:74
-#: .\templates\_partials\_side_nav.html:27
-#: .\templates\_partials\_top_nav.html:34
+#: .\templates\_partials\_side_nav.html:40
+#: .\templates\_partials\_top_nav.html:86
 msgid "Om Alvin"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:13
-#: .\alvin_info\templates\alvin_info\copyright.html:13
-#: .\alvin_info\templates\alvin_info\help.html:11
-#: .\alvin_info\templates\alvin_info\institutions.html:11
-#: .\vocabulary\templates\vocabulary\iiif.html:11
-#: .\vocabulary\templates\vocabulary\linkedart.html:11
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:11
-#: .\vocabulary\templates\vocabulary\place.html:11
-#: .\vocabulary\templates\vocabulary\rest-api.html:11
-#: .\vocabulary\templates\vocabulary\vocabulary.html:11
-msgid "På den här sidan"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\about.html:29
-#: .\alvin_info\templates\alvin_info\about.html:38
-#: .\alvin_info\templates\alvin_info\about.html:53
-msgid "Bakgrund och historik"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\about.html:30
-#: .\alvin_info\templates\alvin_info\about.html:39
-#: .\alvin_info\templates\alvin_info\about.html:84
-msgid "Referensmodell"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\about.html:31
-#: .\alvin_info\templates\alvin_info\about.html:40
-#: .\alvin_info\templates\alvin_info\about.html:101
-#: .\alvin_info\templates\alvin_info\copyright.html:30
-#: .\alvin_info\templates\alvin_info\copyright.html:37
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:205
-msgid "Metadata"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\about.html:32
-#: .\alvin_info\templates\alvin_info\about.html:41
-#: .\alvin_info\templates\alvin_info\about.html:124
-msgid "Tillgänglighet"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\about.html:49
+#: .\alvin_info\templates\alvin_info\about.html:14
 msgid ""
 "Alvin är en plattform för tillgängliggörande och långsiktigt bevarande av "
 "digitaliserat kulturarvsmaterial från biblioteks-, arkiv- och museisamlingar "
 "i Sverige och Norge."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:50
+#: .\alvin_info\templates\alvin_info\about.html:15
 msgid ""
 "Systemet utvecklades vid Uppsala universitetsbibliotek och har varit i drift "
 "sedan 2014. Det leds av ett konsortium bestående av universitetsbiblioteken "
@@ -81,7 +123,7 @@ msgid ""
 "ytterligare ett tjugotal institutioner som publicerat material i Alvin."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:51
+#: .\alvin_info\templates\alvin_info\about.html:16
 msgid ""
 "Förutom institutionernas egna samlingar fungerar Alvin som ett digitalt "
 "arkiv för att bevara resultaten från ett antal externt finansierade "
@@ -89,7 +131,7 @@ msgid ""
 "perspektiv."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:52
+#: .\alvin_info\templates\alvin_info\about.html:17
 msgid ""
 "Portalen innehåller arkiv, böcker, manuskript, bilder, kartor, föremål, "
 "noterad musik, video, ljudfiler och en del annat material. Det mesta av det "
@@ -98,46 +140,51 @@ msgid ""
 "fritt tillgängliga under Creative Commons CC0."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:54
+#: .\alvin_info\templates\alvin_info\about.html:18
+#: .\alvin_info\templates\alvin_info\partials\_about_sidebar.html:2
+msgid "Bakgrund och historik"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\about.html:19
 msgid ""
 "Alvin utvecklades ursprungligen för att befintliga bibliotekssystem inte "
 "tillräckligt bra hanterade:"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:56
+#: .\alvin_info\templates\alvin_info\about.html:21
 msgid "katalogisering av material som inte är böcker"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:57
+#: .\alvin_info\templates\alvin_info\about.html:22
 msgid "länkad data"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:58
+#: .\alvin_info\templates\alvin_info\about.html:23
 msgid "exemplarspecifik information"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:59
+#: .\alvin_info\templates\alvin_info\about.html:24
 msgid "lagring/visning av digitalt material"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:60
+#: .\alvin_info\templates\alvin_info\about.html:25
 msgid "sökmotorvänlighet (Google etc.)"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:62
+#: .\alvin_info\templates\alvin_info\about.html:27
 msgid ""
 "Dessutom eftersträvades en enhetlig lösning för olika typer av material "
 "istället för specifika system för olika resurstyper, samlingar eller projekt."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:63
+#: .\alvin_info\templates\alvin_info\about.html:28
 msgid ""
 "Alvin har sin grund i ett antal olika projekt som genom åren drivits vid "
 "enheten för digital publicering och senare enheten för bibliotekssystem vid "
 "Uppsala universitetsbibliotek."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:64
+#: .\alvin_info\templates\alvin_info\about.html:29
 msgid ""
 "Några exempel är egenutvecklade databaslösningar för Erik Wallers omfattande "
 "autografsamling samt kart- och bildsamlingarna vid Uppsala "
@@ -145,13 +192,13 @@ msgid ""
 "provenienser) och Ediffah (personarkiv)."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:65
+#: .\alvin_info\templates\alvin_info\about.html:30
 msgid ""
 "Till dessa kom ett antal mindre projekt eller system som utvecklats för "
 "biblioteket av andra parter."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:66
+#: .\alvin_info\templates\alvin_info\about.html:31
 msgid ""
 "Efterhand stod det klart att förvaltning, drift och vidareutveckling av en "
 "sådan vildvuxen flora av disparata system och tekniker, som måste handhas "
@@ -159,18 +206,18 @@ msgid ""
 "personberoende och ohållbar i längden."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:67
+#: .\alvin_info\templates\alvin_info\about.html:32
 msgid ""
 "Systemen var inte heller konstruerade för att kommunicera med varandra. De "
 "olika bakomliggande utvecklingsprojekten hade heller inte samordnas i någon "
 "form utan drivits helt separat från varandra."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:69
+#: .\alvin_info\templates\alvin_info\about.html:34
 msgid "Slutrapporten"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:69
+#: .\alvin_info\templates\alvin_info\about.html:34
 msgid ""
 "(2011) till projektet LUPP (Digitaliseringssamarbete mellan "
 "Stiftsbiblioteket vid Linköpings stadsbibliotek och Uppsala "
@@ -180,7 +227,7 @@ msgid ""
 "ut/läggas ner."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:70
+#: .\alvin_info\templates\alvin_info\about.html:35
 msgid ""
 "I LUPP-rapporten lanserades därför för första gången Alvin som koncept. "
 "Tanken var alltså att istället för att använda tio olika databasprogramvaror "
@@ -195,32 +242,32 @@ msgid ""
 "med samma lösningar."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:72
+#: .\alvin_info\templates\alvin_info\about.html:37
 msgid ""
 "Den tekniska utvecklingen av Alvin som ett verktyg för digitalisering av "
 "forskningsbibliotekens arkivsamlingar grundades i projektet"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:72
+#: .\alvin_info\templates\alvin_info\about.html:37
 msgid "ett tvåårigt infrastrukturprojekt som genomfördes mellan 2012 och 2014."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:73
+#: .\alvin_info\templates\alvin_info\about.html:38
 msgid ""
 "Som slutpunkt i projektet lanserades Alvin på konferensen Digitalisera - men "
 "sen då? på Nordiska museet den 28 november 2014."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:76
-#: .\alvin_info\templates\alvin_info\about.html:77
+#: .\alvin_info\templates\alvin_info\about.html:41
+#: .\alvin_info\templates\alvin_info\about.html:42
 msgid "Alvin startsida 2014"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:80
+#: .\alvin_info\templates\alvin_info\about.html:45
 msgid "Förvaltning"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:81
+#: .\alvin_info\templates\alvin_info\about.html:46
 msgid ""
 "Eftersom en digital plattform som Alvin säkert skulle väcka intresse bland "
 "andra kulturarvsinstitutioner arbetade ArkA-D-projektet fram en "
@@ -229,14 +276,14 @@ msgid ""
 "publiceringsplattformen"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:82
+#: .\alvin_info\templates\alvin_info\about.html:47
 msgid ""
 "Under 2015 började konsortiet ta form med Linköpings stadsbibliotek (den "
 "ursprungliga partnern från LUPP) som första medlem i Alvin efter Uppsala "
 "universitetsbibliotek."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:83
+#: .\alvin_info\templates\alvin_info\about.html:48
 msgid ""
 "Från och med halvårsskiftet 2017 övergick Alvin från tidigare projektstadium "
 "till ett system i full förvaltning, nu med ett antal nya medlemmar och "
@@ -244,54 +291,66 @@ msgid ""
 "finansieras därmed genom årliga medlemsavgifter."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:85
+#: .\alvin_info\templates\alvin_info\about.html:49
+#: .\alvin_info\templates\alvin_info\partials\_about_sidebar.html:3
+msgid "Referensmodell"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\about.html:50
 msgid ""
 "Konceptuellt bygger systemet på OAIS-modellen (Open Archival Information "
 "System)."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:86
+#: .\alvin_info\templates\alvin_info\about.html:51
 msgid ""
 "Ett OAIS-uppbyggt digitalt arkiv är byggt på sex funktionella beståndsdelar:"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:88
+#: .\alvin_info\templates\alvin_info\about.html:53
 msgid ""
 "tillhandahåller funktioner och tjänster för att ta emot informationspaket "
 "från arkivbildare samt att förbereda dem för lagring och hantering i arkivet."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:89
+#: .\alvin_info\templates\alvin_info\about.html:54
 msgid "tillhandahåller tjänster och funktioner för lagring."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:90
+#: .\alvin_info\templates\alvin_info\about.html:55
 msgid ""
 "tillhandahåller tjänster och funktioner som att kunna skapa, underhålla och "
 "inhämta beskrivande information som lagrats i arkivet. Syftet är att den "
 "digitala informationen ska kunna vara tillgänglig under en längre tid."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:91
+#: .\alvin_info\templates\alvin_info\about.html:56
 msgid ""
 "tillhandahåller tjänster och funktioner för det övergripande underhållet av "
 "arkivet."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:92
+#: .\alvin_info\templates\alvin_info\about.html:57
 msgid ""
 "tillhandahåller tjänster och funktioner som hjälper användaren att hitta "
 "informationen som lagrats arkivet."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:93
+#: .\alvin_info\templates\alvin_info\about.html:58
 msgid ""
 "tillhandahåller tjänster och funktioner som har till uppgift att övervaka "
 "arkivets externa miljö och ge rekommendationer för att säkerställa att "
 "informationen inte förloras över tiden."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:102
+#: .\alvin_info\templates\alvin_info\about.html:66
+#: .\alvin_info\templates\alvin_info\partials\_about_sidebar.html:4
+#: .\alvin_info\templates\alvin_info\partials\_copyright_sidebar.html:3
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:292
+msgid "Metadata"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\about.html:67
 msgid ""
 "Alvins datamodell är specifikt utformad för beskrivningar av material i "
 "kulturarvssamlingar på bibliotek, museer och arkiv. För att kunna hantera "
@@ -300,29 +359,31 @@ msgid ""
 "inklusive"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:109
-#: .\alvin_info\templates\alvin_info\institutions.html:100
+#: .\alvin_info\templates\alvin_info\about.html:74
+#: .\alvin_info\templates\alvin_info\partials\_institutions_right.html:13
 msgid "och"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:112
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:233
-#: .\vocabulary\templates\vocabulary\vocabulary.html:30
-#: .\vocabulary\templates\vocabulary\vocabulary.html:40
-#: .\vocabulary\templates\vocabulary\vocabulary.html:96
+#: .\alvin_info\templates\alvin_info\about.html:77
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:332
+#: .\vocabulary\templates\vocabulary\manual.html:15
+#: .\vocabulary\templates\vocabulary\partials\_manual_sidebar.html:3
+#: .\vocabulary\templates\vocabulary\partials\_vocabulary_sidebar.html:5
+#: .\vocabulary\templates\vocabulary\vocabulary.html:56
 msgid "Länkad data"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:113
-#: .\vocabulary\templates\vocabulary\vocabulary.html:97
+#: .\alvin_info\templates\alvin_info\about.html:78
+#: .\vocabulary\templates\vocabulary\vocabulary.html:57
 msgid ""
 "Modellen är baserad på länkad data och beskrivningen av relationer mellan "
 "olika poster. Länkningen kan vara hierarkisk (värd/del), parallell (olika "
 "versioner eller format) eller till en annan relaterad post."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:114
-#: .\vocabulary\templates\vocabulary\vocabulary.html:98
+#: .\alvin_info\templates\alvin_info\about.html:79
+#: .\vocabulary\templates\vocabulary\manual.html:17
+#: .\vocabulary\templates\vocabulary\vocabulary.html:58
 msgid ""
 "Bibliografiska poster och auktoritetsposter är länkade genom en typ av "
 "relation (roll) för så kallade agenter (personer eller organisationer). En "
@@ -330,57 +391,62 @@ msgid ""
 "länkas till en person genom rollen \"arkivbildare\"."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:115
-#: .\vocabulary\templates\vocabulary\vocabulary.html:99
+#: .\alvin_info\templates\alvin_info\about.html:80
+#: .\vocabulary\templates\vocabulary\vocabulary.html:59
 msgid ""
 "En bibliografisk post i Alvin beskriver antingen en enskild resurs (bok, "
 "bild, karta etc.) eller en samling resurser (t.ex. ett arkiv)."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:118
-#: .\vocabulary\templates\vocabulary\vocabulary.html:102
+#: .\alvin_info\templates\alvin_info\about.html:83
+#: .\vocabulary\templates\vocabulary\vocabulary.html:62
 msgid "Länkad data, exempel"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:119
-#: .\vocabulary\templates\vocabulary\vocabulary.html:103
+#: .\alvin_info\templates\alvin_info\about.html:84
+#: .\vocabulary\templates\vocabulary\vocabulary.html:63
 msgid ""
 "Exempel: Länkad data för Uppsala universitetsbiblioteks exemplar av Röda "
 "rummet av August Strindberg."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:122
+#: .\alvin_info\templates\alvin_info\about.html:87
 msgid "Beständig identifikator"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:123
+#: .\alvin_info\templates\alvin_info\about.html:88
 msgid ""
 "URN är en unik och beständig identifikator som tilldelas elektroniska "
 "resurser på internet. I Alvin används"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:123
+#: .\alvin_info\templates\alvin_info\about.html:88
 msgid "som tilldelas av Kungliga biblioteket"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:125
+#: .\alvin_info\templates\alvin_info\about.html:89
+#: .\alvin_info\templates\alvin_info\partials\_about_sidebar.html:5
+msgid "Tillgänglighet"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\about.html:90
 msgid ""
 "Innehållet i Alvin består av reproduktioner av föremål från "
 "kulturarvssamlingar. I"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:126
+#: .\alvin_info\templates\alvin_info\about.html:91
 msgid "Lag (2018:1937) om tillgänglighet till digital offentlig service"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:127
+#: .\alvin_info\templates\alvin_info\about.html:92
 msgid ""
 "är enligt 9§ stycke 4 \"reproduktioner av föremål från kulturarvssamlingar "
 "som inte kan göras fullständigt tillgängliga utan betydande hinder\" "
 "undantagna från lagens tillämpningsområde."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\about.html:128
+#: .\alvin_info\templates\alvin_info\about.html:93
 msgid ""
 "Med föremål från kulturarvssamlingar avses (enligt 7§) privat eller "
 "offentligt ägda föremål av historiskt, konstnärligt, arkeologiskt, "
@@ -388,21 +454,16 @@ msgid ""
 "förvaltas av kulturinstitutioner."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:5
-#: .\alvin_info\templates\alvin_info\copyright.html:44
+#: .\alvin_info\templates\alvin_info\copyright.html:3
+#: .\alvin_info\templates\alvin_info\copyright.html:9
 #: .\templates\_partials\_navbar.html:27 .\templates\_partials\_navbar.html:76
-#: .\templates\_partials\_side_nav.html:29
-#: .\templates\_partials\_top_nav.html:40
+#: .\templates\_partials\_side_nav.html:42
+#: .\templates\_partials\_top_nav.html:92
 msgid "Upphovsrätt"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:29
-#: .\alvin_info\templates\alvin_info\copyright.html:36
-msgid "Digitala verk"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\copyright.html:45
-#: .\vocabulary\templates\vocabulary\iiif.html:44
+#: .\alvin_info\templates\alvin_info\copyright.html:10
+#: .\vocabulary\templates\vocabulary\iiif.html:12
 msgid ""
 "Nästan allt digitalt material som du hittar i Alvin får användas helt fritt. "
 "Var dock uppmärksam på att en del modernare material kan vara "
@@ -410,60 +471,59 @@ msgid ""
 "gäller."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:46
+#: .\alvin_info\templates\alvin_info\copyright.html:11
 msgid "Licensiering av digitala verk i Alvin"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:48
+#: .\alvin_info\templates\alvin_info\copyright.html:13
 msgid ""
 "Merparten av det digitala materialet i Alvin saknar upphovsrätt och görs "
 "tillgängligt enligt"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:49
+#: .\alvin_info\templates\alvin_info\copyright.html:14
 msgid ""
 "För material med upphovsrätt kan upphovsmannen välja licens för publicering "
 "enligt"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:50
+#: .\alvin_info\templates\alvin_info\copyright.html:15
 msgid "Material med upphovsrätt som saknar licens publiceras som"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:52
+#: .\alvin_info\templates\alvin_info\copyright.html:17
 msgid ""
 "Varje deltagande medlem i Alvin ansvarar för korrekt uppmärkning och "
 "publicering av eget material."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:53
+#: .\alvin_info\templates\alvin_info\copyright.html:18
 msgid "Metadata i Alvin"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:54
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:53
+#: .\alvin_info\templates\alvin_info\copyright.html:19
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:12
 msgid "Metadataposter från Alvin är fritt tillgängliga enligt"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\copyright.html:54
+#: .\alvin_info\templates\alvin_info\copyright.html:19
 msgid ""
 "Vem som helst kan sedan använda uppgifterna på vilket sätt som helst och för "
 "vilket syfte som helst, inklusive kommersiella ändamål."
 msgstr ""
 
 #: .\alvin_info\templates\alvin_info\help.html:4
-#: .\alvin_info\templates\alvin_info\help.html:46
-#: .\templates\_partials\_side_nav.html:31
-#: .\templates\_partials\_top_nav.html:46
+#: .\alvin_info\templates\alvin_info\help.html:10
+#: .\templates\_partials\_side_nav.html:44
+#: .\templates\_partials\_top_nav.html:98
 msgid "Hjälp"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:27
-#: .\alvin_info\templates\alvin_info\help.html:36
-#: .\alvin_info\templates\alvin_info\help.html:47
-#: .\alvin_info\templates\alvin_info\start_search.html:5
-#: .\alvin_info\templates\alvin_info\start_search.html:17
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:356
+#: .\alvin_info\templates\alvin_info\help.html:11
+#: .\alvin_info\templates\alvin_info\partials\_help_sidebar.html:2
+#: .\alvin_info\templates\alvin_info\start_search.html:4
+#: .\alvin_info\templates\alvin_info\start_search.html:14
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:154
 #: .\templates\_partials\_extended_search.html:5
 #: .\templates\_partials\_extended_search.html:12
 #: .\templates\_partials\_navbar.html:61
@@ -471,132 +531,112 @@ msgstr ""
 msgid "Sök"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:28
-#: .\alvin_info\templates\alvin_info\help.html:37
-#: .\alvin_info\templates\alvin_info\help.html:82
-msgid "Ladda ner och använd"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\help.html:29
-#: .\alvin_info\templates\alvin_info\help.html:38
-#: .\alvin_info\templates\alvin_info\help.html:98
-#: .\templates\_partials\_navbar.html:63
-msgid "Bildvisare"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\help.html:30
-#: .\alvin_info\templates\alvin_info\help.html:39
-#: .\alvin_info\templates\alvin_info\help.html:106
-#: .\templates\_partials\_navbar.html:64
-msgid "API"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\help.html:48
+#: .\alvin_info\templates\alvin_info\help.html:12
 msgid "Trunkering, maskering och fraser"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:49
+#: .\alvin_info\templates\alvin_info\help.html:13
 msgid "Trunkering"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:50
+#: .\alvin_info\templates\alvin_info\help.html:14
 msgid ""
 "Trunkera med asterisk (*) för att hitta ord med varierande ändelser och "
 "avledningar. Högertrunkering är vanligast. Sökningen hittar alla ord som "
 "börjar med den inskrivna ordstammen."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:51
+#: .\alvin_info\templates\alvin_info\help.html:15
 msgid "<span class=\"font-semibold\">Exempel:</span> catalog*"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:52
+#: .\alvin_info\templates\alvin_info\help.html:16
 msgid ""
 "<span class=\"font-semibold\">Resultat:</span> Sökningen hittar poster som "
 "innehåller ordet catalog, catalogue, catalogues, cataloging, cataloguing etc."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:53
+#: .\alvin_info\templates\alvin_info\help.html:17
 msgid "Trunkeringstecknet kan också användas inuti ett sökord"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:54
+#: .\alvin_info\templates\alvin_info\help.html:18
 msgid "<span class=\"font-semibold\">Exempel:</span> johans*on"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:55
+#: .\alvin_info\templates\alvin_info\help.html:19
 msgid ""
 "<span class=\"font-semibold\">Resultat:</span> Sökningen hittar poster som "
 "innehåller både Johanson och Johansson."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:56
+#: .\alvin_info\templates\alvin_info\help.html:20
 msgid "Maskering"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:57
+#: .\alvin_info\templates\alvin_info\help.html:21
 msgid ""
 "Använd frågetecken (?) för att hitta stavningsvarianter. Varje frågetecken "
 "motsvarar ett tecken."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:58
+#: .\alvin_info\templates\alvin_info\help.html:22
 msgid "<span class=\"font-semibold\">Exempel:</span> lind??ist"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:59
+#: .\alvin_info\templates\alvin_info\help.html:23
 msgid ""
 "<span class=\"font-semibold\">Resultat:</span> Sökningen hittar poster som "
 "innehåller Lindkvist, Lindqvist, Lindquist etc."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:60
+#: .\alvin_info\templates\alvin_info\help.html:24
 msgid ""
 "Maskeringstecknet kan användas tillsammans med trunkeringstecken (i samma "
 "sökord). I så fall måste maskeringsstecknet komma före trunkeringen."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:61
+#: .\alvin_info\templates\alvin_info\help.html:25
 msgid "<span class=\"font-semibold\">Exempel:</span> e?onom*"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:62
+#: .\alvin_info\templates\alvin_info\help.html:26
 msgid ""
 "<span class=\"font-semibold\">Resultat:</span> Sökningen hittar poster som "
 "innehåller ordet ekonom, ekonomi, ekonomisk, economist, economy économique "
 "etc."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:63
+#: .\alvin_info\templates\alvin_info\help.html:27
 msgid "Fraser"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:64
+#: .\alvin_info\templates\alvin_info\help.html:28
 msgid "Använd citationstecken (\") för att söka på exakta fraser."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:65
+#: .\alvin_info\templates\alvin_info\help.html:29
 msgid "<span class=\"font-semibold\">Exempel:</span> \"teknisk fysik\""
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:66
+#: .\alvin_info\templates\alvin_info\help.html:30
 msgid ""
 "<span class=\"font-semibold\">Resultat:</span> Sökningen ger träff på orden "
 "ihop och i angiven ordning."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:67
+#: .\alvin_info\templates\alvin_info\help.html:31
 msgid "Fulltextsökning"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:68
+#: .\alvin_info\templates\alvin_info\help.html:32
 msgid ""
 "Enkel och utökad sökning i Alvin söker i all registrerad metadata (titlar, "
 "beskrivningar, ämnesord etc.) men inte i själva den inskannade dokument-"
 "texten eller transkriptioner av den."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:69
+#: .\alvin_info\templates\alvin_info\help.html:33
 msgid ""
 "Eftersom en stor del av de tryckta textdokumenten i Alvin även publiceras "
 "som OCR (object character recognition)-tolkade PDF-filer är det dock möjligt "
@@ -604,31 +644,36 @@ msgid ""
 "filer, som t.ex. Google."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:71
+#: .\alvin_info\templates\alvin_info\help.html:34
 msgid ""
 "Ange då ett eller flera sökord i Googles sökruta samt lägg till "
 "avgränsningarna site:www.alvin-portal.org respektive filetype:pdf för att "
 "söka specifikt i PDF-filer i Alvin."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:73
+#: .\alvin_info\templates\alvin_info\help.html:35
 msgid "<span class=\"font-semibold\">Exempel:</span> "
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:75
+#: .\alvin_info\templates\alvin_info\help.html:36
 msgid "för att hitta texter i Alvin med sökordet \"mynt\"."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:77
+#: .\alvin_info\templates\alvin_info\help.html:37
 msgid ""
 "Observera att alla PDF-filer i Alvin inte garanterat är indexerade i Google.."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:83
+#: .\alvin_info\templates\alvin_info\help.html:38
+#: .\alvin_info\templates\alvin_info\partials\_help_sidebar.html:3
+msgid "Ladda ner och använd"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\help.html:39
 msgid "Hur laddar jag ner en högupplöst fil?"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:84
+#: .\alvin_info\templates\alvin_info\help.html:40
 msgid ""
 "Klicka på knappen \"Ladda ned\" under bildvisaren i posten. Då öppnas ett "
 "nytt fönster. Under fliken \"Bilder\" gå till \"Ladda ner enskilda bilder\" "
@@ -636,11 +681,11 @@ msgid ""
 "klicka på \"Ladda ned\". De valda bilderna sparas i en zip-fil på din enhet. "
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:85
+#: .\alvin_info\templates\alvin_info\help.html:41
 msgid "Hur laddar jag ner en lågupplöst fil?"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:86
+#: .\alvin_info\templates\alvin_info\help.html:42
 msgid ""
 "Klicka på knappen \"Ladda ned\" under bildvisaren i posten. Då öppnas ett "
 "nytt fönster. Under fliken \"Bilder\" gå till \"Ladda ner enskilda bilder\" "
@@ -648,20 +693,20 @@ msgid ""
 "\"Ladda ned\". De valda bilderna sparas i en zip-fil på din enhet. "
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:87
+#: .\alvin_info\templates\alvin_info\help.html:43
 msgid "Hur laddar jag ner en hel bok?"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:88
+#: .\alvin_info\templates\alvin_info\help.html:44
 msgid ""
 "Klicka på knappen \"Ladda ned\" under bildvisaren i posten. Då öppnas ett "
 "nytt fönster. För att hämta originalbilderna under fliken \"Bilder\" gå till "
-"\"Ladda ner alla bilder\". Välj \"Original\" (högupplösta) eller \"JP2\" "
-"(komprimerade) och klicka på \"Ladda ned\". Bilderna sparas i en zip-fil på "
-"din enhet."
+"\"Ladda ner alla bilder\". Välj \"Original\" (högupplösta) eller "
+"\"JP2\" (komprimerade) och klicka på \"Ladda ned\". Bilderna sparas i en zip-"
+"fil på din enhet."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:89
+#: .\alvin_info\templates\alvin_info\help.html:45
 msgid ""
 "De flesta böcker/texter publiceras förutom som högupplösta bilder per sida "
 "som en bilaga i form av en sammanhållen PDF-fil med alla ingående sidor. Om "
@@ -670,11 +715,11 @@ msgid ""
 "\"Dokument\" i \"Ladda ned\"-fönstret och öppnas när man klickar på länken."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:90
+#: .\alvin_info\templates\alvin_info\help.html:46
 msgid "Vilken länk ska jag använda när jag vill dela/skicka en post i Alvin?"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:91
+#: .\alvin_info\templates\alvin_info\help.html:47
 msgid ""
 "Klicka på knappen \"Dela\" under postens rubrik. Det finns två länkar till "
 "varje bibliografisk post. Vi rekommenderar den \"Permanenta länken\" som "
@@ -686,35 +731,35 @@ msgid ""
 "användas. Klicka på Kopiera-ikonen för att spara länken i urklipp."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:92
+#: .\alvin_info\templates\alvin_info\help.html:48
 msgid "Får jag publicera allt som jag hittar i Alvin?"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:93
+#: .\alvin_info\templates\alvin_info\help.html:49
 msgid ""
 "Nästan allt som du hittar i Alvin får du använda helt fritt. Var dock "
 "uppmärksam på att en del modernare material kan vara upphovsrättskyddat. "
 "Rättighetslicensen längst ner på postsidan talar om vad som gäller."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:94
+#: .\alvin_info\templates\alvin_info\help.html:50
 msgid "Vad betyder rättighetslicenserna?"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:95
+#: .\alvin_info\templates\alvin_info\help.html:51
 msgid ""
 "Klicka på \"Information om licensen\" för att se en förklarande text. Den "
 "mest förekommande licensen Public Domain Mark betyder att upphovsrätten har "
 "gått ut och att verket får användas helt fritt."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:96
+#: .\alvin_info\templates\alvin_info\help.html:52
 msgid ""
 "Jag vill publicera en bild som jag hittat i Alvin, vad ska jag skriva i "
 "bildtexten?"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:97
+#: .\alvin_info\templates\alvin_info\help.html:53
 msgid ""
 "Om möjligt ska upphovspersonens namn alltid anges. Den ägande institutionens "
 "namn och eventuellt signum eller liknande bör också framgå. Exempel: \"ödet "
@@ -722,13 +767,19 @@ msgid ""
 "universitetsbibliotek, K. Boye 4."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:99
+#: .\alvin_info\templates\alvin_info\help.html:54
+#: .\alvin_info\templates\alvin_info\partials\_help_sidebar.html:4
+#: .\templates\_partials\_navbar.html:63
+msgid "Bildvisare"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\help.html:55
 msgid ""
 "Filer i bildformat som .tif, .jpg eller .gif öppnas i Alvins särskilda "
 "bildvisare som öppnas överst på postsidan"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:100
+#: .\alvin_info\templates\alvin_info\help.html:56
 msgid ""
 "I bildvisaren kan du zooma in och ut i bilden genom att antingen klicka "
 "direkt på den eller använda + och - i navigeringen till vänster. Hur långt "
@@ -737,13 +788,13 @@ msgid ""
 "en ny bild."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:101
+#: .\alvin_info\templates\alvin_info\help.html:57
 msgid ""
 "Det är också möjligt att rotera bilden till höger eller vänster med hjälp av "
 "pilarna i vänsternavigeringen."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:102
+#: .\alvin_info\templates\alvin_info\help.html:58
 msgid ""
 "Genom att välja Tumnagel-ikonen (fyra rutor) uppe till höger i bildvisaren "
 "får du snabbt en överblick över samtliga bilder som är kopplade till posten, "
@@ -752,46 +803,52 @@ msgid ""
 "och bakåt i navigeringen längst upp i tumnagelfältet."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:103
+#: .\alvin_info\templates\alvin_info\help.html:59
 msgid ""
 "Välj Dokument-ikonen under Tumnagel-ikonen för att i förekommande fall se "
 "transkriptioner eller översättningar parallellt med bilderna i bildvisaren."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:104
+#: .\alvin_info\templates\alvin_info\help.html:60
 msgid ""
 "Klicka på ikonen med fyra pilar längst upp i vänsternavigeringen för att "
 "öppna bildvisaren i helskärmsläge och tryck ESC för att avsluta det."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:105
+#: .\alvin_info\templates\alvin_info\help.html:61
 msgid ""
 "Hem-ikonen (huset) i vänsternavigeringen återställer zoomingen till "
 "utgångsläget."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:107
+#: .\alvin_info\templates\alvin_info\help.html:62
+#: .\alvin_info\templates\alvin_info\partials\_help_sidebar.html:5
+#: .\templates\_partials\_navbar.html:64
+msgid "API"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\help.html:63
 msgid "Metadata och filer i Alvin kan nås på flera olika sätt:"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:110
-#: .\vocabulary\templates\vocabulary\rest-api.html:55
+#: .\alvin_info\templates\alvin_info\help.html:66
+#: .\vocabulary\templates\vocabulary\rest-api.html:11
 msgid ""
 "Medlemmar kan läsa, skapa och uppdatera poster i Alvin via ett REST-API som "
 "bygger på Cora, ett metadatadrivet generiskt öppet digitalt arkivsystem "
 "utformat för att hantera strukturerad metadata och filer."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:112
-#: .\vocabulary\templates\vocabulary\linkedart.html:47
+#: .\alvin_info\templates\alvin_info\help.html:68
+#: .\vocabulary\templates\vocabulary\linkedart.html:11
 msgid ""
 "är en applikationsprofil baserad på relevanta internationella standarder som "
 "kan användas för att beskriva kulturarvsresurser med fokus på konst och "
 "museirelaterad verksamhet."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:114
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:52
+#: .\alvin_info\templates\alvin_info\help.html:70
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:11
 msgid ""
 "Open Archives Initiative Protocol for Metadata Harvesting (OAI-PMH) är ett "
 "protokoll som utvecklats för att samla in metadatabeskrivningar av poster i "
@@ -799,482 +856,290 @@ msgid ""
 "Metadataposter från Alvin kan hämtas via protokollet"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\help.html:116
-#: .\vocabulary\templates\vocabulary\iiif.html:43
+#: .\alvin_info\templates\alvin_info\help.html:72
+#: .\vocabulary\templates\vocabulary\iiif.html:11
 msgid ""
 "International Image Interoperability Framework (IIIF) definierar universella "
 "standarder för att beskriva och leverera bilder över webben."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\institutions.html:4
-#: .\alvin_info\templates\alvin_info\institutions.html:44
+#: .\alvin_info\templates\alvin_info\institutions.html:3
+#: .\alvin_info\templates\alvin_info\institutions.html:9
 #: .\templates\_partials\_navbar.html:26 .\templates\_partials\_navbar.html:75
-#: .\templates\_partials\_side_nav.html:28
-#: .\templates\_partials\_top_nav.html:37
+#: .\templates\_partials\_side_nav.html:41
+#: .\templates\_partials\_top_nav.html:89
 msgid "Institutioner"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\institutions.html:27
-#: .\alvin_info\templates\alvin_info\institutions.html:35
-#: .\alvin_info\templates\alvin_info\institutions.html:48
-msgid "Alvinkonsortiet"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\institutions.html:28
-#: .\alvin_info\templates\alvin_info\institutions.html:36
-msgid "Övriga medlemmar"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\institutions.html:29
-#: .\alvin_info\templates\alvin_info\institutions.html:37
-#: .\alvin_info\templates\alvin_info\institutions.html:74
-msgid "Andra institutioner"
-msgstr ""
-
-#: .\alvin_info\templates\alvin_info\institutions.html:45
+#: .\alvin_info\templates\alvin_info\institutions.html:10
 msgid ""
 "Alvin är ett samarbete mellan många olika organisationer inom den nordiska "
 "arkiv-, biblioteks- och museisektorn. Detta är de enheter som innehar "
 "originalföremålet eller från vilka det är tillgängligt."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\institutions.html:46
+#: .\alvin_info\templates\alvin_info\institutions.html:11
 msgid "Det finns"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\institutions.html:46
+#: .\alvin_info\templates\alvin_info\institutions.html:11
 msgid "arkivinstitutioner i Alvin."
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\institutions.html:51
+#: .\alvin_info\templates\alvin_info\institutions.html:13
+#: .\alvin_info\templates\alvin_info\partials\_institutions_sidebar.html:2
+msgid "Alvinkonsortiet"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\institutions.html:16
 msgid "Alvins ursprungliga medlemmar och styrgrupp"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\institutions.html:61
+#: .\alvin_info\templates\alvin_info\institutions.html:26
 msgid "Övriga medlemmar i Alvin"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\institutions.html:64
+#: .\alvin_info\templates\alvin_info\institutions.html:29
 msgid "Institutioner som använder Alvin regelbundet"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\institutions.html:77
+#: .\alvin_info\templates\alvin_info\institutions.html:39
+#: .\alvin_info\templates\alvin_info\partials\_institutions_sidebar.html:4
+msgid "Andra institutioner"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\institutions.html:42
 msgid ""
 "Underordnade enheter till medlemmar eller institutioner med material "
 "relaterat till projekt"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\institutions.html:94
+#: .\alvin_info\templates\alvin_info\partials\_copyright_sidebar.html:2
+msgid "Digitala verk"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\partials\_institutions_right.html:7
 msgid "I samarbete med:"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\start.html:4 .\templates\master.html:8
+#: .\alvin_info\templates\alvin_info\partials\_institutions_sidebar.html:3
+msgid "Övriga medlemmar"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\partials\_sidebar.html:6
+#: .\vocabulary\templates\vocabulary\partials\_sidebar.html:6
+msgid "På den här sidan"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\start.html:5 .\templates\master.html:10
 msgid "Startsida"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\start.html:10
-msgid "nordisk plattform för digitaliserat kulturarv"
+#: .\alvin_info\templates\alvin_info\start.html:25
+msgid "Nordisk plattform för digitaliserat kulturarv"
 msgstr ""
 
-#: .\alvin_info\templates\alvin_info\start_search.html:11
+#: .\alvin_info\templates\alvin_info\start.html:35
+msgid "Om bakgrundsbilden"
+msgstr ""
+
+#: .\alvin_info\templates\alvin_info\start_search.html:10
 #: .\templates\_partials\_extended_search.html:7
 msgid "Sök över en halv miljon objekt"
 msgstr ""
 
-#: .\alvin_search\_partials\_alvin_organisation_list.html:9
-#: .\alvin_search\_partials\_alvin_place_list.html:15
-msgid "Kartnål"
+#: .\alvin_info\templates\alvin_info\start_search.html:17
+#: .\templates\_partials\_extended_search.html:15
+msgid "Knapp för sökning"
 msgstr ""
 
-#: .\alvin_search\_partials\_alvin_person_list.html:9
-msgid "Konturer av person"
+#: .\alvin_search\templates\alvin_search\_partials\_alvin_place_search.html:6
+msgid "Place"
 msgstr ""
 
-#: .\alvin_search\_partials\_alvin_work_list.html:9
-msgid "Verksymbol"
+#: .\alvin_search\templates\alvin_search\_partials\_alvin_record_search.html:60
+msgid "Antal digitala filer"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:7
-#: .\alvin_search\templates\alvin_search\alvin_search.html:40
-#: .\alvin_search\templates\alvin_search\alvin_search.html:93
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:237
-#: .\templates\_partials\_extended_search.html:47
-#: .\templates\_partials\_userguidenavbar.html:130
-#: .\templates\_partials\_userguidenavbar.html:257
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:5
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:86
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:228
-msgid "Person"
+#: .\alvin_search\templates\alvin_search\_partials\_alvin_record_search.html:76
+#, python-format
+msgid ""
+"\n"
+"              %(counter)s fil\n"
+"            "
+msgid_plural ""
+"\n"
+"              %(counter)s filer\n"
+"            "
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\alvin_search\templates\alvin_search\_partials\_alvin_record_search.html:94
+msgid "Tumnagel för"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:10
-#: .\alvin_search\templates\alvin_search\alvin_search.html:48
-#: .\alvin_search\templates\alvin_search\alvin_search.html:107
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:241
-#: .\templates\_partials\_extended_search.html:60
-#: .\templates\_partials\_userguidenavbar.html:133
-#: .\templates\_partials\_userguidenavbar.html:260
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:8
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:89
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:232
-msgid "Organisation"
+#: .\alvin_search\templates\alvin_search\_partials\_filter_select_input.html:10
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:58
+msgid "Välj"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:13
-#: .\alvin_search\templates\alvin_search\alvin_search.html:56
-#: .\alvin_search\templates\alvin_search\alvin_search.html:115
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:245
-#: .\templates\_partials\_extended_search.html:73
-#: .\templates\_partials\_userguidenavbar.html:136
-#: .\templates\_partials\_userguidenavbar.html:263
-#: .\vocabulary\templates\vocabulary\place.html:4
-#: .\vocabulary\templates\vocabulary\place.html:46
-#: .\vocabulary\templates\vocabulary\place.html:80
-#: .\vocabulary\templates\vocabulary\place.html:101
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:11
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:92
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:236
-msgid "Plats"
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:13
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:32
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:198
+msgid "Sökfilter"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:16
-#: .\alvin_search\templates\alvin_search\alvin_search.html:64
-#: .\alvin_search\templates\alvin_search\alvin_search.html:123
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:249
-#: .\templates\_partials\_extended_search.html:86
-#: .\templates\_partials\_userguidenavbar.html:139
-#: .\templates\_partials\_userguidenavbar.html:266
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:14
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:95
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:240
-msgid "Verk"
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:18
+msgid "Stäng filter"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:32
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:84
-msgid "RESULTAT FÖR"
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:50
+msgid "Med digital version"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:77
-msgid "Digital version"
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:56
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:224
+msgid "Arkivinstitution"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:82
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:132
-msgid "Samlingspost"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\alvin_search.html:138
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:63
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:75
+#: .\alvin_search\views.py:63 .\services\metadata.py:258
+#: .\vocabulary\templates\vocabulary\person.html:69
 msgid "Släkt"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:338
-#: .\alvin_search\templates\alvin_search\alvin_search.html:341
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:155
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:158
-msgid "FÖREGÅENDE"
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:88
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:220
+msgid "Fler filter"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:350
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:167
-msgid "Fel startnummer"
+#: .\alvin_search\templates\alvin_search\_partials\_search_filters.html:101
+#: .\alvin_search\views.py:62
+msgid "Samlingspost"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:352
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:169
-msgid "AV"
+#: .\alvin_search\templates\alvin_search\alvin_search.html:10
+msgid "Sökning"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:359
-#: .\alvin_search\templates\alvin_search\alvin_search.html:361
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:176
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:178
-msgid "NÄSTA"
+#: .\alvin_search\templates\alvin_search\alvin_search.html:34
+msgid "resultat"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:371
+#: .\alvin_search\templates\alvin_search\alvin_search.html:72
+msgid "Sortera"
+msgstr ""
+
+#: .\alvin_search\templates\alvin_search\alvin_search.html:86
+msgid "Listvy"
+msgstr ""
+
+#: .\alvin_search\templates\alvin_search\alvin_search.html:89
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:41
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:56
+msgid "Lista"
+msgstr ""
+
+#: .\alvin_search\templates\alvin_search\alvin_search.html:100
+msgid "Rutnätsvy"
+msgstr ""
+
+#: .\alvin_search\templates\alvin_search\alvin_search.html:103
+msgid "Rutnät"
+msgstr ""
+
+#: .\alvin_search\templates\alvin_search\alvin_search.html:115
+msgid "Filtrera"
+msgstr ""
+
+#: .\alvin_search\templates\alvin_search\alvin_search.html:131
+msgid "Ta bort filter"
+msgstr ""
+
+#: .\alvin_search\templates\alvin_search\alvin_search.html:163
 #: .\xml_formats\templates\xml_formats\linked_art_search.html:188
 msgid "Din sökning gav inget resultat"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:372
+#: .\alvin_search\templates\alvin_search\alvin_search.html:164
 #: .\xml_formats\templates\xml_formats\linked_art_search.html:189
 msgid "Några söktips:"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:373
+#: .\alvin_search\templates\alvin_search\alvin_search.html:166
 #: .\xml_formats\templates\xml_formats\linked_art_search.html:190
 msgid "Kontrollera stavningen."
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\alvin_search.html:374
+#: .\alvin_search\templates\alvin_search\alvin_search.html:167
 #: .\xml_formats\templates\xml_formats\linked_art_search.html:191
 msgid ""
 "Ange färre sökord. Ange t.ex. bara ett eller ett par ord ur en titel "
 "istället för hela titeln."
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:64
-msgid "m.fl."
+#: .\alvin_search\templates\alvin_search\alvin_search.html:175
+#: .\templates\_partials\_side_nav.html:15
+msgid "Sidnavigering"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:78
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:133
-msgid "Arkiv"
+#: .\alvin_search\templates\alvin_search\alvin_search.html:183
+#: .\alvin_search\templates\alvin_search\alvin_search.html:184
+#: .\alvin_search\templates\alvin_search\alvin_search.html:192
+msgid "Föregående"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:83
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:136
-msgid "Bild"
+#: .\alvin_search\templates\alvin_search\alvin_search.html:202
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:167
+msgid "Fel startnummer"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:88
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:139
-msgid "Blandat innehåll"
+#: .\alvin_search\templates\alvin_search\alvin_search.html:204
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:73
+msgid "av"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:94
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:142
-msgid "Föremål"
+#: .\alvin_search\templates\alvin_search\alvin_search.html:212
+#: .\alvin_search\templates\alvin_search\alvin_search.html:213
+#: .\alvin_search\templates\alvin_search\alvin_search.html:221
+msgid "Nästa"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:99
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:145
-msgid "Karta"
+#: .\alvin_search\views.py:56
+msgid "ID"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:104
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:148
-msgid "Ljud"
+#: .\alvin_search\views.py:61
+msgid "Digital version"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:109
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:151
-msgid "Multimedia"
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_location.html:22
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_organisation.html:17
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_person.html:17
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_place.html:14
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:17
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_work.html:16
+msgid "Senast ändrad"
 msgstr ""
 
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:115
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:154
-msgid "Noterad musik"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:121
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:157
-msgid "Text"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:126
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:160
-msgid "Video"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:165
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:171
-#: .\vocabulary\templates\vocabulary\vocabulary.html:32
-#: .\vocabulary\templates\vocabulary\vocabulary.html:42
-#: .\vocabulary\templates\vocabulary\vocabulary.html:108
-msgid "Samling"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:196
-msgid "fil"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_alvin_record_search.html:198
-msgid "filer"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:4
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:198
-msgid "Sökfilter"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:8
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:202
-msgid "Fritext"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:15
-msgid "Med digital version"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:19
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:224
-msgid "Arkivinstitution"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:23
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:37
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:86
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:101
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:145
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:157
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:169
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:181
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:198
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:216
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:228
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:264
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:276
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:294
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:316
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:332
-msgid "Välj"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:33
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:80
-msgid "Resurstyp"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:45
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:76
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:112
-msgid "År"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:54
-msgid "Namn"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:71
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:136
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:64
-msgid "Titel"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:82
-msgid "Verkets form"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:97
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:165
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:328
-#: .\templates\_partials\_filters.html:7
-#: .\vocabulary\templates\vocabulary\place.html:123
-msgid "Land"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:120
-msgid "Öppna/Stäng"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:125
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:220
-msgid "Fler filter"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:141
-msgid "Handskrift/Tryck"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:153
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:88
-msgid "Språk"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:177
-msgid "Historiskt land"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:189
-msgid "Förlag, impressum"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:194
-msgid "Genre/Form"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:206
-msgid "Ämne"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:212
-msgid "Teknik"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:224
-msgid "Material"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:260
-msgid "Roll"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:272
-msgid "Samlingar"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:284
-msgid "Signum"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:290
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:95
-msgid "Rättigheter"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:307
-msgid "Yrke/Verksamhetsområde"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:312
-msgid "Kön"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:343
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:83
-msgid "Identifikator"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:349
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:208
-msgid "Alvin-ID"
-msgstr ""
-
-#: .\alvin_search\templates\alvin_search\partials\_search_filters.html:351
-#: .\xml_formats\templates\xml_formats\linked_art_search.html:210
-msgid "Ange endast nummer"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_location.html:18
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_location.html:35
 msgid "Vägbeskrivning"
 msgstr ""
 
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_location.html:51
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_organisation.html:46
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_person.html:51
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:175
-msgid "Relaterat"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_location.html:67
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_organisation.html:104
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_person.html:152
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:201
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_location.html:47
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:146
 msgid "Övrigt relaterat"
 msgstr ""
 
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_organisation.html:91
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_person.html:97
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_person.html:139
-msgid "Klicka för att visa detaljer"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:131
-msgid "Information om licensen"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:147
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:108
 msgid "Förteckning"
 msgstr ""
 
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:149
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:110
 msgid "Innehållsbeskrivning"
 msgstr ""
 
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:196
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_alvin_record.html:140
 msgid "Relaterade poster från komponenter"
 msgstr ""
 
@@ -1283,161 +1148,217 @@ msgid "Din webbläsare stödjer inte audio-elementet."
 msgstr ""
 
 #: .\alvin_viewer\templates\alvin_viewer\_partials\_audio_video_player.html:16
-msgid "Din webbläsare stödjer inte video-elementet."
+msgid "Din webbläsare stödjer inte video-elementet"
 msgstr ""
 
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:91
-msgid "Stäng nedladdningsmenyn"
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_details_button.html:6
+msgid "Detaljer"
 msgstr ""
 
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:106
-msgid "Ladda ner alla bilder"
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:94
+msgid "Förbereder nedladdning..."
 msgstr ""
 
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:123
-msgid "Välj format"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:136
-msgid "Ladda ner enskilda bilder"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:140
-msgid "Antal"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:165
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:169
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:53
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:268
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:271
-msgid "Ladda ned"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:206
-msgid "Exportera postens data i maskinläsbara format."
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:220
-msgid "Alvins interna XML"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:246
-msgid "Lättviktigt informationsutbyte"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_overview.html:10
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:99
-#: .\vocabulary\templates\vocabulary\rest-api.html:29
-#: .\vocabulary\templates\vocabulary\rest-api.html:42
-#: .\vocabulary\templates\vocabulary\rest-api.html:63
-msgid "Översikt"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:10
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:101
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:58
 #: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:61
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:68
-msgid "Dela"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:20
-msgid "Tumnagel saknas"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:46
-msgid "Föregående sida"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:56
-msgid "Sida"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:72
-msgid "av"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:81
-msgid "Nästa sida"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:13
-msgid "Fullskärmsläge"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:22
-msgid "Zooma in"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:25
-msgid "Zooma ut"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:29
-msgid "Återställ zoom"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:33
-msgid "Rotera moturs"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:36
-msgid "Rotera medurs"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:42
-msgid "Visa/dölj tumnaglar"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:46
-msgid "Visa/dölj översättningar och transkriptioner"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:80
-msgid "Stäng tumnagelvy"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:28
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:31
-msgid "Tillbaka till sökresultatet"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:57
 #: .\templates\_partials\_navbar.html:62
 msgid "Ladda ner"
 msgstr ""
 
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:78
-msgid "Sök länkade poster"
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:106
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:25
+#: .\templates\_partials\_side_nav.html:31
+#: .\templates\_partials\_side_nav.html:33
+msgid "Stäng"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:128
+msgid "Bilder"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:145
+msgid "Ladda ner alla bilder"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:174
+msgid "Ladda ner enskilda bilder"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:176
+msgid "Valda"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:220
+msgid "Ladda ner valda"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:243
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:95
+msgid "Bilagor"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:306
+msgid "Exportera postens data i maskinläsbara format."
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:318
+msgid "Alvins interna XML"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:346
+msgid "Lättviktigt informationsutbyte"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_overview_button.html:6
+#: .\vocabulary\templates\vocabulary\partials\_rest-api_sidebar.html:4
+#: .\vocabulary\templates\vocabulary\rest-api.html:19
+msgid "Översikt"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_related_button.html:6
+msgid "Relaterat"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:21
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:65
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:72
+msgid "Dela"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:40
+msgid "Direktlänk"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:48
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:74
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:100
+msgid "Kopiera"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:66
+msgid "Permanent länk"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:119
+msgid "Dela på sociala medier"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:126
+msgid "Dela på X"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:134
+msgid "Dela på Bluesky"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:142
+msgid "Dela på Facebook"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:150
+msgid "Gå till Instagram (Kopiera länken först)"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:161
+msgid "Dela på LinkedIn"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:166
+msgid "Länk från Alvin"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:168
+msgid "Dela via E-post"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:21
+msgid "Tumnagel saknas"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:47
+msgid "Föregående sida"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:57
+msgid "Sida"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_thumbnail_page.html:82
+msgid "Nästa sida"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:45
+msgid "Klicka för mer information om licenseringen av filerna."
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:46
+msgid "All metadata i Alvin är tillgänglig enligt CC0."
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:59
+msgid "Fullskärmsläge"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:71
+msgid "Zooma in"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:74
+msgid "Zooma ut"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:81
+msgid "Återställ zoom"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:88
+msgid "Rotera moturs"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:91
+msgid "Rotera medurs"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:116
+msgid "Visa/dölj tumnaglar"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:122
+msgid "Visa/dölj översättningar och transkriptioner"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:142
+msgid "Stäng tumnagelvy"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:27
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:30
+msgid "Tillbaka till sökresultatet"
 msgstr ""
 
 #: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:82
+msgid "Sök länkade poster"
+msgstr ""
+
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:86
 msgid "Länkade poster"
 msgstr ""
 
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:106
-msgid "All metadata"
-msgstr ""
-
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:265
-msgid "Kunde inte ladda dokumentet direkt i webbläsaren"
-msgstr ""
-
-#: .\alvin_viewer\views\iiif.py:21
+#: .\alvin_viewer\views\iiif.py:22
 msgid "Record not found."
 msgstr ""
 
-#: .\alvin_viewer\views\iiif.py:122
+#: .\alvin_viewer\views\iiif.py:123
 msgid "No IIIF-capable files found on this record."
 msgstr ""
 
 #: .\django_oai_pmh\apps.py:28 .\django_oai_pmh\apps.py:29
-#: .\templates\_partials\_userguidenavbar.html:53
-#: .\templates\_partials\_userguidenavbar.html:180
 msgid "OAI-PMH"
 msgstr ""
 
 #: .\templates\_partials\_contact.html:4
-#: .\templates\_partials\_side_nav.html:35
+#: .\templates\_partials\_side_nav.html:48
 msgid "Kontakt"
 msgstr ""
 
@@ -1466,38 +1387,16 @@ msgid ""
 "kulturarv, kontakta Uppsala universitetsbibliotek genom"
 msgstr ""
 
-#: .\templates\_partials\_extended_search.html:15
-msgid "Knapp för sökning"
-msgstr ""
-
 #: .\templates\_partials\_extended_search.html:23
 msgid "Söktyp"
 msgstr ""
 
-#: .\templates\_partials\_extended_search.html:31
-msgid "Sök efter poster"
-msgstr ""
-
-#: .\templates\_partials\_extended_search.html:34
-#: .\templates\_partials\_userguidenavbar.html:127
-#: .\templates\_partials\_userguidenavbar.html:254
-msgid "Post"
-msgstr ""
-
-#: .\templates\_partials\_extended_search.html:44
-msgid "Sök efter personer"
-msgstr ""
-
-#: .\templates\_partials\_extended_search.html:57
-msgid "Sök efter organisationer"
-msgstr ""
-
-#: .\templates\_partials\_extended_search.html:70
-msgid "Sök efter platser"
-msgstr ""
-
-#: .\templates\_partials\_extended_search.html:83
-msgid "Sök efter verk"
+#: .\templates\_partials\_filters.html:7
+#: .\vocabulary\templates\vocabulary\organisation.html:150
+#: .\vocabulary\templates\vocabulary\place.html:74
+#: .\vocabulary\templates\vocabulary\record.html:97
+#: .\vocabulary\templates\vocabulary\work.html:59
+msgid "Land"
 msgstr ""
 
 #: .\templates\_partials\_filters.html:9
@@ -1509,14 +1408,18 @@ msgstr ""
 msgid "HJÄLP"
 msgstr ""
 
-#: .\templates\_partials\_language_switcher.html:6
+#: .\templates\_partials\_language_switcher.html:12
 msgid "Byt språk"
 msgstr ""
 
+#: .\templates\_partials\_language_switcher.html:24
+msgid "Välj språk"
+msgstr ""
+
 #: .\templates\_partials\_navbar.html:24 .\templates\_partials\_navbar.html:73
-#: .\templates\_partials\_side_nav.html:33
+#: .\templates\_partials\_side_nav.html:46
 #: .\templates\_partials\_userguidenavbar.html:24
-#: .\templates\_partials\_userguidenavbar.html:152
+#: .\templates\_partials\_userguidenavbar.html:132
 msgid "För medlemmar"
 msgstr ""
 
@@ -1524,92 +1427,66 @@ msgstr ""
 msgid "Huvudmeny"
 msgstr ""
 
-#: .\templates\_partials\_top_nav.html:12
+#: .\templates\_partials\_top_nav.html:64
 msgid "Mobilmeny"
 msgstr ""
 
-#: .\templates\_partials\_userguidenavbar.html:32
-#: .\templates\_partials\_userguidenavbar.html:160
+#: .\templates\_partials\_top_nav.html:117
+msgid "Sökfält"
+msgstr ""
+
+#: .\templates\_partials\_userguidenavbar.html:30
+#: .\templates\_partials\_userguidenavbar.html:138
 msgid "API:er"
 msgstr ""
 
-#: .\templates\_partials\_userguidenavbar.html:47
-msgid "Cora REST-API"
-msgstr ""
-
-#: .\templates\_partials\_userguidenavbar.html:50
-#: .\templates\_partials\_userguidenavbar.html:177
-msgid "Linked Art"
-msgstr ""
-
-#: .\templates\_partials\_userguidenavbar.html:56
-#: .\templates\_partials\_userguidenavbar.html:183
-msgid "IIIF"
-msgstr ""
-
-#: .\templates\_partials\_userguidenavbar.html:68
-#: .\templates\_partials\_userguidenavbar.html:195
+#: .\templates\_partials\_userguidenavbar.html:59
+#: .\templates\_partials\_userguidenavbar.html:167
 #: .\vocabulary\templates\vocabulary\vocabulary.html:4
 msgid "Vokabulär"
 msgstr ""
 
-#: .\templates\_partials\_userguidenavbar.html:82
-#: .\templates\_partials\_userguidenavbar.html:209
-#: .\vocabulary\templates\vocabulary\vocabulary.html:50
+#: .\templates\_partials\_userguidenavbar.html:69
+#: .\templates\_partials\_userguidenavbar.html:177
+#: .\vocabulary\templates\vocabulary\manual.html:18
+#: .\vocabulary\templates\vocabulary\vocabulary.html:10
 msgid "vokabulär"
 msgstr ""
 
-#: .\templates\_partials\_userguidenavbar.html:85
-#: .\templates\_partials\_userguidenavbar.html:212
-#: .\vocabulary\templates\vocabulary\category.html:4
-msgid "Efter kategori"
-msgstr ""
-
-#: .\templates\_partials\_userguidenavbar.html:88
-#: .\templates\_partials\_userguidenavbar.html:215
+#: .\templates\_partials\_userguidenavbar.html:72
+#: .\templates\_partials\_userguidenavbar.html:180
 #: .\vocabulary\templates\vocabulary\classes.html:4
 msgid "Klasser"
 msgstr ""
 
-#: .\templates\_partials\_userguidenavbar.html:91
-#: .\templates\_partials\_userguidenavbar.html:218
+#: .\templates\_partials\_userguidenavbar.html:75
+#: .\templates\_partials\_userguidenavbar.html:183
 #: .\vocabulary\templates\vocabulary\properties.html:4
 msgid "Egenskaper"
 msgstr ""
 
-#: .\templates\_partials\_userguidenavbar.html:94
-#: .\templates\_partials\_userguidenavbar.html:221
-msgid "RDF"
+#: .\templates\_partials\_userguidenavbar.html:78
+#: .\templates\_partials\_userguidenavbar.html:186
+#: .\vocabulary\templates\vocabulary\category.html:4
+msgid "Efter kategori"
 msgstr ""
 
-#: .\templates\_partials\_userguidenavbar.html:106
-#: .\templates\_partials\_userguidenavbar.html:121
-#: .\templates\_partials\_userguidenavbar.html:233
-#: .\templates\_partials\_userguidenavbar.html:248
+#: .\templates\_partials\_userguidenavbar.html:91
+#: .\templates\_partials\_userguidenavbar.html:199
 msgid "Katalogisering"
 msgstr ""
 
-#: .\templates\_partials\_userguidenavbar.html:124
-#: .\templates\_partials\_userguidenavbar.html:251
+#: .\templates\_partials\_userguidenavbar.html:101
+#: .\templates\_partials\_userguidenavbar.html:209
 msgid "Katalogiseringsklient"
 msgstr ""
 
-#: .\templates\_partials\_userguidenavbar.html:174
-msgid "REST-API"
-msgstr ""
-
-#: .\templates\base.html:10
-msgid "Uppsala universitet"
-msgstr ""
-
-#: .\templates\base.html:11
-msgid "Alvin, kulturarv, digitala samlingar, databaser, bibliotek"
-msgstr ""
-
-#: .\templates\base.html:12
-msgid ""
-"Alvin - nordisk plattform för bevarande och tillgängliggörande av "
-"digitaliserat kulturarv"
+#: .\templates\_partials\_userguidenavbar.html:104
+#: .\templates\_partials\_userguidenavbar.html:212
+#: .\vocabulary\templates\vocabulary\manual.html:4
+#: .\vocabulary\templates\vocabulary\manual.html:10
+#: .\vocabulary\templates\vocabulary\partials\_manual_sidebar.html:2
+msgid "Formathandbok"
 msgstr ""
 
 #: .\templates\userguidemaster.html:6
@@ -1617,17 +1494,7 @@ msgstr ""
 msgid "Användarhandbok"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\iiif.html:27
-#: .\vocabulary\templates\vocabulary\iiif.html:34
-msgid "IIIF Image API"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\iiif.html:28
-#: .\vocabulary\templates\vocabulary\iiif.html:35
-msgid "IIIF Manifest"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\iiif.html:46
+#: .\vocabulary\templates\vocabulary\iiif.html:14
 msgid ""
 "IIIF Image API specificerar en webbtjänst som returnerar en bild som svar på "
 "en vanlig HTTP- eller HTTPS-förfrågan. URI:n kan specificera region, "
@@ -1636,67 +1503,59 @@ msgid ""
 "digitala bildarkiv som underhålls av kulturarvsorganisationer."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\iiif.html:47
+#: .\vocabulary\templates\vocabulary\iiif.html:15
 msgid "Alvin stödjer"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\iiif.html:49
+#: .\vocabulary\templates\vocabulary\iiif.html:17
 msgid ""
 "Välj Region, Size, Rotation, Quality och Format nedan för att skapa en URL "
 "med dessa parametrar och se resultatet från Alvin:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\iiif.html:182
+#: .\vocabulary\templates\vocabulary\iiif.html:144
 msgid ""
 "Ett IIIF-manifest är det paket som innehåller all information relaterad till "
 "ett visst digitalt objekt, inklusive själva bilden och metadata."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\iiif.html:183
+#: .\vocabulary\templates\vocabulary\iiif.html:145
 msgid ""
 "Exempel IIIF Manifest från Alvin.</a> (Innehåller endast filinformation)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:27
-#: .\vocabulary\templates\vocabulary\linkedart.html:36
-#: .\vocabulary\templates\vocabulary\linkedart.html:54
-#: .\vocabulary\templates\vocabulary\rest-api.html:27
-#: .\vocabulary\templates\vocabulary\rest-api.html:40
-#: .\vocabulary\templates\vocabulary\rest-api.html:57
-msgid "Poster i Alvin"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\linkedart.html:28
-#: .\vocabulary\templates\vocabulary\linkedart.html:37
-#: .\vocabulary\templates\vocabulary\linkedart.html:58
-msgid "Mappning av huvudtyper"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\linkedart.html:48
+#: .\vocabulary\templates\vocabulary\linkedart.html:12
 msgid ""
 "Den definierar gemensamma mönster och termer för att säkerställa att "
 "resulterande data enkelt kan återanvändas. I enlighet med etablerad praxis "
 "inom området utgår modellen från följande grundläggande standarder:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:50
+#: .\vocabulary\templates\vocabulary\linkedart.html:14
 msgid ""
 "som den centrala konceptuella modellen. Linked Art använder en förenklad "
 "delmängd (CIDOC-CRM 7.1.3) för att säkerställa konsekvens och begriplighet."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:51
+#: .\vocabulary\templates\vocabulary\linkedart.html:15
 msgid "som centrala källor för identifiering av domänspecifik terminologi."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:53
+#: .\vocabulary\templates\vocabulary\linkedart.html:17
 msgid ""
 "Modellen serialiseras som JSON-LD (JavaScript Object Notation for Linked "
 "Data) som är ett lättviktigt dataformat som används för att strukturera "
 "information på webben."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:55
+#: .\vocabulary\templates\vocabulary\linkedart.html:18
+#: .\vocabulary\templates\vocabulary\partials\_linkedart_sidebar.html:2
+#: .\vocabulary\templates\vocabulary\partials\_rest-api_sidebar.html:2
+#: .\vocabulary\templates\vocabulary\rest-api.html:13
+msgid "Poster i Alvin"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\linkedart.html:19
 msgid ""
 "Poster av samtliga huvudtyper i Alvin (record, person, organisation, place, "
 "work samt location) kan hämtas i Linked Arts datamodell antingen via de "
@@ -1704,19 +1563,24 @@ msgid ""
 "Ladda ner-funktionen."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:56
-#: .\vocabulary\templates\vocabulary\linkedart.html:68
-#: .\vocabulary\templates\vocabulary\linkedart.html:77
+#: .\vocabulary\templates\vocabulary\linkedart.html:20
+#: .\vocabulary\templates\vocabulary\linkedart.html:32
+#: .\vocabulary\templates\vocabulary\linkedart.html:41
 msgid "Exempel:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:57
+#: .\vocabulary\templates\vocabulary\linkedart.html:21
 msgid ""
 "Ingen API-nyckel krävs. Metadataposter från Alvin är fritt tillgängliga "
 "enligt"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:59
+#: .\vocabulary\templates\vocabulary\linkedart.html:22
+#: .\vocabulary\templates\vocabulary\partials\_linkedart_sidebar.html:3
+msgid "Mappning av huvudtyper"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\linkedart.html:23
 msgid ""
 "En bibliografisk post i Alvin beskriver antingen ett fysiskt objekt (som en "
 "bok) eller en samling av objekt (som ett arkiv). Fysiska objekt mappas mot "
@@ -1724,92 +1588,90 @@ msgid ""
 "typen <span class=\"font-mono\">Set</span>."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:60
+#: .\vocabulary\templates\vocabulary\linkedart.html:24
 msgid ""
-"Auktoritetsposter för personer mappas mot typen <span class=\"font-"
-"mono\">Person</span>, för platser mot typen <span class=\"font-mono\">Place</"
+"Auktoritetsposter för personer mappas mot typen <span class=\"font-mono"
+"\">Person</span>, för platser mot typen <span class=\"font-mono\">Place</"
 "span>, för verk mot typen <span class=\"font-mono\">LinguisticObject</span> "
-"samt för organisationer eller arkivinstitutioner mot typen <span "
-"class=\"font-mono\">Group</span>."
+"samt för organisationer eller arkivinstitutioner mot typen <span class="
+"\"font-mono\">Group</span>."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:61
+#: .\vocabulary\templates\vocabulary\linkedart.html:25
 msgid ""
-"Alla poster innehåller de obligatoriska egenskaperna <span class=\"font-"
-"mono\">@context</span>, <span class=\"font-mono\">id</span>, <span "
-"class=\"font-mono\">type</span> och <span class=\"font-mono\">_label</span> "
-"samt <span class=\"font-mono\">identified_by</span> som innehåller det "
-"primära namnet (huvudtitel för bibliografiska poster och verk eller den "
-"auktoriserade namnformen för personer, organisationer, platser och "
-"arkivinstitutioner), eventuella alternativa namn, postens unika id i Alvin "
-"samt i förekommande fall externa identifierare som t.ex. VIAF eller ISSN."
+"Alla poster innehåller de obligatoriska egenskaperna <span class=\"font-mono"
+"\">@context</span>, <span class=\"font-mono\">id</span>, <span class=\"font-"
+"mono\">type</span> och <span class=\"font-mono\">_label</span> samt <span "
+"class=\"font-mono\">identified_by</span> som innehåller det primära namnet "
+"(huvudtitel för bibliografiska poster och verk eller den auktoriserade "
+"namnformen för personer, organisationer, platser och arkivinstitutioner), "
+"eventuella alternativa namn, postens unika id i Alvin samt i förekommande "
+"fall externa identifierare som t.ex. VIAF eller ISSN."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:62
+#: .\vocabulary\templates\vocabulary\linkedart.html:26
 msgid ""
 "Poster av typen <span class=\"font-mono\">HumanMadeObject</span> eller <span "
-"class=\"font-mono\">Set</span> kan även innehålla egenskaperna <span "
-"class=\"font-mono\">classified_as</span> (kontrollerade former för resurstyp "
-"eller genre samt olika typer av ämnesord), <span class=\"font-"
-"mono\">member_of</span> (underordnad samling), <span class=\"font-"
-"mono\">made_of</span> (material), <span class=\"font-mono\">referred_to_by</"
-"span> (alla typer av textbeskrivningar som anmärkningar, sammanfattning, "
-"litteraturreferenser etc.), <span class=\"font-mono\">subject_of</span> "
-"(länkar till andra relaterade resurser) samt tillkomstinformation i <span "
-"class=\"font-mono\">produced_by</span> för fysiska objekt och <span "
-"class=\"font-mono\">created_by</span> för samlingar. För fysiska objekt "
-"anger <span class=\"font-mono\">current_owner</span> ägaren eller den som "
-"tillhandahåller objektet, <span class=\"font-mono\">current_location</span> "
-"objektets fysisk placering och <span class=\"font-mono\">carries</span> "
-"verksinformation."
+"class=\"font-mono\">Set</span> kan även innehålla egenskaperna <span class="
+"\"font-mono\">classified_as</span> (kontrollerade former för resurstyp eller "
+"genre samt olika typer av ämnesord), <span class=\"font-mono\">member_of</"
+"span> (underordnad samling), <span class=\"font-mono\">made_of</span> "
+"(material), <span class=\"font-mono\">referred_to_by</span> (alla typer av "
+"textbeskrivningar som anmärkningar, sammanfattning, litteraturreferenser "
+"etc.), <span class=\"font-mono\">subject_of</span> (länkar till andra "
+"relaterade resurser) samt tillkomstinformation i <span class=\"font-mono"
+"\">produced_by</span> för fysiska objekt och <span class=\"font-mono"
+"\">created_by</span> för samlingar. För fysiska objekt anger <span class="
+"\"font-mono\">current_owner</span> ägaren eller den som tillhandahåller "
+"objektet, <span class=\"font-mono\">current_location</span> objektets fysisk "
+"placering och <span class=\"font-mono\">carries</span> verksinformation."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:63
+#: .\vocabulary\templates\vocabulary\linkedart.html:27
 msgid ""
 "Notera att de digitala avbildningarna inte beskrivs som egna objekt i Alvin "
 "utan betraktas som digitala surrogat av de beskrivna objekten och är "
-"åtkomliga via objektets landningssida från egenskapen <span class=\"font-"
-"mono\">shows</span>."
+"åtkomliga via objektets landningssida från egenskapen <span class=\"font-mono"
+"\">shows</span>."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:64
+#: .\vocabulary\templates\vocabulary\linkedart.html:28
 msgid ""
 "För auktoritetsposter innehåller de olika typerna förutom de obligatoriska "
 "egenskaperna och <span class=\"font-mono\">identified_by</span> även <span "
-"class=\"font-mono\">classified_as</span> och <span class=\"font-"
-"mono\">referred_to_by</span> (alla typer utom <span class=\"font-"
-"mono\">Place</span>), <span class=\"font-mono\">part_of</span> och <span "
-"class=\"font-mono\">defined_by</span> (<span class=\"font-mono\">Place</"
-"span>), <span class=\"font-mono\">born</span> och <span class=\"font-"
-"mono\">died</span> (<span class=\"font-mono\">Person</span>), <span "
-"class=\"font-mono\">formed_by</span>, <span class=\"font-"
-"mono\">dissolved_by</span> och <span class=\"font-mono\">contact_point</"
-"span> (<span class=\"font-mono\">Group</span>), <span class=\"font-"
-"mono\">subject_of</span> (<span class=\"font-mono\">Person</span> och <span "
-"class=\"font-mono\">Group</span>) samt tillkomstinformation för <span "
-"class=\"font-mono\">LinguisticObject</span> i <span class=\"font-"
+"class=\"font-mono\">classified_as</span> och <span class=\"font-mono"
+"\">referred_to_by</span> (alla typer utom <span class=\"font-mono\">Place</"
+"span>), <span class=\"font-mono\">part_of</span> och <span class=\"font-mono"
+"\">defined_by</span> (<span class=\"font-mono\">Place</span>), <span class="
+"\"font-mono\">born</span> och <span class=\"font-mono\">died</span> (<span "
+"class=\"font-mono\">Person</span>), <span class=\"font-mono\">formed_by</"
+"span>, <span class=\"font-mono\">dissolved_by</span> och <span class=\"font-"
+"mono\">contact_point</span> (<span class=\"font-mono\">Group</span>), <span "
+"class=\"font-mono\">subject_of</span> (<span class=\"font-mono\">Person</"
+"span> och <span class=\"font-mono\">Group</span>) samt tillkomstinformation "
+"för <span class=\"font-mono\">LinguisticObject</span> i <span class=\"font-"
 "mono\">created_by</span>."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:65
+#: .\vocabulary\templates\vocabulary\linkedart.html:29
 msgid "Definitioner i Alvins egen vokabulär mappas mot"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:65
+#: .\vocabulary\templates\vocabulary\linkedart.html:29
 msgid ""
 "för bättre generell interoperabilitet via Linked Art. Exempelvis egenskapen "
 "subtitle i Alvin mappas i Linked Art-posten mot begreppet subtitles"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:65
+#: .\vocabulary\templates\vocabulary\linkedart.html:29
 msgid "i Getty Vocabularies etc."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:67
+#: .\vocabulary\templates\vocabulary\linkedart.html:31
 msgid "Genom att använda W3C-standarden"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:67
+#: .\vocabulary\templates\vocabulary\linkedart.html:31
 msgid ""
 "i kombination med Linked Art Data är det möjligt att hämta samtliga poster "
 "från Alvin i detta format med utgångspunkt i Alvins huvudtyper record, "
@@ -1817,14 +1679,14 @@ msgid ""
 "sist i url:en."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:69
+#: .\vocabulary\templates\vocabulary\linkedart.html:33
 msgid ""
 "hämtar alla bibliografiska poster som är publicerade vid "
 "hämtningstillfället. Eventuellt borttagna poster försvinner från listan och "
 "dess <span class=\"font-mono\">id</span> kommer inte att återanvändas."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:70
+#: .\vocabulary\templates\vocabulary\linkedart.html:34
 msgid ""
 "API:et levererar sidor som innehåller högst hundra ordnade poster i taget. "
 "Varje post innehåller <span class=\"font-mono\">id</span> (länken till "
@@ -1833,27 +1695,27 @@ msgid ""
 "resurs som posten beskriver som leder till posten i Alvin."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:71
+#: .\vocabulary\templates\vocabulary\linkedart.html:35
 msgid ""
 "Med hjälp av egenskapen <span class=\"font-mono\">next</span> kan följande "
 "100 poster i taget hämtas fram till och med sista sidan."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:73
+#: .\vocabulary\templates\vocabulary\linkedart.html:37
 msgid ""
 "används i Alvin för att underlätta identifieringen av ändringar i metadata "
 "för de olika huvudtyperna."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:74
+#: .\vocabulary\templates\vocabulary\linkedart.html:38
 msgid ""
-"används för att beskriva dessa ändringar genom en <span class=\"font-"
-"mono\">OrderedCollection</span> (en sammankopplad uppsättning sidor) där "
-"varje underliggande <span class=\"font-mono\">OrderedCollectionPage</span> "
+"används för att beskriva dessa ändringar genom en <span class=\"font-mono"
+"\">OrderedCollection</span> (en sammankopplad uppsättning sidor) där varje "
+"underliggande <span class=\"font-mono\">OrderedCollectionPage</span> "
 "innehåller en lista över när en post senast ändrades."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:75
+#: .\vocabulary\templates\vocabulary\linkedart.html:39
 msgid ""
 "<span class=\"font-mono\">OrderedCollection</span> fungerar som en "
 "navigeringsmässig utgångspunkt för att upptäcka ändringar och innehåller en "
@@ -1864,38 +1726,38 @@ msgid ""
 "att bearbetningen påbörjas med den sista sidan."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:76
+#: .\vocabulary\templates\vocabulary\linkedart.html:40
 msgid ""
 "Poster hämtas från Alvin via de grundläggande typerna record, person, "
 "organisation, place, work samt location som sista parameter i länken."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:78
+#: .\vocabulary\templates\vocabulary\linkedart.html:42
 msgid ""
 "hämtar alla bibliografiska poster som är publicerade vid hämtningstillfället "
 "och datum/tid i <span class=\"font-mono\">endTime</span> anger tidpunkt för "
 "senaste uppdateringen av posten."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:79
+#: .\vocabulary\templates\vocabulary\linkedart.html:43
 msgid ""
 "API:et levererar sidor som innehåller högst hundra ordnade händelser i taget "
 "efter senaste uppdateringsdatum. För att göra Linked Arts typer tillgängliga "
 "i flödet läggs"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:79
+#: .\vocabulary\templates\vocabulary\linkedart.html:43
 msgid ""
-"som en <span class=\"font-mono\">extension</span> i <span class=\"font-"
-"mono\">@context</span>. Varje post ligger i ett <span class=\"font-"
-"mono\">object</span> som innehåller <span class=\"font-mono\">id</span> "
-"(länken till Linked Art-metadataposten) samt Linked Art-<span class=\"font-"
-"mono\">type</span>. Metadataposten innehåller i sin tur den beständiga "
+"som en <span class=\"font-mono\">extension</span> i <span class=\"font-mono"
+"\">@context</span>. Varje post ligger i ett <span class=\"font-mono"
+"\">object</span> som innehåller <span class=\"font-mono\">id</span> (länken "
+"till Linked Art-metadataposten) samt Linked Art-<span class=\"font-mono"
+"\">type</span>. Metadataposten innehåller i sin tur den beständiga "
 "identifieraren för den resurs som posten beskriver som leder till posten i "
 "Alvin."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\linkedart.html:80
+#: .\vocabulary\templates\vocabulary\linkedart.html:44
 msgid ""
 "Listan innehåller endast typen <span class=\"font-mono\">Update</span> och "
 "en och samma post förekommer endast en gång. Alvin stödjer inte Level 2 i "
@@ -1904,29 +1766,266 @@ msgid ""
 "poster får ett Update-datum som motsvarar den initiala registreringen."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:27
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:39
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:55
+#: .\vocabulary\templates\vocabulary\manual.html:11
+msgid ""
+"Alvins datamodell är specifikt utformad för beskrivningar av material i "
+"kulturarvssamlingar på bibliotek, museer och arkiv. För att kunna hantera "
+"olika typer av resurser i ett och samma system bygger den på en kombination "
+"av koncept från olika internationella standarder för bibliotek och arkiv."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:12
+msgid ""
+"Poster hanteras via Alvins dataformat i Cora antingen i "
+"katalogiseringsklienten eller API:et. Dataformatet i Cora är baserat på "
+"posttyper motsvarande Alvins huvudtyper post (bibliografiska poster för "
+"olika resurstyper) samt plats, organisation, person, arkivinstitution och "
+"verk (auktoritetsposter)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:16
+msgid ""
+"Modellen är baserad på <a href=\"https://en.wikipedia.org/wiki/Linked_data"
+"\">länkade data</a> och beskrivningen av relationer mellan olika poster. "
+"Länkningen kan vara hierarkisk (värd/del), parallell (olika versioner eller "
+"format) eller till en annan relaterad post."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:18
+msgid "Alvins datamodell är också tillgänglig som en RDF-baserad"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:18
+msgid ""
+"och alla poster kan laddas ner i antingen <a href=\"https://en.wikipedia.org/"
+"wiki/RDF/XML\">RDF/XML</a> eller <a href=\"https://linked.art/api/1.0/json-"
+"ld/\">Linked Art JSON-LD</a>."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:19
+#: .\vocabulary\templates\vocabulary\partials\_manual_sidebar.html:4
+msgid "Katalogiseringsregler"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:22
+msgid "Arkiv"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:24
+msgid "Handskrifter"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:26
+#: .\vocabulary\templates\vocabulary\partials\_manual_sidebar.html:5
+msgid "Miniminivå"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:28
+msgid "Bibliografiska poster"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:34
+#: .\vocabulary\templates\vocabulary\partials\_rest-api_sidebar.html:9
+#: .\vocabulary\templates\vocabulary\rest-api.html:215
+msgid "Auktoritetsposter"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:36
+msgid "Teknisk information"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:38
+#: .\vocabulary\templates\vocabulary\partials\_manual_sidebar.html:6
+msgid "Särskild praxis"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:44
+msgid "Brev/brevsamlingar"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:80
+msgid "Bilder på proveniensbelägg"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:83
+#: .\vocabulary\templates\vocabulary\manual.html:104
+#: .\vocabulary\templates\vocabulary\place.html:31
+msgid ""
+"Minst en föredragen namnform måste anges för webbsidorna på engelska, "
+"svenska eller norska. Detta språk anger språkversionen av webbsidan snarare "
+"än språket för namnformen. Om endast en namnform anges kommer den att visas "
+"på alla språkversioner av webbsidorna."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:84
+#: .\vocabulary\templates\vocabulary\manual.html:105
+#: .\vocabulary\templates\vocabulary\place.html:32
+msgid ""
+"Hitta den aktuella auktoriserade formen i t.ex. GeoNames eller Wikipedia."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:85
+#: .\vocabulary\templates\vocabulary\manual.html:106
+#: .\vocabulary\templates\vocabulary\place.html:33
+msgid ""
+"Det är möjligt, men inte obligatoriskt, att ange den auktoriserade formen på "
+"alla tre visningsspråk i de fall de är olika, t.ex. Copenhagen/København/"
+"Köpenhamn. De olika formerna kommer då att visas beroende på valt "
+"visningsspråk."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:86
+#: .\vocabulary\templates\vocabulary\manual.html:107
+#: .\vocabulary\templates\vocabulary\person.html:42
+#: .\vocabulary\templates\vocabulary\place.html:34
+msgid "Ange inte mer än ett namn för samma språk."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:87
+#: .\vocabulary\templates\vocabulary\manual.html:108
+#: .\vocabulary\templates\vocabulary\organisation.html:43
+#: .\vocabulary\templates\vocabulary\person.html:43
+#: .\vocabulary\templates\vocabulary\place.html:35
+msgid "Ange inte alternativa namnformer i det här avsnittet."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:88
+#: .\vocabulary\templates\vocabulary\manual.html:109
+#: .\vocabulary\templates\vocabulary\place.html:36
+msgid "Auktoritet"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:89
+#: .\vocabulary\templates\vocabulary\manual.html:110
+#: .\vocabulary\templates\vocabulary\organisation.html:45
+#: .\vocabulary\templates\vocabulary\person.html:45
+#: .\vocabulary\templates\vocabulary\place.html:37
+msgid "Visningsspråk"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:90
+#: .\vocabulary\templates\vocabulary\manual.html:111
+#: .\vocabulary\templates\vocabulary\organisation.html:46
+#: .\vocabulary\templates\vocabulary\place.html:38
+msgid ""
+"Välj det språk som motsvarar namnformen, normalt baserat på organisationens "
+"plats."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:92
+#: .\vocabulary\templates\vocabulary\manual.html:113
+#: .\vocabulary\templates\vocabulary\place.html:40
+msgid ""
+"Ange den auktoriserade namnformen för platsen som motsvarar det valda "
+"språket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:93
+#: .\vocabulary\templates\vocabulary\manual.html:114
+#: .\vocabulary\templates\vocabulary\organisation.html:49
+#: .\vocabulary\templates\vocabulary\organisation.html:57
+#: .\vocabulary\templates\vocabulary\organisation.html:59
+#: .\vocabulary\templates\vocabulary\organisation.html:62
+#: .\vocabulary\templates\vocabulary\organisation.html:78
+#: .\vocabulary\templates\vocabulary\organisation.html:79
+#: .\vocabulary\templates\vocabulary\organisation.html:82
+#: .\vocabulary\templates\vocabulary\organisation.html:85
+#: .\vocabulary\templates\vocabulary\organisation.html:86
+#: .\vocabulary\templates\vocabulary\organisation.html:87
+#: .\vocabulary\templates\vocabulary\organisation.html:88
+#: .\vocabulary\templates\vocabulary\organisation.html:90
+#: .\vocabulary\templates\vocabulary\organisation.html:110
+#: .\vocabulary\templates\vocabulary\organisation.html:111
+#: .\vocabulary\templates\vocabulary\organisation.html:113
+#: .\vocabulary\templates\vocabulary\organisation.html:116
+#: .\vocabulary\templates\vocabulary\organisation.html:137
+#: .\vocabulary\templates\vocabulary\organisation.html:141
+#: .\vocabulary\templates\vocabulary\organisation.html:170
+#: .\vocabulary\templates\vocabulary\person.html:20
+#: .\vocabulary\templates\vocabulary\person.html:49
+#: .\vocabulary\templates\vocabulary\person.html:53
+#: .\vocabulary\templates\vocabulary\person.html:54
+#: .\vocabulary\templates\vocabulary\person.html:55
+#: .\vocabulary\templates\vocabulary\person.html:58
+#: .\vocabulary\templates\vocabulary\person.html:59
+#: .\vocabulary\templates\vocabulary\person.html:63
+#: .\vocabulary\templates\vocabulary\person.html:65
+#: .\vocabulary\templates\vocabulary\person.html:67
+#: .\vocabulary\templates\vocabulary\person.html:87
+#: .\vocabulary\templates\vocabulary\person.html:88
+#: .\vocabulary\templates\vocabulary\person.html:91
+#: .\vocabulary\templates\vocabulary\person.html:94
+#: .\vocabulary\templates\vocabulary\person.html:95
+#: .\vocabulary\templates\vocabulary\person.html:96
+#: .\vocabulary\templates\vocabulary\person.html:97
+#: .\vocabulary\templates\vocabulary\person.html:99
+#: .\vocabulary\templates\vocabulary\person.html:130
+#: .\vocabulary\templates\vocabulary\person.html:133
+#: .\vocabulary\templates\vocabulary\person.html:136
+#: .\vocabulary\templates\vocabulary\person.html:140
+#: .\vocabulary\templates\vocabulary\person.html:142
+#: .\vocabulary\templates\vocabulary\person.html:157
+#: .\vocabulary\templates\vocabulary\person.html:158
+#: .\vocabulary\templates\vocabulary\person.html:168
+#: .\vocabulary\templates\vocabulary\person.html:172
+#: .\vocabulary\templates\vocabulary\person.html:193
+#: .\vocabulary\templates\vocabulary\place.html:41
+#: .\vocabulary\templates\vocabulary\place.html:59
+#: .\vocabulary\templates\vocabulary\place.html:60
+#: .\vocabulary\templates\vocabulary\place.html:61
+#: .\vocabulary\templates\vocabulary\place.html:79
+#: .\vocabulary\templates\vocabulary\place.html:82
+#: .\vocabulary\templates\vocabulary\record.html:106
+#: .\vocabulary\templates\vocabulary\record.html:107
+#: .\vocabulary\templates\vocabulary\record.html:110
+#: .\vocabulary\templates\vocabulary\record.html:113
+#: .\vocabulary\templates\vocabulary\record.html:114
+#: .\vocabulary\templates\vocabulary\record.html:115
+#: .\vocabulary\templates\vocabulary\record.html:116
+#: .\vocabulary\templates\vocabulary\record.html:118
+#: .\vocabulary\templates\vocabulary\work.html:68
+#: .\vocabulary\templates\vocabulary\work.html:69
+#: .\vocabulary\templates\vocabulary\work.html:72
+#: .\vocabulary\templates\vocabulary\work.html:75
+#: .\vocabulary\templates\vocabulary\work.html:76
+#: .\vocabulary\templates\vocabulary\work.html:77
+#: .\vocabulary\templates\vocabulary\work.html:78
+#: .\vocabulary\templates\vocabulary\work.html:80
+msgid "Exempel"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:93
+#: .\vocabulary\templates\vocabulary\manual.html:114
+#: .\vocabulary\templates\vocabulary\place.html:41
+msgid "Oslo. (Ange inte Christiania)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\manual.html:101
+msgid "Bokbandsregistrering"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:13
+msgid ""
+"Protokollet består av sex olika typer av förfrågningar <span class=\"italic"
+"\">(verb)</span> som anger vilken tjänst som anropas:"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:14
+#: .\vocabulary\templates\vocabulary\partials\_oai-pmh_sidebar.html:2
 msgid "Lista över förfrågningar"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:54
-msgid ""
-"Protokollet består av sex olika typer av förfrågningar <span "
-"class=\"italic\">(verb)</span> som anger vilken tjänst som anropas:"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:58
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:17
 msgid ""
 "Hämtar grundläggande information om arkivet, som dess namn, URL och "
 "protokoll-version."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:59
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:18
 msgid "Observera att Alvin inte stödjer"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:59
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:18
 msgid ""
 "varför selektiv hämtning via tidsstämplar inte är möjlig. För att uppdatera "
 "en samling poster till aktuell status måste alltid en fullständig omhämtning "
@@ -1934,162 +2033,190 @@ msgid ""
 "resultatet."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:62
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:21
 msgid ""
 "Returnerar en lista över de metadataformat som arkivet kan tillhandahålla. "
 "Poster från Alvin kan hämtas i grundformatet oai_dc (se specifikation av "
 "mappning nedan)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:63
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:22
 msgid "Dublin Core-mappning mot Alvins format"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:65
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:23
+#: .\vocabulary\templates\vocabulary\record.html:20
+#: .\vocabulary\templates\vocabulary\record.html:39
+#: .\vocabulary\templates\vocabulary\record.html:58
+#: .\vocabulary\templates\vocabulary\record.html:133
+#: .\vocabulary\templates\vocabulary\record.html:152
+#: .\vocabulary\templates\vocabulary\record.html:171
+#: .\vocabulary\templates\vocabulary\work.html:20
+msgid "Titel"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:24
 msgid ""
 "Anges som Huvudtitel : undertitel om undertitel finns. Alternativa titlar "
 "anges ej"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:66
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:25
 msgid "Upphovsman"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:67
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:26
 msgid ""
 "Om person eller organisation har rollen Författare. Anges som: Efternamn, "
 "Förnamn Nummer, Tillägg, Årtal eller Organisation. Underorganisation."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:68
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:27
 msgid "Ämnesord"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:69
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:28
 msgid ""
 "Alla typer av ämnesord i detta element utom geografiska eller platser "
 "(auktoritetsposter)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:70
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:29
 msgid "Platsnamn"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:71
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:30
 msgid "Auktoritetspost för plats som ämnesord eller geografiska ämnesord."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:72
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:31
 msgid "Beskrivning"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:73
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:32
 msgid "Beskrivning/sammanfattning."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:74
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:33
 msgid "Förlag"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:75
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:34
 msgid "Förlag (impressum för äldre tryck)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:76
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:35
 msgid "Bidragsgivare"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:77
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:36
 msgid ""
 "Om person eller organisation har annan roll än Författare. Anges som: "
 "Efternamn, Förnamn Nummer, Tillägg, Årtal eller Organisation. "
 "Underorganisation."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:78
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:37
 msgid "Tillkomstår/utgivningsår"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:79
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:38
 msgid ""
 "Anges som i posterna, om specifika årtal YYYY-YYYY, annars som fritext "
 "\"Visas som\"."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:81
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:39
+msgid "Resurstyp"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:40
 msgid ""
 "Fasta värden på engelska enligt Library of Congress Resource Types Scheme."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:82
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:97
-msgid "Lista"
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:42
+#: .\vocabulary\templates\vocabulary\organisation.html:138
+#: .\vocabulary\templates\vocabulary\person.html:169
+msgid "Identifikator"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:85
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:44
 msgid "Permanent länk, urn:nbn anges som url:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:86
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:45
 msgid ""
 "Arkivinst. + samling, placering, signum. Saknas placering och signum endast "
 "namn. Ex. Uppsala universitetsbibliotek, Waller Ms se-00004."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:89
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:47
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:6
+#: .\vocabulary\templates\vocabulary\record.html:55
+msgid "Språk"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:48
 msgid "Språk, visas som text på engelska, ex. English."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:90
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:49
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:9
+#: .\vocabulary\templates\vocabulary\record.html:130
 msgid "Fysisk beskrivning"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:92
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:51
 msgid "Fälten Omfång och Storlek anges som i posterna."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:93
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:52
 msgid ""
 "Digital version + typ på engelska, ex. Digital, reformatted digital. Enbart "
 "om det finns Digitalt format, kan användas för att identifiera vilka "
 "resurser som är publicerade digitalt."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:96
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:54
+msgid "Rättigheter"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:55
 msgid ""
 "Gäller digitalt innehåll (filer). Anges på engelska enligt alternativen för "
 "Rättigheter."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:98
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:57
 msgid "URL till tumnagel som visas i träfflistan"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:101
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:60
 msgid ""
 "Hämtar arkivets set-struktur som möjliggör gruppering av poster i "
 "delmängder. Poster från Alvin kan hämtas i begränsade set utifrån ägande "
 "institution."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:102
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:61
 msgid "Id för setSpec motsvarar en arkivinstitutions id i Alvin. "
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:103
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:62
 msgid ""
 "<span class=\"font-semibold\">Exempel:</span> setSpec 3 innehåller alla "
 "poster från Uppsala universitetsbibliotek"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:106
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:65
 msgid ""
 "Hämtar en enskild, individuell metadatapost. Obligatoriska parametrar anger "
 "identifikatorn (identifier) och formatet (metadataPrefix) för de metadata "
 "som ska inkluderas i posten."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:107
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:66
 msgid ""
 "En post <span class=\"italic\">(record)</span> är metadata uttryckta i ett "
 "enda format. Den identifieras entydigt genom kombinationen av den unika "
@@ -2098,34 +2225,34 @@ msgid ""
 "datumstämpel. XML-kodningen av poster är organiserad i följande delar: "
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:109
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:68
 msgid ""
 "innehåller den unika identifikatorn för objektet samt egenskaper som krävs "
 "för selektiv hämtning. Den består av följande delar:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:111
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:70
 msgid "den unika identifikatorn för ett objekt i ett arkiv"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:112
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:71
 msgid ""
 "datumet för skapande eller ändring av posten, att användas för selektiv "
 "hämtning."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:113
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:72
 msgid "set som posten ingår i, att användas för selektiv hämtning."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:116
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:75
 msgid ""
 "en enda manifestation av metadata från ett objekt. Den innehåller ett enda "
 "rotelement, til exempel oai_dc:dc, med underelement som tillhör motsvarande "
 "metadataformat."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:120
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:79
 msgid ""
 "Hämtar fullständiga metadataposter från arkivet. Om antalet hämtade poster "
 "överstiger 100 returneras en lista över de första 100 posterna + ett "
@@ -2134,61 +2261,31 @@ msgid ""
 "Om resumptionToken saknas är metadataPrefix en obligatorisk parameter."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\oai-pmh.html:123
+#: .\vocabulary\templates\vocabulary\oai-pmh.html:82
 msgid ""
 "Som ListRecords men hämtar endast <span class=\"italic\">headers</span> "
 "(identifikator, set och datumstämpel), inte de fullständiga metadataposterna."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\partials\_standards.html:2
-msgid "Standarder"
+#: .\vocabulary\templates\vocabulary\organisation.html:11
+msgid "Auktoritetsposter för organisationer används i Alvin för att:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:27
-#: .\vocabulary\templates\vocabulary\place.html:36
-#: .\vocabulary\templates\vocabulary\place.html:58
-msgid "Sektioner i formuläret"
+#: .\vocabulary\templates\vocabulary\organisation.html:13
+msgid ""
+"Koppla en organisation i egenskap av agent och via en roll till ett objekt "
+"eller en samling"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:28
-#: .\vocabulary\templates\vocabulary\place.html:37
-#: .\vocabulary\templates\vocabulary\place.html:68
-msgid "Auktoritetsinformation"
+#: .\vocabulary\templates\vocabulary\organisation.html:14
+msgid ""
+"Koppla en organisation till ett objekt eller en samling som dess ämne "
+"(resursen handlar om organisationen)"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:29
-#: .\vocabulary\templates\vocabulary\place.html:38
-#: .\vocabulary\templates\vocabulary\place.html:93
-msgid "Variantformer"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:30
-#: .\vocabulary\templates\vocabulary\place.html:39
-#: .\vocabulary\templates\vocabulary\place.html:119
-msgid "Övrig information"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:47
-msgid "Auktoritetsposter för platser används i Alvin för:"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:49
-msgid "Plats för publicering eller tillverkning av ett objekt"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:50
-msgid "En persons födelseort"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:51
-msgid "En persons dödsort"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:52
-msgid "Ort i en organisations postadress"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:54
+#: .\vocabulary\templates\vocabulary\organisation.html:16
+#: .\vocabulary\templates\vocabulary\person.html:16
+#: .\vocabulary\templates\vocabulary\place.html:18
 msgid ""
 "Auktoritetsarbete innebär att skapa poster som länkade enheter. Detta "
 "betyder att välja ett föredraget namn och, i vissa fall, distinkta tillägg "
@@ -2197,20 +2294,1161 @@ msgid ""
 "så fall länka till den."
 msgstr ""
 
+#: .\vocabulary\templates\vocabulary\organisation.html:17
+msgid ""
+"En organisation definieras som ett företag, institution eller en grupp av "
+"personer och/eller organisationer som agerar, eller kan agera, som en enhet."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:18
+msgid ""
+"Exempel på organisationer är föreningar, företag, ideella organisationer, "
+"regeringar, statliga myndigheter, kommuner, projekt, musikgrupper, "
+"trossamfund och konferenser."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:19
+msgid ""
+"Tillfälliga evenemang såsom idrottstävlingar, utställningar, expeditioner, "
+"mässor och festivaler, liksom farkoster såsom fartyg och rymdfarkoster, "
+"betraktas också som organisationer."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:20
+msgid " Textinformation i anmärkningar etc. kan vara på valfritt språk."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:21
+#: .\vocabulary\templates\vocabulary\partials\_organisation_sidebar.html:3
+#: .\vocabulary\templates\vocabulary\partials\_person_sidebar.html:3
+#: .\vocabulary\templates\vocabulary\partials\_place_sidebar.html:3
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:3
+#: .\vocabulary\templates\vocabulary\partials\_work_sidebar.html:3
+#: .\vocabulary\templates\vocabulary\person.html:21
+#: .\vocabulary\templates\vocabulary\place.html:22
+#: .\vocabulary\templates\vocabulary\record.html:11
+#: .\vocabulary\templates\vocabulary\work.html:11
+msgid "Sektioner"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:27
+#: .\vocabulary\templates\vocabulary\partials\_organisation_sidebar.html:4
+#: .\vocabulary\templates\vocabulary\partials\_person_sidebar.html:4
+#: .\vocabulary\templates\vocabulary\partials\_place_sidebar.html:4
+#: .\vocabulary\templates\vocabulary\person.html:27
+#: .\vocabulary\templates\vocabulary\place.html:28
+msgid "Auktoritetsinformation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:30
+#: .\vocabulary\templates\vocabulary\person.html:30
+msgid ""
+"Minst en föredragen namnform måste anges för webbsidorna på engelska, "
+"svenska eller norska. Detta språk anger vilken språkversion av webbsidan det "
+"gäller, snarare än språket för själva namnformen. Om endast en namnform "
+"anges kommer den att visas på alla språkversioner av webbsidorna."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:31
+msgid ""
+"För utländska organisationer som saknar en vedertagen namnform på något av "
+"visningsspråken, välj namnformen från det aktuella landet tillsammans med "
+"visningsspråket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:32
+msgid ""
+"Vissa namn har en språkspecifik form. Detta gäller till exempel "
+"internationella organisationer, äldre organisationer samt religiösa ordnar "
+"och samfund."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:33
+msgid ""
+"Det föredragna namnet är det namn som organisationen är mest känd under. För "
+"att fastställa detta, använd följande källor (i prioritetsordning):"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:35
+msgid ""
+"föredragna informationskällor i material som är kopplat till organisationen, "
+"såsom titelsidor"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:36
+msgid ""
+"andra formella uppgifter som förekommer i material kopplat till "
+"organisationen"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:37
+#: .\vocabulary\templates\vocabulary\person.html:36
+msgid "andra källor (inklusive referenskällor såsom VIAF eller Wikipedia)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:39
+msgid ""
+"När en organisation byter namn och namnbytet kan anses vara av betydelse, "
+"ska en ny post skapas för det nya namnet. När en organisation uppträder "
+"under ett ändrat namn har det sannolikt även skett förändringar inom "
+"organisationen eller dess verksamhet. Om en organisation har genomgått en "
+"omfattande omorganisering, slagits samman med andra, delats upp i flera "
+"enheter, eller om verksamhetens inriktning har förändrats väsentligt, bör "
+"organisationen betraktas som ny."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:40
+msgid ""
+"Registrera i varje post, både den gamla och nya, en relaterad organisation "
+"av typen tidigare/senare, en historisk notering som förklarar relationerna, "
+"samt start- och sluttid om uppgifterna finns tillgängliga."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:41
+msgid ""
+"Det är möjligt, men inte obligatoriskt, att ange den auktoriserade formen på "
+"alla tre visningsspråk i de fall då dessa skiljer sig åt, t.ex. Jesuits/"
+"Jesuittordenen/Jesuitorden."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:42
+#: .\vocabulary\templates\vocabulary\person.html:41
+msgid "Den föredragna namnformen måste vara skriven med latinska bokstäver."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:44
+#: .\vocabulary\templates\vocabulary\person.html:44
+msgid "Namn"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:47
+#: .\vocabulary\templates\vocabulary\organisation.html:108
+msgid "Organisationsnamn"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:48
+msgid ""
+"Ange den auktoriserade namnformen för organisationen som motsvarar det valda "
+"språket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:49
+msgid ""
+"Archaeological Museum of Thessaloniki (engelska). (Ange inte Αρχαιολογικό "
+"Μουσείο Θεσσαλονίκης)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:50
+#: .\vocabulary\templates\vocabulary\organisation.html:112
+msgid "Underordnad enhet"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:51
+msgid "Används till exempel för"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:53
+msgid ""
+"en organisation vars namn innehåller ord som antyder att den är en del av en "
+"annan organisation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:54
+msgid ""
+"en organisation vars namn innehåller ord som antyder administrativ "
+"underordning"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:55
+msgid ""
+"fakultet, institution, laboratorium eller liknande vid ett universitet, vars "
+"namn endast anger ett ämnesområde"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:57
+msgid "Department of English (underordnad enhet till University of Kansas)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:58
+msgid ""
+"Underordnade och närstående organisationer som inte tillhör någon av "
+"ovanstående kategorier anges under sina egna namn, förutsatt att dessa namn "
+"är självständiga."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:59
+msgid ""
+"Uppsala university library (egen auktoritetspost och inte underställt "
+"Uppsala university)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:60
+#: .\vocabulary\templates\vocabulary\organisation.html:114
+#: .\vocabulary\templates\vocabulary\person.html:60
+#: .\vocabulary\templates\vocabulary\person.html:137
+msgid "Tillägg"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:61
+#: .\vocabulary\templates\vocabulary\organisation.html:115
+msgid ""
+"Geografiska namn som tillägg till namn används exempelvis för att skilja "
+"organisationer med samma namn åt, eller för namn på lokala avdelningar, "
+"filialer och liknande som representerar en moderorganisations verksamhet på "
+"en viss ort."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:62
+msgid "London (för Riviere & Sons)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:70
+#: .\vocabulary\templates\vocabulary\partials\_organisation_sidebar.html:5
+msgid "Organisationsinformation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:73
+#: .\vocabulary\templates\vocabulary\record.html:101
+#: .\vocabulary\templates\vocabulary\work.html:63
+msgid "Startdatum/ett datum"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:74
+#: .\vocabulary\templates\vocabulary\person.html:83
+#: .\vocabulary\templates\vocabulary\person.html:102
+#: .\vocabulary\templates\vocabulary\record.html:102
+#: .\vocabulary\templates\vocabulary\work.html:64
+msgid "och/eller"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:75
+#: .\vocabulary\templates\vocabulary\record.html:103
+#: .\vocabulary\templates\vocabulary\work.html:65
+msgid "Slutdatum"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:76
+msgid ""
+"Ange organisationens verksamhetstid genom att ange startdatum och eventuellt "
+"slutdatum."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:77
+#: .\vocabulary\templates\vocabulary\person.html:86
+#: .\vocabulary\templates\vocabulary\record.html:105
+#: .\vocabulary\templates\vocabulary\work.html:67
+msgid ""
+"Alla typer av datum anges enligt standarden ISO 8601 i enlighet med mönstren "
+"yyyy (år), yyyy-mm (år och månad) samt yyyy-mm-dd (år, månad och dag)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:78
+#: .\vocabulary\templates\vocabulary\person.html:87
+#: .\vocabulary\templates\vocabulary\record.html:106
+#: .\vocabulary\templates\vocabulary\work.html:68
+msgid "1707 (år) 05 (månad) 13 (dag)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:79
+#: .\vocabulary\templates\vocabulary\person.html:88
+#: .\vocabulary\templates\vocabulary\record.html:107
+#: .\vocabulary\templates\vocabulary\work.html:69
+msgid "0470 (år)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:80
+#: .\vocabulary\templates\vocabulary\person.html:89
+#: .\vocabulary\templates\vocabulary\record.html:108
+#: .\vocabulary\templates\vocabulary\work.html:70
+msgid "Era (f.Kr.)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:81
+#: .\vocabulary\templates\vocabulary\person.html:90
+#: .\vocabulary\templates\vocabulary\record.html:109
+#: .\vocabulary\templates\vocabulary\work.html:71
+msgid "Ange för år före Kristus. Lämna annars omarkerat."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:82
+#: .\vocabulary\templates\vocabulary\person.html:91
+#: .\vocabulary\templates\vocabulary\record.html:110
+#: .\vocabulary\templates\vocabulary\work.html:72
+msgid "0470 (år) +  Era (f.Kr.) (= år 470 f.Kr.)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:83
+#: .\vocabulary\templates\vocabulary\person.html:92
+#: .\vocabulary\templates\vocabulary\record.html:111
+#: .\vocabulary\templates\vocabulary\work.html:73
+msgid "År/datum"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:84
+#: .\vocabulary\templates\vocabulary\person.html:93
+#: .\vocabulary\templates\vocabulary\record.html:112
+#: .\vocabulary\templates\vocabulary\work.html:74
+msgid ""
+"Ange osäker och ungefärlig tidsinformation som fritext. I förekommande fall "
+"kan även kontrollerade datum anges ovan för bättre sökbarhet."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:85
+#: .\vocabulary\templates\vocabulary\person.html:94
+#: .\vocabulary\templates\vocabulary\record.html:113
+#: .\vocabulary\templates\vocabulary\work.html:75
+msgid "1717? (? används för sannolikt årtal)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:86
+#: .\vocabulary\templates\vocabulary\person.html:95
+#: .\vocabulary\templates\vocabulary\record.html:114
+#: .\vocabulary\templates\vocabulary\work.html:76
+msgid ""
+"1717 eller 1718 (\"eller\" används för alternativa och direkt på varandra "
+"följande år)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:87
+#: .\vocabulary\templates\vocabulary\person.html:96
+#: .\vocabulary\templates\vocabulary\record.html:115
+#: .\vocabulary\templates\vocabulary\work.html:77
+msgid ""
+"ca 1717 (\"ca\" används för ett ungefärligt årtal. Här är tidsangivelsen mer "
+"flytande och kan omfatta ett tidsspann på upp till tio år)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:88
+#: .\vocabulary\templates\vocabulary\person.html:97
+#: .\vocabulary\templates\vocabulary\record.html:116
+#: .\vocabulary\templates\vocabulary\work.html:78
+msgid "ca 1717–1767 (för ungefärlig tidsperiod)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:89
+#: .\vocabulary\templates\vocabulary\person.html:98
+#: .\vocabulary\templates\vocabulary\record.html:117
+#: .\vocabulary\templates\vocabulary\work.html:79
+msgid ""
+"I samtliga dessa fall kan 1717 även anges som ett numeriskt år ovan, vilket "
+"innebär att 1717 också blir sökbart som ett årtal."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:90
+#: .\vocabulary\templates\vocabulary\person.html:99
+#: .\vocabulary\templates\vocabulary\record.html:118
+#: .\vocabulary\templates\vocabulary\work.html:80
+msgid "Mellan 510 och 323 f.Kr. (som tidsperiod)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:91
+#: .\vocabulary\templates\vocabulary\person.html:100
+#: .\vocabulary\templates\vocabulary\record.html:119
+#: .\vocabulary\templates\vocabulary\work.html:81
+msgid "Använd inte detta element om det exakta datumet är känt."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:99
+#: .\vocabulary\templates\vocabulary\partials\_organisation_sidebar.html:6
+#: .\vocabulary\templates\vocabulary\partials\_person_sidebar.html:6
+#: .\vocabulary\templates\vocabulary\partials\_place_sidebar.html:5
+#: .\vocabulary\templates\vocabulary\person.html:119
+#: .\vocabulary\templates\vocabulary\place.html:49
+msgid "Variantformer"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:102
+#: .\vocabulary\templates\vocabulary\person.html:122
+#: .\vocabulary\templates\vocabulary\place.html:52
+msgid ""
+"Ett namn som inte anses vara den auktoriserade formen, t.ex. alternativa "
+"stavningar, tidigare varianter eller andra språk. Genom att ange alternativa "
+"namn blir resursen sökbar med hjälp av dessa."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:103
+#: .\vocabulary\templates\vocabulary\organisation.html:106
+#: .\vocabulary\templates\vocabulary\person.html:123
+#: .\vocabulary\templates\vocabulary\person.html:126
+#: .\vocabulary\templates\vocabulary\place.html:53
+msgid "Variant"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:104
+#: .\vocabulary\templates\vocabulary\person.html:124
+#: .\vocabulary\templates\vocabulary\place.html:54
+msgid "Språkkod"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:105
+#: .\vocabulary\templates\vocabulary\person.html:125
 #: .\vocabulary\templates\vocabulary\place.html:55
+msgid ""
+"Välj det språk som motsvarar namnformen. Vilket språk som helst kan anges. "
+"De 20 vanligaste alternativen listas först. Efter dessa följer de andra i "
+"alfabetisk ordning."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:107
+msgid ""
+"Välj typ av variantform. \"Övrig\" väljs om inget av de mer specifika "
+"alternativen är tillämpligt."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:109
+msgid ""
+"Ange den namnvariant för organisationen som motsvarar det valda språket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:110
+msgid "Αρχαιολογικό Μουσείο Θεσσαλονίκης (översättning till grekiska)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:111
+msgid ""
+"В.Ц.И.К (förkortning på ryska för Всероссийский Центральный Исполнительный "
+"Комитет)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:113
+msgid ""
+"Swedish Department (underordnad enhet till International exhibition 1862)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:116
+msgid "Example: Melbourne (för William Heinemann Ltd)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:117
+#: .\vocabulary\templates\vocabulary\person.html:143
+#: .\vocabulary\templates\vocabulary\place.html:62
+#: .\vocabulary\templates\vocabulary\record.html:23
+#: .\vocabulary\templates\vocabulary\record.html:28
+#: .\vocabulary\templates\vocabulary\record.html:42
+#: .\vocabulary\templates\vocabulary\record.html:47
+#: .\vocabulary\templates\vocabulary\record.html:61
+#: .\vocabulary\templates\vocabulary\record.html:66
+#: .\vocabulary\templates\vocabulary\record.html:136
+#: .\vocabulary\templates\vocabulary\record.html:141
+#: .\vocabulary\templates\vocabulary\record.html:155
+#: .\vocabulary\templates\vocabulary\record.html:160
+#: .\vocabulary\templates\vocabulary\record.html:174
+#: .\vocabulary\templates\vocabulary\record.html:179
+#: .\vocabulary\templates\vocabulary\work.html:23
+#: .\vocabulary\templates\vocabulary\work.html:28
+msgid "Textriktning"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:118
+#: .\vocabulary\templates\vocabulary\person.html:144
+#: .\vocabulary\templates\vocabulary\place.html:63
+msgid ""
+"Välj Höger till vänster endast om namnet ska visas från höger till vänster, "
+"t.ex. namn på arabiska eller hebreiska. Annars lämnas det omarkerat."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:126
+#: .\vocabulary\templates\vocabulary\partials\_organisation_sidebar.html:7
+#: .\vocabulary\templates\vocabulary\partials\_person_sidebar.html:7
+#: .\vocabulary\templates\vocabulary\partials\_place_sidebar.html:6
+#: .\vocabulary\templates\vocabulary\partials\_work_sidebar.html:7
+#: .\vocabulary\templates\vocabulary\person.html:152
+#: .\vocabulary\templates\vocabulary\place.html:71
+#: .\vocabulary\templates\vocabulary\work.html:92
+msgid "Övrig information"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:129
+#: .\vocabulary\templates\vocabulary\person.html:160
+#: .\vocabulary\templates\vocabulary\record.html:122
+#: .\vocabulary\templates\vocabulary\record.html:191
+#: .\vocabulary\templates\vocabulary\work.html:84
+#: .\vocabulary\templates\vocabulary\work.html:96
+msgid "Anmärkning"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:130
+#: .\vocabulary\templates\vocabulary\organisation.html:139
+#: .\vocabulary\templates\vocabulary\person.html:161
+#: .\vocabulary\templates\vocabulary\person.html:170
+#: .\vocabulary\templates\vocabulary\record.html:25
+#: .\vocabulary\templates\vocabulary\record.html:44
+#: .\vocabulary\templates\vocabulary\record.html:63
+#: .\vocabulary\templates\vocabulary\record.html:121
+#: .\vocabulary\templates\vocabulary\record.html:138
+#: .\vocabulary\templates\vocabulary\record.html:157
+#: .\vocabulary\templates\vocabulary\record.html:176
+#: .\vocabulary\templates\vocabulary\work.html:25
+#: .\vocabulary\templates\vocabulary\work.html:83
+msgid "Typ"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:131
+#: .\vocabulary\templates\vocabulary\person.html:162
+msgid ""
+"Välj typ av anmärkning från listan. Ange endast en anmärkning för varje typ "
+"(all information i ett enda element)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:133
+#: .\vocabulary\templates\vocabulary\person.html:164
+msgid ""
+"Allmän anmärkning – Allmän information för vilken inget särskilt "
+"anmärkningsfält har definierats."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:134
+#: .\vocabulary\templates\vocabulary\person.html:165
+msgid ""
+"Biografisk/historisk – Biografisk information om en individ eller historisk "
+"information om en institution."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:135
+#: .\vocabulary\templates\vocabulary\person.html:166
+msgid ""
+"Källa – Hänvisning till en källa där det finns information som på något sätt "
+"rör den entitet som beskrivs i auktoritetsposten, eller närliggande "
+"entiteter; till exempel en bibliografisk referens eller en webbadress (URL)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:137
+msgid ""
+"Swedish trading company that traded with East Asia, founded in Gothenburg in "
+"1731 and formally dissolved in 1813."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:140
+#: .\vocabulary\templates\vocabulary\person.html:171
+msgid "Välj typ av identifikator från listan."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:141
+msgid "133471839 (VIAF för Ostindiska kompaniet)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:142
+#: .\vocabulary\templates\vocabulary\person.html:173
+msgid ""
+"Ange endast numret/koden, inte hela URL:en. En länk till källan skapas "
+"automatiskt på webbsidan."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:143
+msgid "Adress"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:144
+msgid "Postbox"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:145
+msgid "Gata"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:146
+msgid "Postnummer"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:147
+msgid "Ange ovanstående adressuppgifter i tillämpliga fall."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:149
+#: .\vocabulary\templates\vocabulary\person.html:104
+msgid ""
+"Sök och länka till motsvarande auktoritetspost för plats. Om denna saknas "
+"skapas en ny post för platsen som sedan länkas."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:151
+#: .\vocabulary\templates\vocabulary\person.html:108
+#: .\vocabulary\templates\vocabulary\place.html:75
+msgid ""
+"Välj det land där den beskrivna platsen för närvarande ligger. De 20 "
+"vanligaste alternativen listas först. Efter dessa följer de andra "
+"alfabetiskt."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:152
+#: .\vocabulary\templates\vocabulary\person.html:109
+#: .\vocabulary\templates\vocabulary\place.html:76
+msgid ""
+"Länder och kungadömen som inte längre existerar som självständiga stater kan "
+"inte anges här."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:160
+#: .\vocabulary\templates\vocabulary\partials\_organisation_sidebar.html:8
+#: .\vocabulary\templates\vocabulary\partials\_person_sidebar.html:8
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:12
+#: .\vocabulary\templates\vocabulary\person.html:181
+#: .\vocabulary\templates\vocabulary\record.html:187
+msgid "Relaterad information"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:163
+#: .\vocabulary\templates\vocabulary\person.html:187
+msgid "Relaterad organisation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:164
+msgid "Typ av relation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:165
+msgid "Välj typ av relation till en annan organisationspost i Alvin."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:166
+msgid ""
+"Sök och länka till motsvarande auktoritetspost för organisation. Om denna "
+"saknas skapas en ny post för organisationen som sedan länkas."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:167
+#: .\vocabulary\templates\vocabulary\person.html:190
+msgid "Extern länk (URL)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:168
+#: .\vocabulary\templates\vocabulary\person.html:191
+msgid "En extern länk som är relevant för den beskrivna posten."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:169
+#: .\vocabulary\templates\vocabulary\person.html:192
+msgid "URL"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:171
+#: .\vocabulary\templates\vocabulary\person.html:194
+msgid ""
+"URL:en måste vara korrekt kodad enligt standarden RFC 3986 och börja med "
+"http:// eller https://."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:172
+#: .\vocabulary\templates\vocabulary\person.html:195
+msgid ""
+"Det rekommenderas att alla webbadresser som används tillsammans med "
+"elementet är beständiga."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:173
+#: .\vocabulary\templates\vocabulary\person.html:196
+msgid "Länktext"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\organisation.html:174
+#: .\vocabulary\templates\vocabulary\person.html:197
+msgid "En beskrivande etikett som visas på webbsidan."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_iiif_sidebar.html:2
+msgid "IIIF Image API"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_iiif_sidebar.html:3
+msgid "IIIF Manifest"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_organisation_right.html:2
+#: .\vocabulary\templates\vocabulary\partials\_person_right.html:2
+#: .\vocabulary\templates\vocabulary\partials\_place_right.html:2
+#: .\vocabulary\templates\vocabulary\partials\_record_right.html:2
+#: .\vocabulary\templates\vocabulary\partials\_work_right.html:2
+msgid "Länkar"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_person_sidebar.html:5
+#: .\vocabulary\templates\vocabulary\person.html:79
+msgid "Personinformation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:4
+#: .\vocabulary\templates\vocabulary\partials\_work_sidebar.html:4
+#: .\vocabulary\templates\vocabulary\record.html:17
+#: .\vocabulary\templates\vocabulary\work.html:17
+msgid "Titelinformation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:5
+#: .\vocabulary\templates\vocabulary\record.html:36
+msgid "Fysisk placering"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:7
+#: .\vocabulary\templates\vocabulary\partials\_work_sidebar.html:5
+#: .\vocabulary\templates\vocabulary\record.html:74
+#: .\vocabulary\templates\vocabulary\work.html:36
+msgid "Person/organisation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:8
+#: .\vocabulary\templates\vocabulary\partials\_work_sidebar.html:6
+#: .\vocabulary\templates\vocabulary\record.html:92
+#: .\vocabulary\templates\vocabulary\work.html:54
+msgid "Tillkomstinformation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:10
+#: .\vocabulary\templates\vocabulary\record.html:149
+msgid "Beskrivning/innehåll"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_record_sidebar.html:11
+#: .\vocabulary\templates\vocabulary\record.html:168
+msgid "Ämnesord/klassifikation"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_rest-api_sidebar.html:5
+#: .\vocabulary\templates\vocabulary\rest-api.html:21
+msgid "Skapa bibliografisk post"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_rest-api_sidebar.html:6
+#: .\vocabulary\templates\vocabulary\rest-api.html:62
+msgid "Läsa bibliografisk post"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_rest-api_sidebar.html:7
+#: .\vocabulary\templates\vocabulary\rest-api.html:171
+msgid "Uppdatera bibliografisk post"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_rest-api_sidebar.html:8
+#: .\vocabulary\templates\vocabulary\rest-api.html:213
+msgid "Ta bort bibliografisk post"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_standards.html:2
+msgid "Standarder"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_vocabulary_sidebar.html:2
+#: .\vocabulary\templates\vocabulary\vocabulary.html:15
+msgid "Basvokabulär"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_vocabulary_sidebar.html:3
+#: .\vocabulary\templates\vocabulary\vocabulary.html:39
+msgid "Kärnklasser"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_vocabulary_sidebar.html:4
+#: .\vocabulary\templates\vocabulary\vocabulary.html:52
+msgid "Klasser och egenskaper"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_vocabulary_sidebar.html:6
+#: .\vocabulary\templates\vocabulary\vocabulary.html:66
+msgid "Objekt"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_vocabulary_sidebar.html:7
+#: .\vocabulary\templates\vocabulary\vocabulary.html:68
+msgid "Samling"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\partials\_vocabulary_sidebar.html:8
+#: .\vocabulary\templates\vocabulary\vocabulary.html:70
+msgid "Digitala reproduktioner"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:11
+msgid "Auktoritetsposter för personer används i Alvin för att:"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:13
+msgid ""
+"Koppla en person i egenskap av agent och via en roll till ett objekt eller "
+"en samling"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:14
+msgid ""
+"Koppla en person till ett objekt eller en samling som dess ämne (resursen "
+"handlar om organisationen)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:17
+msgid ""
+"En person definieras som en individ eller en identitet som skapats av en "
+"individ. Begreppet omfattar även personer i heliga skrifter, fiktiva "
+"karaktärer samt icke-mänskliga entiteter, såsom djur som agerar i en roll. "
+"Det är även möjligt att registrera en post för en hel släkt. "
+"Sammanslutningar av personer, såsom juridiska personer och musikgrupper, "
+"hanteras som organisationer."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:18
+msgid "Textinformation i anmärkningar etc. kan vara på valfritt språk."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:19
+msgid ""
+"Som ett komplement till de länkade entiteterna kan information om "
+"bidragsgivare, så som den framgår av själva objektet, läggas till i de "
+"bibliografiska posterna i form av fritext – närmare bestämt som en "
+"anmärkning av typen Upphovsinformation."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:20
+msgid ""
+"Kevin Wicker ; with a foreword by David Pritchard ; illustrated by Karel "
+"Feuerstein."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:31
+msgid ""
+"Vissa namn har en språkspecifik form. Detta gäller till exempel helgon, "
+"kungligheter, påvar, biskopar och liknande, personer från den klassiska "
+"grekiska, romerska och bysantinska tiden, samt personer som var verksamma "
+"före år 1400."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:32
+msgid ""
+"Det föredragna namnet är det namn som personen är mest känd under. För att "
+"fastställa detta, använd följande källor (i prioritetsordning):"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:34
+msgid ""
+"föredragna informationskällor i material som är kopplat till personen, såsom "
+"titelsidor"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:35
+msgid ""
+"andra formella uppgifter som förekommer i material kopplat till personen"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:38
+msgid ""
+"För personer som byter namn väljs i regel det senaste namnet som det "
+"föredragna namnet."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:39
+msgid ""
+"En person kan ha mer än en identitet. I så fall skapas flera poster som "
+"sammankopplade entiteter."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:40
+msgid ""
+"Det är möjligt, men inte obligatoriskt, att ange den auktoriserade formen på "
+"alla tre visningsspråk i de fall då dessa skiljer sig åt, t.ex. Chekhov, "
+"Anton/Tsjekhov, Anton/Tjechov, Anton."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:46
+msgid ""
+"Välj det språk som motsvarar namnformen, normalt baserat på personens "
+"hemvist."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:47
+#: .\vocabulary\templates\vocabulary\person.html:128
+msgid "Efternamn"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:48
+msgid ""
+"Ange den vedertagna formen av personens efternamn som motsvarar det valda "
+"språket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:49
+msgid "Chekhov (engelska). (Ange inte Чехов)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:50
+msgid ""
+"Lämna tomt för personer som saknar efternamn, t.ex. kungligheter eller påvar."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:51
+#: .\vocabulary\templates\vocabulary\person.html:131
+msgid "Förnamn"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:52
+msgid ""
+"Ange den vedertagna formen av personens förnamn som motsvarar det valda "
+"språket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:53
+msgid "Anton (engelska). (Ange inte Антон)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:54
+msgid "Charles (för Charles II, King of England, inget efternamn)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:55
+msgid "Socrates (engelska, inget efternamn)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:56
+#: .\vocabulary\templates\vocabulary\person.html:134
+msgid "Nummer"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:57
+#: .\vocabulary\templates\vocabulary\person.html:135
+msgid ""
+"Ange ordningstal för kungligheter, påvar och biskopar med romerska siffror."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:58
+msgid "II (för Charles II, King of England)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:59
+msgid "II Adolf (för Gustav II Adolf, King of Sweden)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:61
+#: .\vocabulary\templates\vocabulary\person.html:138
+msgid ""
+"För kungliga titlar, adelstitlar, titlar som anger kyrklig rang och "
+"religiösa titlar. Alla andra titlar läggs endast till om de behövs för att "
+"skilja en person från en annan med samma namn."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:62
+#: .\vocabulary\templates\vocabulary\person.html:139
+msgid ""
+"Ange kunglig eller adlig titel samt namnet på den stat eller det folk som "
+"personen härskar eller har härskat över, på det valda språket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:63
+msgid "King of England (för Charles II, King of England)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:64
+msgid ""
+"Lägg till titlar för påvar, biskopar, andra religiösa yrkesroller och helgon "
+"på det valda språket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:65
+msgid "Pope (engelska)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:66
+#: .\vocabulary\templates\vocabulary\person.html:141
+msgid "Lägg till ord osv. som anger relation."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:67
+#: .\vocabulary\templates\vocabulary\person.html:142
+msgid "Jr."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:68
+msgid ""
+"Ange inte yrke eller sysselsättning, såvida det inte behövs för att skilja "
+"personer med samma namn åt. Lägg i stället till sådan information i fältet "
+"\"Verksamhetsområde\" nedan."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:70
+msgid "Välj endast om posten beskriver en hel släkt. Lämna annars omarkerad."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:71
+msgid ""
+"Ange släktens namn i fältet för efternamn. Fältet för förnamn måste lämnas "
+"tomt."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:82
+msgid "Födelsedatum"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:84
+msgid "Dödsdatum"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:85
+msgid "Ange födelsedatum och/eller dödsdatum."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:101
+msgid "Födelseort"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:103
+msgid "Dödsort"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:105
+#: .\vocabulary\templates\vocabulary\record.html:80
+#: .\vocabulary\templates\vocabulary\record.html:84
+#: .\vocabulary\templates\vocabulary\record.html:99
+#: .\vocabulary\templates\vocabulary\work.html:42
+#: .\vocabulary\templates\vocabulary\work.html:46
+#: .\vocabulary\templates\vocabulary\work.html:61
+msgid "Osäker uppgift"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:106
+msgid ""
+"Ange \"Osäker uppgift\" om uppgifterna är sannolika men inte verifierade. "
+"Lämna annars omarkerat."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:107
+msgid "Nationalitet"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:110
+msgid "Kön"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:111
+msgid "Välj personens kön från listan. Om fler än ett väljs det senaste."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:127
+msgid ""
+"Välj typ av variantform. \"Alternativt namn\" väljs om inget av de mer "
+"specifika alternativen är tillämpligt."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:129
+msgid ""
+"Ange den alternativa formen av personens efternamn som motsvarar det valda "
+"språket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:130
+msgid "Чехов (på ryska, kyrilliska bokstäver)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:132
+msgid ""
+"Ange den alternativa formen av personens förnamn som motsvarar det valda "
+"språket."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:133
+msgid "Антон (på ryska, kyrilliska bokstäver)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:136
+msgid "II (för Oscar II, roi de Suède et de Norvège, på franska)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:140
+msgid ""
+"roi de Suède et de Norvège (för Oscar II, roi de Suède et de Norvège, på "
+"franska)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:155
+msgid "Verksamhetsområde"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:156
+msgid ""
+"Ord eller fraser som beskriver en persons yrke eller sysselsättning. De "
+"behöver inte vara kopplade till yrkesutövning."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:157
+msgid "poet"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:158
+msgid "artist"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:159
+msgid "Ange endast en term i varje fält."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:168
+msgid ""
+"Born in Skogs socken, Hälsingland, the son of chaplain Pehr Ahl and "
+"Elisabeth Grönlund. Doctor of medicine 1789, town physician in Sala from "
+"1796."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:172
+msgid "34594730 (VIAF för Carl von Linné)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:184
+msgid "Relaterad person"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:185
+msgid ""
+"Sök efter auktoritetsposten för den relaterade personen och länka till den "
+"person som beskrivs i posten. Skapa en ny personpost vid behov."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:186
+msgid ""
+"Typ av relation kan inte anges här utan kan läggas till som en allmän "
+"anmärkning, till exempel Gift med Ingeborg Abbott (f. Stephens) (som en "
+"anmärkning)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:188
+msgid ""
+"Sök efter auktoritetsposten för den relaterade organisationen och länka till "
+"den person som beskrivs i posten. Skapa en ny organisationspost vid behov."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\person.html:189
+msgid ""
+"Typ av relation kan inte anges här, men kan läggas till som en allmän "
+"anmärkning, till exempel: doktor i historia och statskunskap vid Uppsala. "
+"Bibliotekarie vid universitetsbiblioteket. (Uppsala universitet)."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\place.html:11
+msgid "Auktoritetsposter för platser används i Alvin för:"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\place.html:13
+msgid "Plats för publicering eller tillverkning av ett objekt"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\place.html:14
+msgid "En persons födelseort"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\place.html:15
+msgid "En persons dödsort"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\place.html:16
+msgid "Ort i en organisations postadress"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\place.html:19
 msgid ""
 "Syftet är att entydigt kunna identifiera dessa platser oavsett vad de "
 "kallades under olika tidsperioder eller på olika språk."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:56
+#: .\vocabulary\templates\vocabulary\place.html:20
 msgid ""
 "Ett land (t.ex. Sverige) skall inte anges som en auktoritetspost för en "
 "plats. Däremot kan landområden (t.ex. Skåne, Öland, England), gårdar, kyrkor "
 "etc. anges om det är relevant för ovanstående."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:57
+#: .\vocabulary\templates\vocabulary\place.html:21
 msgid ""
 "Även om huvudsyftet med auktoritetsposter för platser är ovanstående "
 "sammanhang, kan en sådan post också användas som ämnesord på samma sätt som "
@@ -2223,212 +3461,199 @@ msgid ""
 "etc."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:72
-msgid ""
-"Minst en föredragen namnform för platsen måste anges för webbsidorna på "
-"engelska, svenska eller norska. Detta språk anger språkversionen av "
-"webbsidan snarare än språket för namnformen. Om endast en namnform anges "
-"kommer den att visas på alla språkversioner av webbsidorna."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:73
-msgid ""
-"Hitta den aktuella auktoriserade formen i t.ex. GeoNames eller Wikipedia."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:74
-msgid ""
-"Det är möjligt, men inte obligatoriskt, att ange den auktoriserade formen på "
-"alla tre visningsspråk i de fall de är olika, t.ex. Copenhagen/København/"
-"Köpenhamn. De olika formerna kommer då att visas beroende på valt "
-"visningsspråk."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:75
-msgid "Ange inte mer än ett namn för samma språk."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:76
-msgid "Ange inte alternativa namnformer i det här avsnittet."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:77
-msgid "Auktoritet"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:78
-msgid "Visningsspråk"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:79
-msgid ""
-"Välj det språk som motsvarar namnformen, normalt baserat på organisationens "
-"plats."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:81
-msgid ""
-"Ange den auktoriserade namnformen för platsen som motsvarar det valda "
-"språket."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:82
-#: .\vocabulary\templates\vocabulary\place.html:104
-#: .\vocabulary\templates\vocabulary\place.html:105
-#: .\vocabulary\templates\vocabulary\place.html:106
-#: .\vocabulary\templates\vocabulary\place.html:128
-#: .\vocabulary\templates\vocabulary\place.html:131
-msgid "Exempel"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:82
-msgid "Oslo. (Ange inte Christiania)."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:97
-msgid ""
-"Ett namn som inte anses vara den auktoriserade formen, t.ex. alternativa "
-"stavningar, tidigare varianter eller andra språk. Genom att ange alternativa "
-"namn blir resursen sökbar med hjälp av dessa."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:98
-msgid "Variant"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:99
-msgid "Språkkod"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:100
-msgid ""
-"Välj det språk som motsvarar namnformen. Vilket språk som helst kan anges. "
-"De 20 vanligaste alternativen listas först. Efter dessa följer de andra i "
-"alfabetisk ordning."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:102
+#: .\vocabulary\templates\vocabulary\place.html:57
 msgid ""
 "Ange den alternativa namnformen för platsen som motsvarar det valda språket."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:103
+#: .\vocabulary\templates\vocabulary\place.html:58
 msgid "Flera namnformer kan anges för samma språk."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:104
+#: .\vocabulary\templates\vocabulary\place.html:59
 msgid "Christiania. (Alternativ form för Oslo på norska)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:105
+#: .\vocabulary\templates\vocabulary\place.html:60
 msgid "Kristiania. (En annan alternativ form för Oslo på norska)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:106
+#: .\vocabulary\templates\vocabulary\place.html:61
 msgid "Asloa. (Oslo på latin)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:107
-msgid "Textriktning"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:108
-msgid ""
-"Välj Höger till vänster endast om namnet ska visas från höger till vänster, "
-"t.ex. namn på arabiska eller hebreiska. Annars lämnas det omarkerat."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:124
-msgid ""
-"Välj det land där den beskrivna platsen för närvarande ligger. De 20 "
-"vanligaste alternativen listas först. Efter dessa följer de andra "
-"alfabetiskt."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:125
-msgid ""
-"Länder och kungadömen som inte längre existerar som självständiga stater kan "
-"inte anges här."
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\place.html:126
+#: .\vocabulary\templates\vocabulary\place.html:77
 msgid "Latitud"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:127
+#: .\vocabulary\templates\vocabulary\place.html:78
 msgid ""
 "Ange platsens latitud i WGS84-format (som komprimerade grader med decimaler, "
 "endast siffror)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:128
+#: .\vocabulary\templates\vocabulary\place.html:79
 msgid "59.916667"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:129
+#: .\vocabulary\templates\vocabulary\place.html:80
 msgid "Longitud"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:130
+#: .\vocabulary\templates\vocabulary\place.html:81
 msgid ""
 "Ange platsens longitud i WGS84-format (som komprimerade grader med "
 "decimaler, endast siffror)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:131
+#: .\vocabulary\templates\vocabulary\place.html:82
 msgid "10.75"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:132
+#: .\vocabulary\templates\vocabulary\place.html:83
 msgid "Hitta latitud och longitud i t.ex. GeoNames eller Wikipedia."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:133
+#: .\vocabulary\templates\vocabulary\place.html:84
 msgid ""
 "Det är också möjligt att klicka på en punkt i kartan i "
 "registreringsformuläret för att välja position. Valda värden måste först "
 "raderas för att kunna välja nya från kartan."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\place.html:141
-msgid "Länkar"
+#: .\vocabulary\templates\vocabulary\record.html:21
+#: .\vocabulary\templates\vocabulary\record.html:26
+#: .\vocabulary\templates\vocabulary\record.html:40
+#: .\vocabulary\templates\vocabulary\record.html:45
+#: .\vocabulary\templates\vocabulary\record.html:59
+#: .\vocabulary\templates\vocabulary\record.html:64
+#: .\vocabulary\templates\vocabulary\record.html:134
+#: .\vocabulary\templates\vocabulary\record.html:139
+#: .\vocabulary\templates\vocabulary\record.html:153
+#: .\vocabulary\templates\vocabulary\record.html:158
+#: .\vocabulary\templates\vocabulary\record.html:172
+#: .\vocabulary\templates\vocabulary\record.html:177
+#: .\vocabulary\templates\vocabulary\work.html:21
+#: .\vocabulary\templates\vocabulary\work.html:26
+msgid "Huvudtitel"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:30
-#: .\vocabulary\templates\vocabulary\rest-api.html:43
-#: .\vocabulary\templates\vocabulary\rest-api.html:65
-msgid "Skapa bibliografisk post"
+#: .\vocabulary\templates\vocabulary\record.html:22
+#: .\vocabulary\templates\vocabulary\record.html:27
+#: .\vocabulary\templates\vocabulary\record.html:41
+#: .\vocabulary\templates\vocabulary\record.html:46
+#: .\vocabulary\templates\vocabulary\record.html:60
+#: .\vocabulary\templates\vocabulary\record.html:65
+#: .\vocabulary\templates\vocabulary\record.html:135
+#: .\vocabulary\templates\vocabulary\record.html:140
+#: .\vocabulary\templates\vocabulary\record.html:154
+#: .\vocabulary\templates\vocabulary\record.html:159
+#: .\vocabulary\templates\vocabulary\record.html:173
+#: .\vocabulary\templates\vocabulary\record.html:178
+#: .\vocabulary\templates\vocabulary\work.html:22
+#: .\vocabulary\templates\vocabulary\work.html:27
+msgid "Undertitel"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:31
-#: .\vocabulary\templates\vocabulary\rest-api.html:44
-#: .\vocabulary\templates\vocabulary\rest-api.html:109
-msgid "Läsa bibliografisk post"
+#: .\vocabulary\templates\vocabulary\record.html:24
+#: .\vocabulary\templates\vocabulary\record.html:43
+#: .\vocabulary\templates\vocabulary\record.html:62
+#: .\vocabulary\templates\vocabulary\record.html:137
+#: .\vocabulary\templates\vocabulary\record.html:156
+#: .\vocabulary\templates\vocabulary\record.html:175
+#: .\vocabulary\templates\vocabulary\work.html:24
+msgid "Varianttitel"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:32
-#: .\vocabulary\templates\vocabulary\rest-api.html:45
-#: .\vocabulary\templates\vocabulary\rest-api.html:219
-msgid "Uppdatera bibliografisk post"
+#: .\vocabulary\templates\vocabulary\record.html:79
+#: .\vocabulary\templates\vocabulary\record.html:83
+#: .\vocabulary\templates\vocabulary\work.html:41
+#: .\vocabulary\templates\vocabulary\work.html:45
+msgid "Roll"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:33
-#: .\vocabulary\templates\vocabulary\rest-api.html:46
-#: .\vocabulary\templates\vocabulary\rest-api.html:264
-msgid "Ta bort bibliografisk post"
+#: .\vocabulary\templates\vocabulary\record.html:95
+#: .\vocabulary\templates\vocabulary\work.html:57
+msgid "Utgivnings- eller tillverkningsplats"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:34
-#: .\vocabulary\templates\vocabulary\rest-api.html:47
-#: .\vocabulary\templates\vocabulary\rest-api.html:268
-msgid "Auktoritetsposter"
+#: .\vocabulary\templates\vocabulary\record.html:98
+#: .\vocabulary\templates\vocabulary\work.html:60
+msgid "Historiska länder"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:56
+#: .\vocabulary\templates\vocabulary\record.html:100
+#: .\vocabulary\templates\vocabulary\work.html:62
+msgid "Tillkomsttid"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:104
+#: .\vocabulary\templates\vocabulary\work.html:66
+msgid ""
+"Ange tid med ett enkelt datum eller en period med startdatum och slutdatum. "
+"Normalt sett anges endast årtal."
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:120
+#: .\vocabulary\templates\vocabulary\work.html:82
+msgid "Övriga år/datum"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:190
+#: .\vocabulary\templates\vocabulary\work.html:95
+msgid "Incipit (inledande ord)"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:192
+#: .\vocabulary\templates\vocabulary\work.html:97
+msgid "Litteratur"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:194
+#: .\vocabulary\templates\vocabulary\work.html:99
+msgid "Besättning"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:195
+#: .\vocabulary\templates\vocabulary\work.html:100
+msgid "Besättning, övrig"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:196
+#: .\vocabulary\templates\vocabulary\work.html:101
+msgid "Tonart"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:197
+#: .\vocabulary\templates\vocabulary\work.html:102
+msgid "Tonart, övrig"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:199
+#: .\vocabulary\templates\vocabulary\work.html:104
+msgid "Form/genre"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:200
+#: .\vocabulary\templates\vocabulary\work.html:105
+msgid "Numerisk beteckning"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:202
+#: .\vocabulary\templates\vocabulary\work.html:107
+msgid "Anmärkning, avhandling"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\record.html:203
+#: .\vocabulary\templates\vocabulary\work.html:108
+msgid "Geografisk punkt"
+msgstr ""
+
+#: .\vocabulary\templates\vocabulary\rest-api.html:12
 msgid "Cora utvecklas av Nationella system vid Uppsala universitetsbibliotek"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:58
+#: .\vocabulary\templates\vocabulary\rest-api.html:14
 msgid ""
 "För att skapa och uppdatera poster krävs att användaren är registrerad i "
 "systemet (endast tillgängligt för personer kopplade till Alvins "
@@ -2436,7 +3661,7 @@ msgid ""
 "öppet tillgängliga utan inloggning."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:59
+#: .\vocabulary\templates\vocabulary\rest-api.html:15
 msgid ""
 "Poster hanteras via Alvins dataformat i Cora uttryckt som antingen XML eller "
 "JSON. Dataformatet i Cora är baserat på posttyper motsvarande Alvins "
@@ -2444,7 +3669,7 @@ msgid ""
 "organisation, person, arkivinstitution och verk (auktoritetsposter)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:60
+#: .\vocabulary\templates\vocabulary\rest-api.html:16
 msgid ""
 "Bibliografiska poster samt verksposter kräver dessutom en specificering av "
 "en så kallad valideringstyp vilket innebär att fälten i posten anpassas till "
@@ -2452,39 +3677,38 @@ msgid ""
 "uppsättning fält och Bild en annan."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:62
+#: .\vocabulary\templates\vocabulary\rest-api.html:18
 msgid ""
 "är ett hjälpmedel för att få en fullständig beskrivning över dataformatet "
 "för olika posttyper i API:et och hur anropen hanteras."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:64
+#: .\vocabulary\templates\vocabulary\rest-api.html:20
 msgid "Översiktlig presentation av de olika anropen och dess data:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:66
+#: .\vocabulary\templates\vocabulary\rest-api.html:22
 msgid ""
-"Obligatoriska fält för alla bibliografiska poster (<span class=\"font-"
-"mono\">record</span>) är resurstyp (<span class=\"font-"
-"mono\">typeOfResource</span>), titel (<span class=\"font-mono\">title</"
-"span>) samt arkivinstitution (<span class=\"font-mono\">location</span>). "
-"Förutom beskrivande Alvin-metadata kräver Cora ett antal specifika "
-"obligatoriska kontrollfält i elementet <span class=\"font-mono\">recordInfo</"
-"span>."
+"Obligatoriska fält för alla bibliografiska poster (<span class=\"font-mono"
+"\">record</span>) är resurstyp (<span class=\"font-mono\">typeOfResource</"
+"span>), titel (<span class=\"font-mono\">title</span>) samt arkivinstitution "
+"(<span class=\"font-mono\">location</span>). Förutom beskrivande Alvin-"
+"metadata kräver Cora ett antal specifika obligatoriska kontrollfält i "
+"elementet <span class=\"font-mono\">recordInfo</span>."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:103
+#: .\vocabulary\templates\vocabulary\rest-api.html:57
 msgid ""
 "anger vilken uppsättning metadataelement posten kontrolleras mot. Olika "
 "resurstyper har olika tillåtna underelement. Kopplat till resurstypen via "
 "länkat id."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:104
+#: .\vocabulary\templates\vocabulary\rest-api.html:58
 msgid "har ett fast värde alvinData som länkat id."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:105
+#: .\vocabulary\templates\vocabulary\rest-api.html:59
 msgid ""
 "är för att hantera rättigheter en nödvändig dubblering av id-nummer för den "
 "länkade arkivinstitutionen i posten. alvin-location med länkat id 1 i "
@@ -2492,14 +3716,14 @@ msgid ""
 "poster som tillhör användarens egen organisation kan skapas."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:106
+#: .\vocabulary\templates\vocabulary\rest-api.html:60
 msgid ""
 "anger om posten skall vara publikt tillgänglig eller inte. Poster kan "
 "antingen vara published (läsbara för alla) eller unpublished (endast "
 "tillgängliga för inloggade användare hos den egna organisationen)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:110
+#: .\vocabulary\templates\vocabulary\rest-api.html:63
 msgid ""
 "Poster som läses via API:et innehåller förutom själva den beskrivande "
 "metadatan länkar (<span class=\"font-mono\">actionLinks</span>) till de "
@@ -2509,7 +3733,7 @@ msgid ""
 "innehåller den faktiska metadataposten."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:111
+#: .\vocabulary\templates\vocabulary\rest-api.html:64
 msgid ""
 "Notera attributet <span class=\"font-mono\">repeatId</span> som är "
 "obligatoriskt för alla upprepningsbara fält i Coras API. <span class=\"font-"
@@ -2517,23 +3741,23 @@ msgid ""
 "element."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:220
+#: .\vocabulary\templates\vocabulary\rest-api.html:172
 msgid ""
-"Vid uppdatering av en befintlig post anges även <span class=\"font-"
-"mono\">id</span> samt <span class=\"font-mono\">type</span> i <span "
-"class=\"font-mono\">recordInfo</span>. <span class=\"font-mono\">inTrashBin</"
-"span> sätts till false."
+"Vid uppdatering av en befintlig post anges även <span class=\"font-mono"
+"\">id</span> samt <span class=\"font-mono\">type</span> i <span class=\"font-"
+"mono\">recordInfo</span>. <span class=\"font-mono\">inTrashBin</span> sätts "
+"till false."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:266
+#: .\vocabulary\templates\vocabulary\rest-api.html:214
 msgid ""
 "Bibliografiska poster kan av arkivskäl inte tas bort helt från systemet men "
 "går att dölja för användare genom att uppdatera posten som ovan och i <span "
-"class=\"font-mono\">recordInfo</span> sätta <span class=\"font-"
-"mono\">inTrashBin</span> till true."
+"class=\"font-mono\">recordInfo</span> sätta <span class=\"font-mono"
+"\">inTrashBin</span> till true."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:270
+#: .\vocabulary\templates\vocabulary\rest-api.html:216
 msgid ""
 "Hanteras på motsvarande sätt som bibliografiska poster men kan skapas och "
 "uppdateras oavsett användarens organisationstillhörighet. De är också alltid "
@@ -2544,7 +3768,7 @@ msgid ""
 "auktoritetsposter."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\rest-api.html:271
+#: .\vocabulary\templates\vocabulary\rest-api.html:217
 msgid ""
 "Som beskrivande metadata måste auktoritetsposter för person, organisation "
 "och plats innehålla minst ett <span class=\"font-mono\">authority</span>-"
@@ -2561,146 +3785,116 @@ msgstr ""
 msgid "Medlemskap krävs för att skapa och ändra poster"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:27
-#: .\vocabulary\templates\vocabulary\vocabulary.html:37
-#: .\vocabulary\templates\vocabulary\vocabulary.html:55
-msgid "Basvokabulär"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\vocabulary.html:28
-#: .\vocabulary\templates\vocabulary\vocabulary.html:38
-#: .\vocabulary\templates\vocabulary\vocabulary.html:79
-msgid "Kärnklasser"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\vocabulary.html:29
-#: .\vocabulary\templates\vocabulary\vocabulary.html:39
-#: .\vocabulary\templates\vocabulary\vocabulary.html:92
-msgid "Klasser och egenskaper"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\vocabulary.html:31
-#: .\vocabulary\templates\vocabulary\vocabulary.html:41
-#: .\vocabulary\templates\vocabulary\vocabulary.html:106
-msgid "Objekt"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\vocabulary.html:33
-#: .\vocabulary\templates\vocabulary\vocabulary.html:43
-#: .\vocabulary\templates\vocabulary\vocabulary.html:110
-msgid "Digitala reproduktioner"
-msgstr ""
-
-#: .\vocabulary\templates\vocabulary\vocabulary.html:51
+#: .\vocabulary\templates\vocabulary\vocabulary.html:11
 msgid ""
 "Alvins datamodell är specifikt utformad för beskrivningar av material i "
 "kulturarvssamlingar på bibliotek, museer och arkiv."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:53
+#: .\vocabulary\templates\vocabulary\vocabulary.html:13
 msgid "Vokabulären i RDF"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:54
+#: .\vocabulary\templates\vocabulary\vocabulary.html:14
 msgid "Licens"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:56
+#: .\vocabulary\templates\vocabulary\vocabulary.html:16
 msgid ""
 "För att kunna hantera olika typer av resurser i ett och samma system bygger "
 "den på en kombination av koncept från olika internationella standarder för "
 "bibliotek och arkiv:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:59
+#: .\vocabulary\templates\vocabulary\vocabulary.html:19
 msgid ""
 "Grundläggande vokabulär för allmänna egenskaper som titel, språk och "
 "ursprungsinformation."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:62
+#: .\vocabulary\templates\vocabulary\vocabulary.html:22
 msgid "För mer specifika bibliografiska egenskaper som saknas i BIBFRAME."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:64
+#: .\vocabulary\templates\vocabulary\vocabulary.html:24
 msgid "För arkivbeskrivningar."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:66
+#: .\vocabulary\templates\vocabulary\vocabulary.html:26
 msgid "För mer specifika egenskaper för handskrifter."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:68
+#: .\vocabulary\templates\vocabulary\vocabulary.html:28
 msgid "För specifika egenskaper inom numismatik."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:70
+#: .\vocabulary\templates\vocabulary\vocabulary.html:30
 msgid "För auktoritetposter för person, organisation och plats."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:73
+#: .\vocabulary\templates\vocabulary\vocabulary.html:33
 msgid "För beskrivningar av en posts relaterade digitala filer."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:75
+#: .\vocabulary\templates\vocabulary\vocabulary.html:35
 msgid "För att ange geografiska koordinater (latitud och longitud)."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:77
+#: .\vocabulary\templates\vocabulary\vocabulary.html:37
 msgid "För att ange datum och tid."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:80
+#: .\vocabulary\templates\vocabulary\vocabulary.html:40
 msgid ""
-"Modellen är uppbyggd kring fem grundläggande kärnklasser <span "
-"class=\"italic\">(core classes)</span>:"
+"Modellen är uppbyggd kring fem grundläggande kärnklasser <span class=\"italic"
+"\">(core classes)</span>:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:82
+#: .\vocabulary\templates\vocabulary\vocabulary.html:42
 msgid ""
 "en bibliografisk post som beskriver ett enskilt objekt eller en samling av "
 "objekt."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:83
+#: .\vocabulary\templates\vocabulary\vocabulary.html:43
 msgid "en auktoritetspost för en person."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:84
+#: .\vocabulary\templates\vocabulary\vocabulary.html:44
 msgid "en auktoritetspost för en organisation."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:85
+#: .\vocabulary\templates\vocabulary\vocabulary.html:45
 msgid "en auktoritetspost för en plats."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:86
+#: .\vocabulary\templates\vocabulary\vocabulary.html:46
 msgid "en auktoritetspost för ett verk."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:88
+#: .\vocabulary\templates\vocabulary\vocabulary.html:48
 msgid "Samt förutom dessa även:"
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:90
+#: .\vocabulary\templates\vocabulary\vocabulary.html:50
 msgid ""
 "en särskild organisationspost som beskriver den arkivinstitution som innehar "
 "föremålet eller från vilken det är tillgängligt."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:93
+#: .\vocabulary\templates\vocabulary\vocabulary.html:53
 msgid ""
 "Vokabulären är en öppen länkad data-version av Alvins lagringsformat. Den "
 "består av RDF-klasser och egenskaper."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:94
+#: .\vocabulary\templates\vocabulary\vocabulary.html:54
 msgid ""
 "Klasserna inkluderar kärnklasserna som listas ovan samt ytterligare "
 "kompletterande klasser."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:95
+#: .\vocabulary\templates\vocabulary\vocabulary.html:55
 msgid ""
 "Egenskaperna beskriver egenskaper hos den resurs som beskrivs samt "
 "relationer mellan resurser. Till exempel kan resursen för en plats vara "
@@ -2709,7 +3903,7 @@ msgid ""
 "antal sidor). Denna typ av egenskap är alltid en textsträng."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:107
+#: .\vocabulary\templates\vocabulary\vocabulary.html:67
 msgid ""
 "Det vanligaste fallet är att ett fysiskt objekt beskrivs. Det kan till "
 "exempel vara en målning, en karta, ett manuskript eller en tryckt bok. "
@@ -2721,7 +3915,7 @@ msgid ""
 "för just detta exemplar i Alvin."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:109
+#: .\vocabulary\templates\vocabulary\vocabulary.html:69
 msgid ""
 "I Alvin kan, förutom konkreta objekt, även abstrakta resurser beskrivas. "
 "Exempel på detta är främst samlingar eller andra översiktliga beskrivningar. "
@@ -2734,11 +3928,41 @@ msgid ""
 "beskriva de olika delarna individuellt."
 msgstr ""
 
-#: .\vocabulary\templates\vocabulary\vocabulary.html:111
+#: .\vocabulary\templates\vocabulary\vocabulary.html:71
 msgid ""
 "Normalfallet i Alvin är också att göra en digital reproduktion av det "
 "fysiska objektet, t.ex. digitalisera en handskrift eller en bok. I dessa "
 "fall beskriver metadataposten fortfarande det fysiska objektet (inte den "
 "digitala reproduktionen). De digitala filerna är kopior av just detta "
 "exemplar som beskrivs i posten."
+msgstr ""
+
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:84
+msgid "RESULTAT FÖR"
+msgstr ""
+
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:155
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:158
+msgid "FÖREGÅENDE"
+msgstr ""
+
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:169
+msgid "AV"
+msgstr ""
+
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:176
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:178
+msgid "NÄSTA"
+msgstr ""
+
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:202
+msgid "Fritext"
+msgstr ""
+
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:208
+msgid "Alvin-ID"
+msgstr ""
+
+#: .\xml_formats\templates\xml_formats\linked_art_search.html:210
+msgid "Ange endast nummer"
 msgstr ""

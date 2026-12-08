@@ -13,7 +13,7 @@
             {% elif av.master_type|first in 'video' %}
             <video controls class="flex-1 rounded-md">
                 <source src="{{ av.master_url }}" type="{{ av.mime_type }}">
-                {% translate 'Din webbläsare stödjer inte video-elementet.' %}
+                {% translate 'Din webbläsare stödjer inte video-elementet' %}.
             </video>
             {% endif %}
         </div>

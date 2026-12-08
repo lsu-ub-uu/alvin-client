@@ -2873,6 +2873,11 @@
       line-height: var(--tw-leading, var(--text-sm--line-height));
     }
   }
+  .lg\:\!pointer-events-auto {
+    @media (width >= 64rem) {
+      pointer-events: auto !important;
+    }
+  }
   .lg\:static {
     @media (width >= 64rem) {
       position: static;
@@ -2909,6 +2914,11 @@
     }
   }
   .lg\:hidden {
+    @media (width >= 64rem) {
+      display: none;
+    }
+  }
+  .min-lg\:hidden {
     @media (width >= 64rem) {
       display: none;
     }

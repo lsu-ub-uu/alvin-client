@@ -220,7 +220,7 @@ def alvin_search(request):
     
     # Pagination
     startnum = int(request.GET.get('start') or 1)
-    rowsnum = int(request.GET.get('rows') or 20)
+    rowsnum = int(request.GET.get('rows') or 40)
     view = request.GET.get('view', 'list')
 
     view_params = request.GET.copy()

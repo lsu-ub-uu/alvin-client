@@ -1,7 +1,7 @@
 {% load i18n static %}
 
 <aside id="viewer-fullscreen-container" 
-        data-xdata="documentViewer"
+        data-xdata="viewerBehaviour"
         data-xon.beforeunload.window="cleanup()"
         data-xon.osd-loaded.window="totalPages = $event.detail.totalPages; currentPage = 1"
         data-xon.osd-page-changed.window="currentPage = $event.detail.page + 1"
@@ -11,7 +11,7 @@
     {% if metadata.files.rights_code %}
         <div 
           data-xshow="overview"
-          class="absolute bottom-2 right-2 flex justify-end z-20 opacity-50 hover:opacity-100 active:opacity-100"
+          class="absolute bottom-6 right-4 flex justify-end z-20 opacity-50 hover:opacity-100 active:opacity-100"
           aria-label="{{ metadata.files.rights_label }}"
         >
             <div
@@ -111,15 +111,15 @@
             </button>
         </div>
         
-        <!-- Side bar toggles -->
-        <div data-xbind.class="sidebarOpen ? 'right-full md:right-[416px]' : 'right-4 md:right-4'" class="absolute top-4 z-40 flex flex-col items-end gap-2 transition-all duration-300 opacity-70 hover:opacity-100 transition-opacity duration-100">
-            <button data-xon.click="toggleSidebar()" class="bg-black/70 text-white hover:bg-black hover:text-orange-500 hover:dark:bg-white/10 active:bg-black active:text-orange-500 active:dark:bg-white/10 active:scale-[0.98] p-3 rounded-full shadow-xl border border-white/20 backdrop-blur-xs transition-all flex items-center gap-2" title="{% translate 'Visa/dölj tumnaglar' %}">
+       <!-- Side bar toggles -->
+        <div data-xbind.class="sidebarOpen ? 'right-full md:right-[416px]' : 'right-4'" class="absolute top-4 z-40 flex flex-col items-end gap-2 transition-all duration-300 opacity-70 hover:opacity-100">
+            <button type="button" data-xon.click="toggleSidebar(); $el.blur()" class="bg-black/70 text-white hover:bg-black hover:text-orange-500 hover:dark:bg-white/10 active:bg-black active:text-orange-500 active:dark:bg-white/10 active:scale-[0.98] p-3 rounded-full shadow-xl border border-white/20 backdrop-blur-xs transition-all flex items-center gap-2" title="{% translate 'Visa/dölj tumnaglar' %}">
                 <svg class="size-5" stroke-width="2" viewBox="0 0 24 24" fill="none" color="currentColor">
                     {% include '_icons/grid.svg' %}
                 </svg>
             </button>
             {% if metadata.files.documents %}
-            <button data-xon.click="toggleDoc()" class="bg-black/70 hover:bg-black text-white hover:text-orange-500 hover:dark:bg-white/10 active:bg-black active:text-orange-500 active:dark:bg-white/10 active:scale-[0.98] p-3 rounded-full shadow-xl border border-white/20 backdrop-blur-xs transition-all flex items-center gap-2" title="{% translate 'Visa/dölj översättningar och transkriptioner' %}">
+            <button type="button" data-xon.click="toggleDoc()" class="bg-black/70 hover:bg-black text-white hover:text-orange-500 hover:dark:bg-white/10 active:bg-black active:text-orange-500 active:dark:bg-white/10 active:scale-[0.98] p-3 rounded-full shadow-xl border border-white/20 backdrop-blur-xs transition-all flex items-center gap-2" title="{% translate 'Visa/dölj översättningar och transkriptioner' %}">
                 <svg class="size-5" viewBox="0 0 24 24" stroke-width="2" fill="none" color="currentColor"><path d="M4 21.4V2.6C4 2.26863 4.26863 2 4.6 2H16.2515C16.4106 2 16.5632 2.06321 16.6757 2.17574L19.8243 5.32426C19.9368 5.43679 20 5.5894 20 5.74853V21.4C20 21.7314 19.7314 22 19.4 22H4.6C4.26863 22 4 21.7314 4 21.4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M16 2V5.4C16 5.73137 16.2686 6 16.6 6H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </button>
             {% endif %}
@@ -130,16 +130,19 @@
                 
         <!-- Thumbnails -->
         <aside id="thumb-sidebar" 
+             data-xcloak
+             data-xinit="$watch('sidebarOpen', open => { if (open) window.dispatchEvent(new CustomEvent('osd-sidebar-opened')); })"
+             data-xon.keydown.escape.window="if (sidebarOpen) sidebarOpen = false"
              data-xbind.class="sidebarOpen ? 'translate-x-0' : 'translate-x-full'" 
-             class="flex flex-col absolute inset-y-0 right-0 w-full md:w-[400px] bg-gray-300/95 dark:bg-gray-900/95 shadow-md overflow-y-auto ease-in-out duration-300 transition-transform z-40">
+             class="flex flex-col absolute inset-y-0 right-0 w-full md:w-[400px] bg-gray-300/95 dark:bg-gray-900/95 shadow-md overflow-y-auto overscroll-contain ease-in-out duration-300 transition-transform z-40">
             
-            <div class="flex justify-between bg-gray-300/95 shadow-sm dark:bg-gray-900/98 dark:border-b-1 dark:border-b-gray-950">
+            <div class="sticky top-0 z-20 shrink-0 flex justify-between items-center bg-gray-300/95 dark:bg-gray-900/98 backdrop-blur-xs shadow-sm border-b border-gray-400/30 dark:border-gray-950">
             
                 <!-- Pagination -->
-                <div id="thumb-pagination-top" class="flex items-center bg-inherit gap-1 pl-2"></div>
+                <nav id="thumb-pagination-top" aria-label="{% translate 'Tumnagelsidor' %}" class="flex items-center gap-1 pl-2"></nav>
 
                 <div class="p-1 flex justify-end">
-                    <button data-xon.click="sidebarOpen = false" class="p-2 text-gray-500 hover:bg-black/5 dark:hover:bg-white/10 hover:text-orange-500 active:bg-black/5 dark:active:bg-white/10 active:text-orange-500 active:scale-[0.98] transition-all shrink-0 rounded-full" title="{% translate 'Stäng tumnagelvy' %}">
+                    <button type="button" data-xon.click="sidebarOpen = false" class="p-2 text-gray-500 hover:bg-black/5 dark:hover:bg-white/10 hover:text-orange-500 active:bg-black/5 dark:active:bg-white/10 active:text-orange-500 active:scale-[0.98] transition-all shrink-0 rounded-full" title="{% translate 'Stäng tumnagelvy' %}">
                         <svg class="size-5" stroke-width="2" viewBox="0 0 24 24" fill="none">
                             {% include '_icons/x.svg' %}
                         </svg>
@@ -148,7 +151,7 @@
             </div>
 
             <!-- List of thumbnails -->
-            <div id="thumb-list" class="grid grid-cols-3 max-sm:grid-cols-2 gap-4 p-4"></div>
+            <div id="thumb-list" class="grid grid-cols-3 max-sm:grid-cols-2 gap-3 p-4"></div>
         </aside>
     </div>
     

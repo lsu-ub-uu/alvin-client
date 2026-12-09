@@ -145,7 +145,7 @@
     <!-- Search Result Wrapper -->
     <div class="flex-1 min-h-0 hitlist overflow-y-auto overscroll-none pr-2 scrollbar-alvin"
         data-xon.scroll.passive="onListScroll($el)"
-        data-xbind:class="view === 'grid' ? 'grid grid-cols-2 md:grid-cols-4 gap-4 content-start' : 'grid grid-cols-1 lg:grid-cols-2 gap-3 content-start'">
+        data-xbind:class="view === 'grid' ? 'grid grid-cols-2 md:grid-cols-4 gap-4 content-start' : 'grid grid-cols-1 min-[1600px]:grid-cols-2 gap-3 content-start'">
       {% for record in records %}
         {% if searchType == 'person' %}
           {% include "./_partials/_alvin_person_search.html" %}

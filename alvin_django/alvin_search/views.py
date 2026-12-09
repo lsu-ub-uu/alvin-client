@@ -9,6 +9,7 @@ from django.utils import translation
 from django.core.cache import cache
 from django.utils.translation import gettext_lazy as _
 
+from services.search_navigation import fetch_search_page, save_search_navigation
 from services.metadata import LocationsBlock, location, names, titles
 from services.mappings import organisation, person, place 
 from services.text_collector import get_item_dict
@@ -219,44 +220,38 @@ def alvin_search(request):
     }
     
     # Pagination
-    startnum = int(request.GET.get('start') or 1)
-    rowsnum = int(request.GET.get('rows') or 40)
-    view = request.GET.get('view', 'list')
+    startnum = max(1, int(request.GET.get("start") or 1))
+    rowsnum = min(100, max(1, int(request.GET.get("rows") or 40)))
+    view = request.GET.get("view", "list")
 
     view_params = request.GET.copy()
-    view_params.pop('view', None)
-    view_params.pop('start', None)
+    view_params.pop("view", None)
+    view_params.pop("start", None)
     view_url = f"{request.path}?{view_params.urlencode()}" if view_params else request.path
 
-    # Build Cora URL and get XML
-    list_url = build_cora_search_url(api_host, search_params, startnum, rowsnum, view)
+    try:
+        records, complete_list_size, cursor = fetch_search_page(
+            api,
+            api_host,
+            search_params=search_params,
+            start=startnum,
+            rows=rowsnum,
+            view=view,
+            current_lang=current_lang,
+        )
+    except Exception as e:
+        raise Http404(f"Invalid search: {e}")
 
-    # Cache
-    key_material = f"{current_lang}:{list_url}".encode("utf-8")
-    search_cache_key = f"alvin_search_{hashlib.md5(key_material).hexdigest()}"
-    cached_result = cache.get(search_cache_key)
-
-    if cached_result is not None:
-        records, complete_list_size, cursor = cached_result
-
-    else:
-        xml_headers_search = {
-            'Content-Type': 'application/vnd.cora.recordList-decorated+xml',
-            'Accept': 'application/vnd.cora.recordList-decorated+xml',
-        }
-        try:
-            resp = api.session.get(list_url, headers=xml_headers_search, timeout=(3, 15))
-            resp.raise_for_status()
-            xml_list = api._parse_xml(resp.content)
-        except Exception as e:
-            raise Http404(f"Invalid search: {e}")
-
-        records = extract_records_from_xml(search_params.searchType, xml_list)
-
-        complete_list_size = int(xml_list.findtext(".//totalNo") or 0)
-        cursor = int(xml_list.findtext(".//toNo") or 0)
-
-        cache.set(search_cache_key, (records, complete_list_size, cursor), timeout=600)
+    back_url = request.get_full_path()
+    save_search_navigation(
+        request,
+        search_url=back_url,
+        records=records,
+        search_type=search_params.searchType,
+        start=startnum,
+        rows=rowsnum,
+        total=complete_list_size,
+    )
 
     context = {
         **search_params.to_context_dict(),
@@ -269,7 +264,7 @@ def alvin_search(request):
         "nextstartnum": startnum + rowsnum,
         "prevstartnum": startnum - rowsnum,
         "cursor": cursor,
-        "encoded_link": quote(request.get_full_path(), safe=''),
+        "encoded_link": quote(back_url, safe=""),
         "view": view,
         "view_url": view_url,
         "json_safe_str": json.dumps(search_params.query),
@@ -280,4 +275,4 @@ def alvin_search(request):
         "active_filters": get_active_filters(request, locations, collections),
     }
 
-    return render(request, 'alvin_search/alvin_search.html', context)
+    return render(request, "alvin_search/alvin_search.html", context)

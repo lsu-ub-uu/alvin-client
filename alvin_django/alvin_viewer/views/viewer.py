@@ -7,7 +7,9 @@ from django.urls import reverse
 from lxml import etree
 
 from services.alvin_api import AlvinAPI
+from services.search_navigation import resolve_viewer_navigation
 from ..extractors import location, person, place, organisation, record, work 
+
 
 EXTRACTORS = {
     "alvin-person": person.extract,
@@ -91,60 +93,77 @@ def uri(request, record_type, record_id):
     return request.build_absolute_uri(relative_url)
 
 def alvin_viewer(request, record_type: str, record_id: str):
-    value = request.GET.get("data", None) #Value saved from search
     api = AlvinAPI()
-    root = api.get_record_xml(record_type, record_id)
-    metadata = extract_metadata(root, record_type)
-    
-    #Thumbnail pagination for the download menu
-    all_images = metadata.files.images if record_type == 'alvin-record' and getattr(metadata.files, 'has_images', "") else []
-    paginator = Paginator(all_images, 24)
-    page_number = request.GET.get('page', 1)
-    page_obj = paginator.get_page(page_number)
-    
+    try:
+        root = api.get_record_xml(record_type, record_id)
+        metadata = extract_metadata(root, record_type)
+    except Exception as e:
+        raise Http404(str(e))
+
+    # Thumbnail pagination for the download menu
+    all_images = (
+        metadata.files.images
+        if record_type == "alvin-record" and getattr(metadata.files, "has_images", "")
+        else []
+    )
+    page_obj = Paginator(all_images, 24).get_page(request.GET.get("page", 1))
+
     # Handling HTMX for loading related records by category
-    load_category = request.GET.get('load_category')
-    load_component_category = request.GET.get('load_component_category')
-    category_page_number = request.GET.get('rel_page', 1)
+    load_category = request.GET.get("load_category")
+    load_component_category = request.GET.get("load_component_category")
+    category_page_number = request.GET.get("rel_page", 1)
 
     def _render_category_block(related_records, category_request, htmx_get_param, htmx_target_name):
         for block in related_records:
             if block.label == category_request:
-                paginator = Paginator(block.records, 20)
-                category_page_obj = paginator.get_page(category_page_number)
-
-                return render(request, 'alvin_viewer/_partials/_paged_related_category.html', {
-                    'type_block': block,
-                    'category_page_obj': category_page_obj,
-                    'htmx_get': htmx_get_param,
-                    'htmx_target': htmx_target_name,
-                    })
-
+                category_page_obj = Paginator(block.records, 20).get_page(category_page_number)
+                return render(
+                    request,
+                    "alvin_viewer/_partials/_paged_related_category.html",
+                    {
+                        "type_block": block,
+                        "category_page_obj": category_page_obj,
+                        "htmx_get": htmx_get_param,
+                        "htmx_target": htmx_target_name,
+                    },
+                )
         return HttpResponse(status=204)
 
-    if load_category and hasattr(metadata, 'related_records') and metadata.related_records:
-        records = metadata.related_records.order_by_type()
-        return _render_category_block(records, load_category, 'load_category', 'category')
+    if load_category and getattr(metadata, "related_records", None):
+        return _render_category_block(
+            metadata.related_records.order_by_type(), load_category, "load_category", "category"
+        )
 
-    if load_component_category and getattr(metadata, 'components', None) and getattr(metadata.components, 'all_related_records', None):
-        component_records = metadata.components.all_related_records.order_by_type()
-        return _render_category_block(component_records, load_component_category, 'load_component_category', 'component-category')
+    if (
+        load_component_category
+        and getattr(metadata, "components", None)
+        and getattr(metadata.components, "all_related_records", None)
+    ):
+        return _render_category_block(
+            metadata.components.all_related_records.order_by_type(),
+            load_component_category,
+            "load_component_category",
+            "component-category",
+        )
 
-    # Disabled for debugging purposes
-    '''try:
-        root = api.get_record_xml(record_type, record_id)
-        metadata = extract_metadata(root, record_type)
-    except Exception as e:
-        raise Http404(str(e))'''
+    nav = resolve_viewer_navigation(
+        request,
+        api=api,
+        api_host=settings.EXTERNAL_ACCESS_URL,
+        record_type=record_type,
+        record_id=record_id,
+        raw_data=request.GET.get("data"),
+    )
 
-    context = {"metadata": metadata, 
-               "value": value,
-               "has_related": has_related(metadata),
-               "has_details": has_details(metadata),
-               "page_obj": page_obj,
-               "uri": uri(request, record_type, record_id)
-            }
+    context = {
+        "metadata": metadata,
+        "nav": nav,
+        "has_related": has_related(metadata),
+        "has_details": has_details(metadata),
+        "page_obj": page_obj,
+        "uri": uri(request, record_type, record_id),
+    }
 
-    if request.headers.get('HX-Request') and 'page' in request.GET:
-        return render(request, 'alvin_viewer/_partials/_thumbnail_page.html', context)
+    if request.headers.get("HX-Request") and "page" in request.GET:
+        return render(request, "alvin_viewer/_partials/_thumbnail_page.html", context)
     return render(request, "alvin_viewer/alvin_viewer.html", context)

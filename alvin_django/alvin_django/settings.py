@@ -45,6 +45,24 @@ INSTALLED_APPS = [
 
 TAILWIND_APP_NAME = 'theme'
 
+if os.environ.get("REDIS_URL"):
+    CACHES = {
+        "default": {
+            "BACKEND": "django.core.cache.backends.redis.RedisCache",
+            "LOCATION": os.environ["REDIS_URL"],
+            "KEY_PREFIX": "alvin",
+        }
+    }
+else:
+    CACHES = {
+        "default": {
+            "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
+            "LOCATION": "alvin-local",
+        }
+    }
+
+SESSION_ENGINE = "django.contrib.sessions.backends.cache"
+
 INTERNAL_IPS = [
     '127.0.0.1',
 ]

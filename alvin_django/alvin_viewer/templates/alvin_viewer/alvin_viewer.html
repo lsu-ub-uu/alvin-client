@@ -18,19 +18,8 @@
     class="min-h-dvh w-full flex flex-col lg:flex-1 pt-4 pb-8 px-2 md:px-8"
     data-xdata="{ overview: true, details: false, download: false, share: false, related: false }">
 
-    <!-- Saved search -->
-    {% if value != None %}
-    <div class="w-fit mb-2 p-2 border rounded-full">
-      <a class="flex w-fit" href="{{ value }}">
-        <svg viewBox="0 0 24 24" fill="None" stroke="currentColor"
-        class="size-6">
-          <title>{% translate 'Tillbaka till sökresultatet' %}</title>
-          {% include '_icons/return.svg'%}
-        </svg>
-        <span class="px-2 uppercase pointer-events-none">{% translate 'Tillbaka till sökresultatet' %}</span>
-      </a>
-    </div>
-    {% endif %}
+    <!-- Saved search & result navigation -->
+    {% include './_partials/_result_navigation.html' %}
     
     <!-- Image viewer -->
 
@@ -153,9 +142,11 @@
     </section>
     
     <!-- Open Street Map-->
+    {% if metadata.latitude and metadata.longitude %}
     {% block jsbody %}
       <script src="{% static 'js/osm.js' %}"></script>
     {% endblock %}
+    {% endif %}
 
     <!-- Hidden tool menus -->
     {% include './_partials/_download_menu.html' %}

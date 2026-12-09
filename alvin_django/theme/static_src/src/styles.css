@@ -67,6 +67,10 @@ html {
   @apply scrollbar-thin scrollbar-track-alvin-grey scrollbar-thumb-dark-alvin dark:scrollbar-track-gray-800 dark:scrollbar-thumb-light-alvin;
 }
 
+.btn-pill a {
+  @apply no-underline;
+}
+
 /*
 Top and side nav
 

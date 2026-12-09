@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 16:03+0100\n"
+"POT-Creation-Date: 2026-12-08 16:43+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1344,8 +1344,8 @@ msgid "Förbereder nedladdning..."
 msgstr "Preparing download..."
 
 #: .\alvin_viewer\templates\alvin_viewer\_partials\_download_menu.html:101
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:58
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:61
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:59
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:62
 #: .\templates\_partials\_navbar.html:62
 msgid "Ladda ner"
 msgstr "Download"
@@ -1411,8 +1411,8 @@ msgid "Relaterat"
 msgstr "Related"
 
 #: .\alvin_viewer\templates\alvin_viewer\_partials\_share_menu.html:21
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:65
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:72
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:66
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:73
 msgid "Dela"
 msgstr "Share"
 
@@ -1483,10 +1483,8 @@ msgid "Klicka för mer information om licenseringen av filerna."
 msgstr "Click for more information about the licensing of the files"
 
 #: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:46
-#, fuzzy
-#| msgid "Metadataposter från Alvin är fritt tillgängliga enligt"
-msgid "All metadata i Alvin är tillgänglig enligt CC0."
-msgstr "Alvin's metadata records are freely available under"
+msgid "All metadata i Alvin är tillgänglig enligt CC0"
+msgstr "Alvin's metadata records are freely available under CC0"
 
 #: .\alvin_viewer\templates\alvin_viewer\_partials\_viewer.html:59
 msgid "Fullskärmsläge"
@@ -1524,18 +1522,16 @@ msgstr "Show/hide translations and transcriptions"
 msgid "Stäng tumnagelvy"
 msgstr "Close thumbnail view"
 
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:27
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:30
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:28
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:31
 msgid "Tillbaka till sökresultatet"
 msgstr "Back to search results"
 
-#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:82
+#: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:83
 msgid "Sök länkade poster"
 msgstr "Search linked records"
 
 #: .\alvin_viewer\templates\alvin_viewer\alvin_viewer.html:86
-#, fuzzy
-#| msgid "Länkade poster"
 msgid "Länkade poster"
 msgstr "Linked records"
 

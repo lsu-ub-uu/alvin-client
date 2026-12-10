@@ -1,4 +1,4 @@
-<div class="flex flex-row shrink-0 gap-2 items-center text-sm overflow-hidden">
+<div class="flex flex-row shrink-0 gap-1 items-center text-sm overflow-hidden">
 {% if metadata.form_of_work %}
     <div class="flex flex-row items-center px-2.5 py-1.5 bg-dark-alvin rounded-2xl text-white">
         <svg class="size-5 shrink-0 z-10" aria-label="{{ metadata.label }}" viewBox="0 0 24 24" stroke-width="2" fill="none">
@@ -19,7 +19,7 @@
     </div>
     {% else %}
     <div class="flex flex-row items-center px-2.5 py-1.5 bg-dark-alvin rounded-2xl text-white">
-        <svg class="size-5 shrink-0" aria-label="{{metadata.label}}" viewBox="0 0 24 24" stroke-width="2" fill="none">
+        <svg class="size-4 shrink-0" aria-label="{{metadata.label}}" viewBox="0 0 24 24" stroke-width="2" fill="none">
             {% if metadata.type_of_resource.code == 'art' %}
                 {% include '_icons/artifact.svg' %}
             {% elif metadata.type_of_resource.code == 'aud' %}
@@ -67,7 +67,7 @@
 
     {% if metadata.production_method.code == 'manuscript' %}
     <div class="flex flex-row items-center px-2.5 py-1.5 bg-light-alvin rounded-2xl dark:text-[#333333]">
-        <svg class="size-5 shrink-0" aria-label="{{metadata.production_method.item}}" viewBox="0 0 24 24" stroke-width="2" fill="none">
+        <svg class="size-4 shrink-0" aria-label="{{metadata.production_method.item}}" viewBox="0 0 24 24" stroke-width="2" fill="none">
             {% include '_icons/manuscript.svg' %}
         </svg>
         <p class="font-semibold leading-none pl-1.5"
@@ -82,7 +82,7 @@
 
     {% if metadata.collection.code == 'yes' %}
     <div class="flex flex-row items-center px-2.5 py-1.5 bg-blue-400 rounded-2xl text-white">
-        <svg class="size-5 shrink-0" aria-label="{{metadata.collection.item}}" viewBox="0 0 24 24" stroke-width="2" fill="none">
+        <svg class="size-4 shrink-0" aria-label="{{metadata.collection.item}}" viewBox="0 0 24 24" stroke-width="2" fill="none">
             {% include '_icons/collection.svg' %}
         </svg>
         <p class="font-semibold leading-none pl-1.5"

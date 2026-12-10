@@ -64,7 +64,9 @@
         <!-- Buttons -->
         <div class="flex gap-2 shrink-0">
 
-            <button type="button"
+          {% if completeListSize > 0 %}
+          <!-- Sorting -->
+          <button type="button"
                   class="inline-flex items-center justify-center gap-x-1.5 px-3 py-1 text-sm font-semibold rounded-md bg-gray-100 dark:bg-gray-900 border border-[#D1D9D5] dark:border-white/10 text-[#333333] dark:text-off-white hover:bg-gray-200 dark:hover:bg-gray-800 active:bg-gray-200 dark:active:bg-gray-800 transition-colors cursor-pointer">
             <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               {% include '_icons/sort.svg' %}
@@ -73,7 +75,6 @@
           </button>
 
           <!-- View Selector -->
-          {% if completeListSize > 0 %}
           <div class="inline-flex shrink-0 p-1 bg-gray-100 dark:bg-gray-900 border border-[#D1D9D5] dark:border-white/10 rounded-md" role="group">
               <button 
                   type="button"
@@ -143,9 +144,9 @@
     </div>
 
     <!-- Search Result Wrapper -->
-    <div class="flex-1 min-h-0 hitlist overflow-y-auto overscroll-none pr-2 scrollbar-alvin"
+    <div class="flex-1 min-h-0 hitlist overflow-y-auto overscroll-none pr-2 mb-1 scrollbar-alvin"
         data-xon.scroll.passive="onListScroll($el)"
-        data-xbind:class="view === 'grid' ? 'grid grid-cols-2 md:grid-cols-4 gap-4 content-start' : 'grid grid-cols-1 min-[1600px]:grid-cols-2 gap-3 content-start'">
+        data-xbind:class="view === 'grid' ? 'grid grid-cols-2 md:grid-cols-4 gap-1.5 content-start' : 'grid grid-cols-1 min-2xl:grid-cols-2 gap-3 content-start'">
       {% for record in records %}
         {% if searchType == 'person' %}
           {% include "./_partials/_alvin_person_search.html" %}
